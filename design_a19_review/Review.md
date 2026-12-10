@@ -360,7 +360,14 @@ C01 的处置从「修候选」改为「不修」。本轮范围（F1 / F2 / F3�
 会形成「追记改字节 → 清单改摘要 → 摘要回写本文件」的自指环 ⇒ 一律从根 registry 逐条复算。
 
 **固定重建顺序**：`A19 manifest → A19 zip → 根 registry`。
-`reviews/REVIEW_MANIFEST.sha256`（88 条）**不覆盖** `design_a19_review/`，故本次晋级**无需**重建它。
+`reviews/REVIEW_MANIFEST.sha256`（88 条）**不覆盖** `design_a19_review/` 与 `design_a18_review/`
+⇒ 它**不因本包内容而变化**；但本次晋级**确实重建了它**，理由是追记改动了 `reviews/` 下两份追踪文档
+（`OWNER_PENDING_DECISIONS.md`、`B5_ASSIGNMENT_PACKAGE.md`），这两份**在它的覆盖范围内**。
+重建后实测：`cd reviews && sha256sum -c REVIEW_MANIFEST.sha256` = **88 条 OK / 0 FAILED**（该文件也在本次提交内被改）。
+⚠️ **不可**用 `tools/rebuild_manifest.py reviews` 重建它：该脚本硬编码 `root / "MANIFEST.sha256"`（读写同一个名字），
+而本层清单的文件名是 `REVIEW_MANIFEST.sha256` ⇒ 那样跑只会**新建**一个错误的 `reviews/MANIFEST.sha256`，
+真正的 `REVIEW_MANIFEST.sha256` 原封不动。须按该文件自身格式逐条重算
+（`<sha256>␠␠<相对 reviews/ 的路径>`、**排除它自身**、**含嵌套** `round4_selfaudit/MANIFEST.sha256`）。
 
 ### 14.3 冻结时携带的开放项（全部按「已接受遗留」冻结）
 
@@ -386,7 +393,9 @@ C01 的处置从「修候选」改为「不修」。本轮范围（F1 / F2 / F3�
 1. **删除本节**（`## 14.` 至文件末）⇒ `design_a19_review/Review.md` 的 sha256 回到
    `a6169cd28e694b4fc18c2dd6773c2093bab368dc3904e967506836dede9bcb16`。
 2. **在当前 124 条清单上把 `Review.md` 那一行换回上述旧摘要** ⇒ 清单摘要回到
-   `16e3266d…`，与追记前登记在根 registry 的 A19 清单摘要**逐位相同**。
+   `16e3266d…` —— 与**追记前盘上** `design_a19_review/MANIFEST.sha256` 的摘要**逐位相同**。
+   （A19 链在本次晋级**之前不在**根 registry 内 ⇒ 该值从来不是 registry 登记值；
+   晋级后 registry 记的是 §14 之后的**新**清单摘要。此处原写「登记在根 registry 的 A19 清单摘要」属**归属写错**，予以更正。）
 
 两段合起来证明：本次晋级**只动了 `design_a19_review/Review.md` 的 §14**，
 包内的候选、父件、参考件、判据套件、三相位结果、盲评包、账本、复桶产物、门禁脚本
