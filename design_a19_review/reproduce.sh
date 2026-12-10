@@ -54,6 +54,14 @@ verdict "check_record_a19.py" $?
 python3 check_record_a19.py --mutation-self-test
 verdict "check_record_a19.py --mutation-self-test" $?
 
+step "7. 复桶核对（实测产物 ↔ 账本 ↔ 评审记录）"
+# 归档实测产物 adjudication_rebucket_A19.json 由 measure_rebuckets_a19.py 生成
+# （K/M/P 同尺；本步只核对归档产物与账本是否互相自洽，不重跑浏览器 ⇒ 清单不漂移）。
+python3 check_rebucket_a19.py
+verdict "check_rebucket_a19.py" $?
+python3 check_rebucket_a19.py --self-test
+verdict "check_rebucket_a19.py --self-test" $?
+
 echo
 if [ "$FAILED" -eq 0 ]; then echo "===== A19 复现全绿 ====="; else echo "===== 复现存在失败项 ====="; fi
 exit $FAILED

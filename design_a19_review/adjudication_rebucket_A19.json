@@ -1,0 +1,1037 @@
+{
+ "measures": {
+  "K": {
+   "links": {
+    "n": 24,
+    "offs": [
+     50,
+     31,
+     50,
+     50,
+     50,
+     31,
+     31,
+     50,
+     31,
+     50,
+     31,
+     31,
+     50,
+     31,
+     31,
+     50,
+     31,
+     31,
+     50,
+     50,
+     50,
+     31,
+     50,
+     31
+    ],
+    "counts": {
+     "31": 12,
+     "50": 12
+    },
+    "distinctOffs": [
+     31,
+     50
+    ],
+    "offSpread": 19,
+    "linkXs": [
+     395
+    ]
+   },
+   "records": {
+    "O008": {
+     "rawValue": "原始值：2026-12-13",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O010": {
+     "rawValue": "原始值：2026-12-13",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O020": {
+     "rawValue": "原始值：2026-12-13",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O021": {
+     "rawValue": "原始值：2026-12-13",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O002": {
+     "rawValue": "原始值：2026-12-22T10:59:00Z",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O001": {
+     "rawValue": "原始值：2026-12-27T23:59:00-05:00",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O003": {
+     "rawValue": "原始值：2026-12-31T23:59:00-08:00",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O022": {
+     "rawValue": "原始值：2026-12-31",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O011": {
+     "rawValue": "原始值：2027-01-01T16:59:59+09:00",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O015": {
+     "rawValue": "原始值：2027-01-06",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O019": {
+     "rawValue": "原始值：2027-01-06",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O005": {
+     "rawValue": "原始值：2027-01-13",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O016": {
+     "rawValue": "原始值：2027-01-13T23:59:00Z",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O012": {
+     "rawValue": "原始值：2027-01-15",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O009": {
+     "rawValue": "原始值：2027-01-17",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O006": {
+     "rawValue": "原始值：2027-01-21",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O018": {
+     "rawValue": "原始值：2027-01-25T17:00:00-08:00",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O004": {
+     "rawValue": "原始值：2027-02-05",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O013": {
+     "rawValue": "原始值：2027-02-05",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O014": {
+     "rawValue": "原始值：2027-02-05",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O007": {
+     "rawValue": "原始值：2027-02-14",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O017": {
+     "rawValue": "原始值：2027-02-22",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O024": {
+     "rawValue": "原始值：2027-03-31",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O023": {
+     "rawValue": "原始值：2027-07-27",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    }
+   },
+   "detail": {
+    "hasGrid": true,
+    "grid": {
+     "display": "grid",
+     "cols": "737.578px 464.422px",
+     "children": [
+      {
+       "cls": "a-surface",
+       "x": 214,
+       "y": 275,
+       "w": 738,
+       "h": 770,
+       "alignSelf": "start"
+      },
+      {
+       "cls": "a-surface",
+       "x": 952,
+       "y": 275,
+       "w": 464,
+       "h": 770,
+       "alignSelf": "auto"
+      }
+     ]
+    },
+    "facts": [
+     {
+      "display": "contents",
+      "cols": "1fr 1fr",
+      "kids": 2,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "kidXs": [
+       232,
+       232
+      ]
+     }
+    ],
+    "blocks": [
+     {
+      "label": "参赛主体资格",
+      "x": 232,
+      "y": 335,
+      "w": 343
+     },
+     {
+      "label": "外部截止候选",
+      "x": 232,
+      "y": 417,
+      "w": 343
+     },
+     {
+      "label": "日期口径",
+      "x": 232,
+      "y": 780,
+      "w": 343
+     },
+     {
+      "label": "官方 / 登记来源",
+      "x": 591,
+      "y": 343,
+      "w": 343
+     },
+     {
+      "label": "外部事件节点",
+      "x": 591,
+      "y": 780,
+      "w": 343
+     }
+    ],
+    "distinctX": [
+     232,
+     591
+    ],
+    "columnCount": 2
+   },
+   "empty": {
+    "hasEmpty": true,
+    "caveat": "未改变。请清除或调整筛选。 清除筛选 资格待确认不表示符合资格。奖励保留原币种及原口径，不加总。 尚未选中候"
+   },
+   "labels390": {
+    "tds": 96,
+    "labelled": 96,
+    "sample": [
+     "候选机会",
+     "外部截止候选"
+    ]
+   }
+  },
+  "M": {
+   "links": {
+    "n": 24,
+    "offs": [
+     48,
+     29,
+     48,
+     48,
+     29,
+     29,
+     29,
+     29,
+     29,
+     48,
+     29,
+     29,
+     48,
+     29,
+     29,
+     29,
+     29,
+     29,
+     29,
+     48,
+     48,
+     29,
+     48,
+     29
+    ],
+    "counts": {
+     "29": 16,
+     "48": 8
+    },
+    "distinctOffs": [
+     29,
+     48
+    ],
+    "offSpread": 19,
+    "linkXs": [
+     412
+    ]
+   },
+   "records": {
+    "O008": {
+     "rawValue": "原始值：2026-12-13",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "ge ↗ 官方金额摘要；日期二级来源 · 台账 checked_on 2026-12-04 本轮复核"
+    },
+    "O010": {
+     "rawValue": "原始值：2026-12-13",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "ules ↗ 官方金额摘要；日期冲突 · 台账 checked_on 2026-12-04 本轮复核"
+    },
+    "O020": {
+     "rawValue": "原始值：2026-12-13",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "Challenge ↗ 官方规则正文 · 台账 checked_on 2026-12-05 本轮复核"
+    },
+    "O021": {
+     "rawValue": "原始值：2026-12-13",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "e ↗ 官方平台正文（讨论页含规则） · 台账 checked_on 2026-12-05 本轮复核"
+    },
+    "O002": {
+     "rawValue": "原始值：2026-12-22T10:59:00Z",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "ry/159049 ↗ 官方索引摘要 · 台账 checked_on 2026-12-04 本轮复核"
+    },
+    "O001": {
+     "rawValue": "原始值：2026-12-27T23:59:00-05:00",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "enge.com/ ↗ 官方索引摘要 · 台账 checked_on 2026-12-04 本轮复核"
+    },
+    "O003": {
+     "rawValue": "原始值：2026-12-31T23:59:00-08:00",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "/prizes ↗ 官方摘要与旧正文 · 台账 checked_on 2026-12-04 本轮复核"
+    },
+    "O022": {
+     "rawValue": "原始值：2026-12-31",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "aillmList ↗ 官方目录正文 · 台账 checked_on 2026-12-05 本轮复核"
+    },
+    "O011": {
+     "rawValue": "原始值：2027-01-01T16:59:59+09:00",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "tml ↗ 主办方日期；报名平台金额 · 台账 checked_on 2026-12-04 本轮复核"
+    },
+    "O015": {
+     "rawValue": "原始值：2027-01-06",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "6/ ↗ 官方金额摘要；日期二级来源 · 台账 checked_on 2026-12-04 本轮复核"
+    },
+    "O019": {
+     "rawValue": "原始值：2027-01-06",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "/timeline ↗ 官方赛程索引 · 台账 checked_on 2026-12-05 本轮复核"
+    },
+    "O005": {
+     "rawValue": "原始值：2027-01-13",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "challenge/ ↗ 主办方摘要 · 台账 checked_on 2026-12-04 本轮复核"
+    },
+    "O016": {
+     "rawValue": "原始值：2027-01-13T23:59:00Z",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "pilation/ ↗ 官方赛事正文 · 台账 checked_on 2026-12-05 本轮复核"
+    },
+    "O012": {
+     "rawValue": "原始值：2027-01-15",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "stival-2027 ↗ 二级来源 · 台账 checked_on 2026-12-04 本轮复核"
+    },
+    "O009": {
+     "rawValue": "原始值：2027-01-17",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "/overview ↗ 官方索引摘要 · 台账 checked_on 2026-12-04 本轮复核"
+    },
+    "O006": {
+     "rawValue": "原始值：2027-01-21",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "官方目录确认名称；金额和日期二级来源 · 台账 checked_on 2026-12-04 本轮复核"
+    },
+    "O018": {
+     "rawValue": "原始值：2027-01-25T17:00:00-08:00",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "com/ ↗ 官方赛事及完整规则正文 · 台账 checked_on 2026-12-05 本轮复核"
+    },
+    "O004": {
+     "rawValue": "原始值：2027-02-05",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "challenge ↗ 官方索引摘要 · 台账 checked_on 2026-12-04 本轮复核"
+    },
+    "O013": {
+     "rawValue": "原始值：2027-02-05",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "search/ ↗ 赛事官方索引摘要 · 台账 checked_on 2026-12-04 本轮复核"
+    },
+    "O014": {
+     "rawValue": "原始值：2027-02-05",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "hub.io/ ↗ 赛事官方索引摘要 · 台账 checked_on 2026-12-04 本轮复核"
+    },
+    "O007": {
+     "rawValue": "原始值：2027-02-14",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "en.html ↗ 主办方及平台摘要 · 台账 checked_on 2026-12-04 本轮复核"
+    },
+    "O017": {
+     "rawValue": "原始值：2027-02-22",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "2538 ↗ 官方规则索引及目录正文 · 台账 checked_on 2026-12-05 本轮复核"
+    },
+    "O024": {
+     "rawValue": "原始值：2027-03-31",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "t.com/ ↗ 官方赛事及规则索引 · 台账 checked_on 2026-12-05 本轮复核"
+    },
+    "O023": {
+     "rawValue": "原始值：2027-07-27",
+     "sepCode": 65306,
+     "hasCheckedOn": true,
+     "checkedOnCtx": "com/ ↗ 官方项目摘要与 FAQ · 台账 checked_on 2026-12-05 本轮复核"
+    }
+   },
+   "detail": {
+    "hasGrid": true,
+    "grid": {
+     "display": "grid",
+     "cols": "735.125px 462.875px",
+     "children": [
+      {
+       "cls": "a-surface",
+       "x": 216,
+       "y": 305,
+       "w": 735,
+       "h": 962,
+       "alignSelf": "auto"
+      },
+      {
+       "cls": "a-surface",
+       "x": 951,
+       "y": 305,
+       "w": 463,
+       "h": 962,
+       "alignSelf": "auto"
+      }
+     ]
+    },
+    "facts": [
+     {
+      "display": "grid",
+      "cols": "338.562px 338.562px",
+      "kids": 2,
+      "x": 234,
+      "y": 373,
+      "w": 699,
+      "kidXs": [
+       234,
+       595
+      ]
+     }
+    ],
+    "blocks": [
+     {
+      "label": "参赛主体资格",
+      "x": 234,
+      "y": 375,
+      "w": 339
+     },
+     {
+      "label": "外部截止候选",
+      "x": 595,
+      "y": 375,
+      "w": 339
+     },
+     {
+      "label": "日期口径",
+      "x": 234,
+      "y": 484,
+      "w": 699
+     },
+     {
+      "label": "官方 / 登记来源",
+      "x": 234,
+      "y": 566,
+      "w": 699
+     },
+     {
+      "label": "外部事件节点",
+      "x": 234,
+      "y": 1003,
+      "w": 699
+     }
+    ],
+    "distinctX": [
+     234,
+     595
+    ],
+    "columnCount": 2
+   },
+   "empty": {
+    "hasEmpty": true,
+    "caveat": "除或调整筛选。 清除筛选 资格 UNKNOWN 不表示符合资格。奖励保留原币种及原口径，不加总。 尚未选中候"
+   },
+   "labels390": {
+    "tds": 96,
+    "labelled": 0,
+    "sample": []
+   }
+  },
+  "P": {
+   "links": {
+    "n": 24,
+    "offs": [
+     50,
+     31,
+     50,
+     50,
+     50,
+     31,
+     31,
+     50,
+     31,
+     50,
+     31,
+     31,
+     50,
+     31,
+     31,
+     50,
+     31,
+     31,
+     50,
+     50,
+     50,
+     31,
+     50,
+     31
+    ],
+    "counts": {
+     "31": 12,
+     "50": 12
+    },
+    "distinctOffs": [
+     31,
+     50
+    ],
+    "offSpread": 19,
+    "linkXs": [
+     395
+    ]
+   },
+   "records": {
+    "O008": {
+     "rawValue": "原始值：2026-12-13",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O010": {
+     "rawValue": "原始值：2026-12-13",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O020": {
+     "rawValue": "原始值：2026-12-13",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O021": {
+     "rawValue": "原始值：2026-12-13",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O002": {
+     "rawValue": "原始值：2026-12-22T10:59:00Z",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O001": {
+     "rawValue": "原始值：2026-12-27T23:59:00-05:00",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O003": {
+     "rawValue": "原始值：2026-12-31T23:59:00-08:00",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O022": {
+     "rawValue": "原始值：2026-12-31",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O011": {
+     "rawValue": "原始值：2027-01-01T16:59:59+09:00",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O015": {
+     "rawValue": "原始值：2027-01-06",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O019": {
+     "rawValue": "原始值：2027-01-06",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O005": {
+     "rawValue": "原始值：2027-01-13",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O016": {
+     "rawValue": "原始值：2027-01-13T23:59:00Z",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O012": {
+     "rawValue": "原始值：2027-01-15",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O009": {
+     "rawValue": "原始值：2027-01-17",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O006": {
+     "rawValue": "原始值：2027-01-21",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O018": {
+     "rawValue": "原始值：2027-01-25T17:00:00-08:00",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O004": {
+     "rawValue": "原始值：2027-02-05",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O013": {
+     "rawValue": "原始值：2027-02-05",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O014": {
+     "rawValue": "原始值：2027-02-05",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O007": {
+     "rawValue": "原始值：2027-02-14",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O017": {
+     "rawValue": "原始值：2027-02-22",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O024": {
+     "rawValue": "原始值：2027-03-31",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    },
+    "O023": {
+     "rawValue": "原始值：2027-07-27",
+     "sepCode": 65306,
+     "hasCheckedOn": false,
+     "checkedOnCtx": null
+    }
+   },
+   "detail": {
+    "hasGrid": true,
+    "grid": {
+     "display": "grid",
+     "cols": "737.578px 464.422px",
+     "children": [
+      {
+       "cls": "a-surface",
+       "x": 214,
+       "y": 275,
+       "w": 738,
+       "h": 770,
+       "alignSelf": "start"
+      },
+      {
+       "cls": "a-surface",
+       "x": 952,
+       "y": 275,
+       "w": 464,
+       "h": 770,
+       "alignSelf": "auto"
+      }
+     ]
+    },
+    "facts": [
+     {
+      "display": "contents",
+      "cols": "1fr 1fr",
+      "kids": 2,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "kidXs": [
+       232,
+       232
+      ]
+     }
+    ],
+    "blocks": [
+     {
+      "label": "参赛主体资格",
+      "x": 232,
+      "y": 335,
+      "w": 343
+     },
+     {
+      "label": "外部截止候选",
+      "x": 232,
+      "y": 417,
+      "w": 343
+     },
+     {
+      "label": "日期口径",
+      "x": 232,
+      "y": 780,
+      "w": 343
+     },
+     {
+      "label": "官方 / 登记来源",
+      "x": 591,
+      "y": 343,
+      "w": 343
+     },
+     {
+      "label": "外部事件节点",
+      "x": 591,
+      "y": 780,
+      "w": 343
+     }
+    ],
+    "distinctX": [
+     232,
+     591
+    ],
+    "columnCount": 2
+   },
+   "empty": {
+    "hasEmpty": true,
+    "caveat": "未改变。请清除或调整筛选。 清除筛选 资格待确认不表示符合资格。奖励保留原币种及原口径，不加总。 尚未选中候"
+   },
+   "labels390": {
+    "tds": 96,
+    "labelled": 96,
+    "sample": [
+     "候选机会",
+     "外部截止候选"
+    ]
+   }
+  }
+ },
+ "verdicts": {
+  "C01": {
+   "K_pattern": [
+    50,
+    31,
+    50,
+    50,
+    50,
+    31,
+    31,
+    50,
+    31,
+    50,
+    31,
+    31,
+    50,
+    31,
+    31,
+    50,
+    31,
+    31,
+    50,
+    50,
+    50,
+    31,
+    50,
+    31
+   ],
+   "M_pattern": [
+    48,
+    29,
+    48,
+    48,
+    29,
+    29,
+    29,
+    29,
+    29,
+    48,
+    29,
+    29,
+    48,
+    29,
+    29,
+    29,
+    29,
+    29,
+    29,
+    48,
+    48,
+    29,
+    48,
+    29
+   ],
+   "K_equals_P": true,
+   "K_equals_M": false,
+   "K_distinctOffs": [
+    31,
+    50
+   ],
+   "M_distinctOffs": [
+    29,
+    48
+   ],
+   "K_counts": {
+    "31": 12,
+    "50": 12
+   },
+   "M_counts": {
+    "29": 16,
+    "48": 8
+   },
+   "K_offSpread": 19,
+   "M_offSpread": 19,
+   "M_minus_K_per_row": [
+    -2,
+    -2,
+    -2,
+    -2,
+    -21,
+    -2,
+    -2,
+    -21,
+    -2,
+    -2,
+    -2,
+    -2,
+    -2,
+    -2,
+    -2,
+    -21,
+    -2,
+    -2,
+    -21,
+    -2,
+    -2,
+    -2,
+    -2,
+    -2
+   ]
+  },
+  "A07": {
+   "K": {
+    "columnCount": 2,
+    "factsDisplay": [
+     "contents"
+    ],
+    "factsCols": [
+     "1fr 1fr"
+    ],
+    "leftCardH": 770,
+    "leftAlign": "start"
+   },
+   "M": {
+    "columnCount": 2,
+    "factsDisplay": [
+     "grid"
+    ],
+    "factsCols": [
+     "338.562px 338.562px"
+    ],
+    "leftCardH": 962,
+    "leftAlign": "auto"
+   },
+   "P": {
+    "columnCount": 2,
+    "factsDisplay": [
+     "contents"
+    ],
+    "factsCols": [
+     "1fr 1fr"
+    ],
+    "leftCardH": 770,
+    "leftAlign": "start"
+   }
+  },
+  "A05": {
+   "K_equals_M": true,
+   "K_equals_P": true,
+   "halfwidth_colon_records": {
+    "K": [
+     "O001",
+     "O002",
+     "O003",
+     "O011",
+     "O016",
+     "O018"
+    ],
+    "M": [
+     "O001",
+     "O002",
+     "O003",
+     "O011",
+     "O016",
+     "O018"
+    ],
+    "P": [
+     "O001",
+     "O002",
+     "O003",
+     "O011",
+     "O016",
+     "O018"
+    ]
+   },
+   "sample_O002": {
+    "K": "原始值：2026-12-22T10:59:00Z",
+    "M": "原始值：2026-12-22T10:59:00Z",
+    "P": "原始值：2026-12-22T10:59:00Z"
+   }
+  },
+  "checked_on": {
+   "K": 0,
+   "M": 24,
+   "P": 0
+  },
+  "empty_caveat": {
+   "K": "未改变。请清除或调整筛选。 清除筛选 资格待确认不表示符合资格。奖励保留原币种及原口径，不加总。 尚未选中候",
+   "M": "除或调整筛选。 清除筛选 资格 UNKNOWN 不表示符合资格。奖励保留原币种及原口径，不加总。 尚未选中候",
+   "P": "未改变。请清除或调整筛选。 清除筛选 资格待确认不表示符合资格。奖励保留原币种及原口径，不加总。 尚未选中候"
+  },
+  "labels390": {
+   "K": {
+    "tds": 96,
+    "labelled": 96,
+    "sample": [
+     "候选机会",
+     "外部截止候选"
+    ]
+   },
+   "M": {
+    "tds": 96,
+    "labelled": 0,
+    "sample": []
+   },
+   "P": {
+    "tds": 96,
+    "labelled": 96,
+    "sample": [
+     "候选机会",
+     "外部截止候选"
+    ]
+   }
+  }
+ }
+}

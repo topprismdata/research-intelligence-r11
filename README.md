@@ -35,7 +35,7 @@
 |---|---|
 | `design_a{6..19}_review/` | **Design A 线迭代轮次**。每轮自带 manifest、闸门脚本、三相位检查、盲评包 |
 | `design_a18_review/` | **当前冻结态**（A18）。已登记进根 registry |
-| `design_a19_review/` | **进行中候选**（A19）。盲评轮未闭合 ⇒ **未冻结、未登记根 registry** |
+| `design_a19_review/` | **进行中候选**（A19）。盲评轮**已闭合**（3 席 27 条子主张、六桶穷尽，账本与记录均有机器校验）⇒ **未冻结、未登记根 registry**（晋级与登记待所有者裁决） |
 | `reviews/` | 治理台账：所有者裁决、勘误层、评审账本、WP 审计 |
 | `delivery_selfuse_2026-12-07/` | 自用交付包（冻结 UI + 数据 + README + 公开未关闭清单） |
 | `r11_pkg/` `r12_pkg/` `round2/` `round3/` | R11/R12 功能线交付包与整改轮 |

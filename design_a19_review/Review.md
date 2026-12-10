@@ -146,12 +146,13 @@
 **三席 K−M 全为正** ⇒ K 稳定优于参考件 M。按冻结规则，**均值只作方向性信号**，判停靠绿套件 + 逐条实测裁定（§4 / 账本）。
 
 **子主张裁决**：`a19_ledger.md` 枚举 **27 条**带缺陷主张（席 A 10 / 席 B 8 / 席 C 9），分六桶穷尽：
-reference-side **21** · advisor-misread **3** · candidate-specific **1** · shared-K-and-M **1** · known-leftover **1** · inherited-from-parent **0**。
+reference-side **21** · advisor-misread **3** · candidate-specific **0** · shared-K-and-M **2** · known-leftover **1** · inherited-from-parent **0**。
 `check_ledger_a19.py` 结构校验 **OK** + 变异测试 **10 / 10 全 caught**。
+（桶数经 §13 追记复桶：C01 由 `candidate-specific` 改判 `shared-K-and-M`。）
 
 **结论（不依赖盲评均值）**：K 的优势不是席位偏好，而是 **M（参考件）一侧的真实缺陷被 K 修掉 / 本地化**——
 `UNKNOWN` / `checked_on` 原始 token、footer 出视口、移动丢字段标签、`重置` 独行**全部只在 M 侧**（reference-side 21 条）；
-K 侧仅 **1 条 candidate-specific**（C01「查看证据 →」链接轻度 ragged，cosmetic）。
+**K 侧候选特有缺陷 = 0 条**（原记 1 条 C01，经逐特征复算后改判，见 §13 追记）。
 K 与父候选 P 在 390 / 1024 视图**逐像素相同** ⇒ 本轮改动未在这些视图引入新缺陷。
 
 ---
@@ -244,6 +245,8 @@ A7_CONTROL 通过 54 / 103；RED_A18 通过 94 / 103；GREEN_A19 通过 103 / 10
 | 席位判决原文 | `adv_a19_a.txt` · `adv_a19_b.txt` · `adv_a19_c.txt`（逐字归档，含 K/M 均值与最低分） |
 | 可采信性闸门 | `check_admissibility_a19.py`（页面特有 token ≥ 4 ⇒ 席位真看了图；三席 seen = 52 / 59 / 58） |
 | 账本校验 / 记录核对 | `check_ledger_a19.py`（含变异测试）· `check_record_a19.py`（含工件级变异测试） |
+| 复桶复测仪 / 产物 | `measure_rebuckets_a19.py` → `adjudication_rebucket_A19.json`（K/M/P 同尺：详情列数 · 行内偏移 · 原始值 · 原始 token · 移动标签） |
+| 复桶校验器 | `check_rebucket_a19.py`（核对归档实测 ↔ 账本 ↔ 记录，含变异测试 10/10） |
 | 裁定测量仪 | `measure_adjudication_a19.py` → `adjudication_A19.json` |
 | 包清单 / 复现入口 | `make_manifest_a19.py` · `reproduce.sh` |
 
@@ -272,7 +275,7 @@ A7_CONTROL 通过 54 / 103；RED_A18 通过 94 / 103；GREEN_A19 通过 103 / 10
 
 ### 12.3 证据
 
-`python3 check_record_a19.py --mutation-self-test` ⇒ M1 / M2 / M3 / M3b / M4 **全 caught，uncaught 0**（修前 5 个里漏网 1 个）。
+`python3 check_record_a19.py --mutation-self-test` ⇒ M1 / M2 / M3 / M3b / M4 **全 caught，uncaught 0**（修前 **4** 个里漏网 1 个；M3b 是本次新增）。
 
 ### 12.4 未变（逐条复核）
 
@@ -281,3 +284,52 @@ A7_CONTROL 通过 54 / 103；RED_A18 通过 94 / 103；GREEN_A19 通过 103 / 10
 ### 12.5 交叉引用澄清
 
 本文件 §8「按 §12 的纪律，registry 跟随所有者关于*何时*登记的决定」指的是 **A18 `Review.md` §12**（冻结后追记），**不是**本文件；本文件 §12 即本追记。
+
+---
+
+## 13. 追记（2026-12-10：盲评账本**复桶**，**C01 改判**）
+
+盲评轮的分桶结论经**逐特征复测**后有 **1 条改判**。**候选字节、父件、参考件、三相位结果、像素恒等三腿、
+席位判决原文一律未改**；改的只是**账本的一处分桶**与**由此而来的那一句结论**。
+
+### 13.1 改了什么
+
+| 位置 | 原写 | 改后 |
+|---|---|---|
+| 账本 C01 的桶 | `candidate-specific` | `shared-K-and-M` |
+| 桶 A / 桶 B 计数 | 1 / 1 | **0 / 2** |
+| 账本 §4 结论 2 | K 侧未处理的候选特有缺陷 = **1** 条 | = **0** 条 |
+| 本文件 §6 子主张裁决 | candidate-specific **1** · shared-K-and-M **1** | candidate-specific **0** · shared-K-and-M **2** |
+
+子主张总数仍 **27**，六桶仍穷尽；reference-side 21 / advisor-misread 3 / known-leftover 1 / inherited-from-parent 0 **均不变**。
+
+### 13.2 原来的判错在哪
+
+原依据写的是「K 列表@1440 与 P 异（1397px）⇒ 候选侧形态」。那 1397px **全部**来自 F2 的**颜色**改动，
+而颜色**不可能**挪动链接落点 ⇒ 把**视图级**「K≠P」当成了**特征级**「K≠P」。
+
+A19 相对父候选 P 的**全部**改动只有：5 个颜色值 + 1 个 `h3→h2` + 1 个空值守卫 —— **列表行模板逐字节未动**。
+
+### 13.3 复测（可复算）
+
+仪器 `measure_rebuckets_a19.py` → 产物 `adjudication_rebucket_A19.json`（K / M / P 同尺）：
+
+- **C01（改判）**：「查看证据 →」相对**行顶**的偏移 —— K = {31: 12 行, 50: 12 行}；**K 与 P 的逐行图案完全相同**；
+  M = {29: 16 行, 48: 8 行}；两侧 spread 同为 **19px** ⇒ 本轮未引入 **且** 非候选独有。
+- **A05（不变）**：24 条记录「原始值：」逐条渲染 **K == M == P**；分隔符为**全角 U+FF1A**，
+  半角冒号只出现在 ISO 时间戳**内部**（6 条记录），属数据驱动。
+- **A07（不变）**：K/P `.a-facts{display:contents}` ⇒ 六区块 **3+2 两列**；M `.a-facts{display:grid}` ⇒
+  **4 块堆在左列**（末块 y=1003 vs K 780），左卡高 962px vs K 770px ⇒ 「单列长条」成立。
+- **A04 / B04 / C09（不变）**：`checked_on` M **24/24** 条含、K 0/24、P 0/24。
+- **A03 / A06 / B03 / B06 / C08（不变）**：空态脚注 K/P「资格待确认…」、M「资格 **UNKNOWN**…」。
+- **A08 / B08 / C05（不变）**：390 端 `td[data-label]` K **96/96**、M **0/96**、P 96/96。
+
+### 13.4 方法论更正
+
+**「K≡P」必须逐特征复算，不能用视图级像素差代替。** 本轮 F2 只改颜色 ⇒ 1440 视图像素差 > 0，
+但**布局类**特征与 P 完全相同。⇒ 落在 1440 的 **K 侧布局类**断言，须在 K/M/P 三侧用**同一台仪器**逐特征实测后再分桶。
+
+### 13.5 影响面
+
+C01 的处置从「修候选」改为「不修」。本轮范围（F1 / F2 / F3）本就未含此项 ⇒ **候选字节未改**；
+已交付的 `A19.html`、父件、参考件、三相位结果、像素恒等三腿**一律不受影响**。
