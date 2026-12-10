@@ -19,6 +19,7 @@ D. **还原证明**（6 项）：把追记段落删掉 / 把 manifest 里的 Rev
 """
 
 import hashlib
+import io
 import pathlib
 import sys
 import zipfile
@@ -81,6 +82,25 @@ CHAIN_MEMBERS = {
 # A19：追记前 Review.md 的摘要 / 追记前 A19 清单的摘要
 A19_REVIEW_PRE = "a6169cd28e694b4fc18c2dd6773c2093bab368dc3904e967506836dede9bcb16"
 A19_MANIFEST_PRE = "16e3266deb284e67f5b05683f8f6003e4cbd685e130145b88fd0ff7e2a7c5e21"
+# ---- A19 §15（2026-12-11 扩展浏览器门禁）：条目集**变了**（新增 7 个证据文件）⇒ 锚点随之更新 ----
+# §15 追加前的 Review.md 摘要（= §14 态）
+A19_REVIEW_PRE_S15 = "df4b31b9262945db534c0d3ac8343e5f3d40a41725c57b92b60c347fd6cf0ac7"
+# §14 态的 A19 清单摘要与冻结包摘要（**历史登记值**，用于「整轮可还原」的证明）
+A19_MANIFEST_S14 = "438c3673704ae736658eebb81541bfc094a0a12ea5f6d7d8123da3a2f6122bdf"
+A19_ZIP_S14 = "b50cfe0ccc905fb313b335ef28de38e812cdcba29935e00f87489fbc4d63eb67"
+# 冻结锚点：当前 131 条清单里把 Review.md 那一行换回旧摘要后的清单摘要
+A19_MANIFEST_X = "35bf5b17bd5740acd91171c8bc37744c2b898a3c9515f94aaf123a2cb8560660"  # Review.md = §14 前
+A19_MANIFEST_Y = "3760bf701eb1f3a98adcbe568206f694a6c0866819a9815d4a75e95a8adcd046"  # Review.md = §15 前
+# §15 新增的 7 个证据文件（相对包目录；与清单里的名字一致）
+A19_S15_NEW_FILES = [
+    "gate_a19_extended.py",
+    "gate_A19_extended.json",
+    "vendor/axe.min.js",
+    "shots/A19/print_chromium.png",
+    "shots/A19/print_webkit.png",
+    "shots/A19/reflow320_chromium.png",
+    "shots/A19/reflow320_webkit.png",
+]
 # A18：追记前 Review.md 的摘要 / §12 之前的摘要 / 追记前 A18 清单的摘要
 A18_REVIEW_PRE = "9c32f72cfb60ffe9dabcbc6b1bd6ef0db261d96ad60918b08c0ccdceab4325f9"
 A18_REVIEW_PRE_S12 = "7865049d581c8d845b7d647e070c69254cdb7f91cf23a4b584fbe3823590dd9d"
@@ -94,6 +114,7 @@ B5_PRE = "371862c2b29847258b900ab7fc47d6f0a50ce763f10a22dd0554c736fd267fde"
 # （如 A18 §12 是「（2026-12-10）：…」，A18 §13 是「（2026-12-10：…」），
 # 锚得太长会因一个字符之差而匹配不上。
 A19_S14_MARK = "\n## 14. 追记（2026-12-10"
+A19_S15_MARK = "\n## 15. 追记（2026-12-11"
 A18_S13_MARK = "\n## 13. 追记（2026-12-10"
 A18_S12_MARK = "\n## 12. 冻结后追记（2026-12-10"
 OWNER_PENDING_BLOCK_MARK = "\n> **2026-12-10 追记（§A 首行「已冻结于 A15」与上一块追记均已被取代）**"
@@ -207,9 +228,33 @@ def _cut(text: str, start_marker: str, end_marker: str | None = None) -> str | N
     return text[:i] + text[j:]
 
 
+def _swap_line(lines: list[str], member: str, old_digest: str) -> list[str]:
+    """把清单里 member 那一行的摘要换成 old_digest（其余行逐字不动）。"""
+    out = []
+    for line in lines:
+        digest, sep, name = line.partition("  ")
+        out.append(f"{old_digest}  {name}" if (sep and name.strip() == member) else line)
+    return out
+
+
+def _zip_digest(entries: list[tuple[str, bytes]]) -> str:
+    """按 `tools/rebuild_freeze_a19.py` 的**确定性**打包算法在内存里重打 zip，返回摘要（不落盘）。"""
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
+        for name, data in sorted(entries, key=lambda kv: kv[0]):
+            zi = zipfile.ZipInfo(filename=name, date_time=(1980, 1, 1, 0, 0, 0))
+            zi.compress_type = zipfile.ZIP_DEFLATED
+            zi.external_attr = 0o644 << 16
+            zi.create_system = 3
+            zf.writestr(zi, data)
+    return sha256_bytes(buf.getvalue())
+
+
 def check_d_restore_proofs() -> list[str]:
     problems: list[str] = []
     cases: list[tuple[str, pathlib.Path, str, str | None, str]] = [
+        ("A19 §15 删掉 ⇒ Review.md 还原到 §14 态",
+         ROOT / "design_a19_review/Review.md", A19_S15_MARK, None, A19_REVIEW_PRE_S15),
         ("A19 §14 删掉 ⇒ Review.md 还原",
          ROOT / "design_a19_review/Review.md", A19_S14_MARK, None, A19_REVIEW_PRE),
         ("A18 §13 删掉 ⇒ Review.md 还原",
@@ -232,11 +277,56 @@ def check_d_restore_proofs() -> list[str]:
         if got != want:
             problems.append(f"还原证明失败：{label} —— 得到 {got[:16]}…，期望 {want[:16]}…")
 
+    # ---- A19 清单级：条目集已因 §15 新增 7 个证据文件而变 ⇒ 锚点随之更新 ----
+    man = ROOT / "design_a19_review/MANIFEST.sha256"
+    cur = man.read_text(encoding="utf-8").splitlines(keepends=True)
+    dropped = [l for l in cur
+               if l.partition("  ")[2].strip() not in A19_S15_NEW_FILES]
+    if len(cur) - len(dropped) != len(A19_S15_NEW_FILES):
+        problems.append("A19 清单：§15 新增文件在清单里的条数与登记的 7 个不符")
+
+    def _man_digest(lines: list[str], old_digest: str) -> str:
+        return sha256_bytes("".join(_swap_line(lines, "Review.md", old_digest)).encode("utf-8"))
+
+    a19_man_cases = [
+        ("A19 清单：去掉 §15 新增的 7 行 + Review.md 摘要换回 §15 前的值 ⇒ 清单还原到 §14 态",
+         _man_digest(dropped, A19_REVIEW_PRE_S15), A19_MANIFEST_S14),
+        ("A19 清单：Review.md 摘要换回 §15 前的值 ⇒ 其余 130 项未动（冻结锚点）",
+         _man_digest(cur, A19_REVIEW_PRE_S15), A19_MANIFEST_Y),
+        ("A19 清单：Review.md 摘要换回 §14 前的值 ⇒ 其余 130 项未动（冻结锚点）",
+         _man_digest(cur, A19_REVIEW_PRE), A19_MANIFEST_X),
+    ]
+    for label, got, want in a19_man_cases:
+        if got != want:
+            problems.append(f"还原证明失败：{label} —— 得到 {got[:16]}…，期望 {want[:16]}…")
+
+    # ---- A19 冻结包级：按 §14 态的文件集在内存里重打 zip ⇒ 摘要回到 §14 态登记值 ----
+    pkg = "design_a19_review"
+    rev_text = (ROOT / pkg / "Review.md").read_text(encoding="utf-8")
+    rev_cut = _cut(rev_text, A19_S15_MARK, None)
+    if rev_cut is None:
+        problems.append("还原证明失败：A19 §15 段标记找不到（zip 级证明无法进行）")
+    else:
+        man_s14 = "".join(_swap_line(dropped, "Review.md", A19_REVIEW_PRE_S15)).encode("utf-8")
+        entries: list[tuple[str, bytes]] = []
+        for line in dropped:
+            digest, sep, name = line.partition("  ")
+            if not sep:
+                continue
+            member = name.strip()
+            if member == "Review.md":
+                data = rev_cut.encode("utf-8")
+            else:
+                data = (ROOT / pkg / member).read_bytes()
+            entries.append((f"{pkg}/{member}", data))
+        entries.append((f"{pkg}/MANIFEST.sha256", man_s14))
+        got = _zip_digest(entries)
+        if got != A19_ZIP_S14:
+            problems.append(f"还原证明失败：A19 冻结包按 §14 态文件集重打 ⇒ 得到 {got[:16]}…，"
+                            f"期望 {A19_ZIP_S14[:16]}…")
+
     # manifest 级：把 Review.md 那一行换回旧摘要 ⇒ 清单摘要回到追记前
     man_cases = [
-        ("A19 清单：Review.md 摘要换回旧值 ⇒ 清单还原",
-         ROOT / "design_a19_review/MANIFEST.sha256", "Review.md", A19_REVIEW_PRE,
-         A19_MANIFEST_PRE),
         ("A18 清单：Review.md 摘要换回旧值 ⇒ 清单还原",
          ROOT / "design_a18_review/MANIFEST.sha256", "Review.md", A18_REVIEW_PRE,
          A18_MANIFEST_PRE),
@@ -266,7 +356,7 @@ def main() -> int:
         ("A. 根 registry 成员集（23 条）逐条复算", check_a_registry),
         ("B. 五份 package manifest 逐条复算", check_b_manifests),
         ("C. 两个冻结包的 zip 自洽", check_c_zips),
-        ("D. 还原证明（5 段删改 + 2 条清单换摘要）", check_d_restore_proofs),
+        ("D. 还原证明（6 段删改 + 3 条清单换摘要 + 1 条冻结包内存重打）", check_d_restore_proofs),
     ]
     failed = 0
     for title, fn in groups:

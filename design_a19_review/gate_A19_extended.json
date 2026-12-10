@@ -1,0 +1,1195 @@
+{
+ "target": "A19.html",
+ "target_sha256": "faa33f9166905c844d75cc800aa1aaf7362b3fe19852cb6937efed9a757f5f2a",
+ "axe_path": "vendor/axe.min.js",
+ "axe_sha256": "29348999450cdf2849a8e70b7912fc2da85a849da39c0d0d5394f51d4a9ed95c",
+ "harness_dir": ".",
+ "measure_fn_source": "gate_a19_file_nav.py:MEASURE_FN (imported, not copied)",
+ "wcag_tags": [
+  "wcag2a",
+  "wcag2aa",
+  "wcag21a",
+  "wcag21aa"
+ ],
+ "viewports": [
+  "1440x900",
+  "390x844"
+ ],
+ "dimensions": {
+  "D1_cross_browser": {
+   "chromium": {
+    "routes": {},
+    "viewports": {
+     "1440x900": {
+      "routes_listed": [
+       "overview",
+       "map",
+       "sources",
+       "trends",
+       "changes",
+       "opportunities",
+       "pipeline",
+       "calendar",
+       "projects",
+       "project",
+       "schedule",
+       "exceptions",
+       "workforce",
+       "profiles",
+       "assignments",
+       "resources",
+       "runs",
+       "perfpipe",
+       "perfresearch",
+       "perfwork",
+       "economics",
+       "history",
+       "assets",
+       "capabilities",
+       "decisions",
+       "compare",
+       "decisionhistory",
+       "search",
+       "knowledge-record",
+       "metric-dictionary",
+       "lifecycle"
+      ],
+      "state_count": 62,
+      "call_errors": [],
+      "measure_errors": [],
+      "console_errors": [],
+      "page_errors": [],
+      "request_failures": [],
+      "contrast_violation_total": 0,
+      "contrast_violation_states": [],
+      "heading_jump_states": [],
+      "a11y_issue_states": [],
+      "empty_states": []
+     },
+     "390x844": {
+      "routes_listed": [
+       "overview",
+       "map",
+       "sources",
+       "trends",
+       "changes",
+       "opportunities",
+       "pipeline",
+       "calendar",
+       "projects",
+       "project",
+       "schedule",
+       "exceptions",
+       "workforce",
+       "profiles",
+       "assignments",
+       "resources",
+       "runs",
+       "perfpipe",
+       "perfresearch",
+       "perfwork",
+       "economics",
+       "history",
+       "assets",
+       "capabilities",
+       "decisions",
+       "compare",
+       "decisionhistory",
+       "search",
+       "knowledge-record",
+       "metric-dictionary",
+       "lifecycle"
+      ],
+      "state_count": 62,
+      "call_errors": [],
+      "measure_errors": [],
+      "console_errors": [],
+      "page_errors": [],
+      "request_failures": [],
+      "contrast_violation_total": 0,
+      "contrast_violation_states": [],
+      "heading_jump_states": [],
+      "a11y_issue_states": [],
+      "empty_states": []
+     }
+    },
+    "verdict": "PASS"
+   },
+   "firefox": {
+    "available": false,
+    "launch_error": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process.",
+    "verdict": "NOT_COVERED"
+   },
+   "webkit": {
+    "routes": {},
+    "viewports": {
+     "1440x900": {
+      "routes_listed": [
+       "overview",
+       "map",
+       "sources",
+       "trends",
+       "changes",
+       "opportunities",
+       "pipeline",
+       "calendar",
+       "projects",
+       "project",
+       "schedule",
+       "exceptions",
+       "workforce",
+       "profiles",
+       "assignments",
+       "resources",
+       "runs",
+       "perfpipe",
+       "perfresearch",
+       "perfwork",
+       "economics",
+       "history",
+       "assets",
+       "capabilities",
+       "decisions",
+       "compare",
+       "decisionhistory",
+       "search",
+       "knowledge-record",
+       "metric-dictionary",
+       "lifecycle"
+      ],
+      "state_count": 62,
+      "call_errors": [],
+      "measure_errors": [],
+      "console_errors": [],
+      "page_errors": [],
+      "request_failures": [],
+      "contrast_violation_total": 0,
+      "contrast_violation_states": [],
+      "heading_jump_states": [],
+      "a11y_issue_states": [],
+      "empty_states": []
+     },
+     "390x844": {
+      "routes_listed": [
+       "overview",
+       "map",
+       "sources",
+       "trends",
+       "changes",
+       "opportunities",
+       "pipeline",
+       "calendar",
+       "projects",
+       "project",
+       "schedule",
+       "exceptions",
+       "workforce",
+       "profiles",
+       "assignments",
+       "resources",
+       "runs",
+       "perfpipe",
+       "perfresearch",
+       "perfwork",
+       "economics",
+       "history",
+       "assets",
+       "capabilities",
+       "decisions",
+       "compare",
+       "decisionhistory",
+       "search",
+       "knowledge-record",
+       "metric-dictionary",
+       "lifecycle"
+      ],
+      "state_count": 62,
+      "call_errors": [],
+      "measure_errors": [],
+      "console_errors": [],
+      "page_errors": [],
+      "request_failures": [],
+      "contrast_violation_total": 0,
+      "contrast_violation_states": [],
+      "heading_jump_states": [],
+      "a11y_issue_states": [],
+      "empty_states": []
+     }
+    },
+    "verdict": "PASS"
+   },
+   "not_covered": [
+    "firefox"
+   ],
+   "verdict": "PASS"
+  },
+  "D2_axe_core": {
+   "chromium": {
+    "axe_loaded": true,
+    "state_count": 62,
+    "violation_count": 0,
+    "violations_by_id": {},
+    "violations": [],
+    "verdict": "PASS"
+   },
+   "firefox": {
+    "available": false,
+    "launch_error": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process.",
+    "verdict": "NOT_COVERED"
+   },
+   "webkit": {
+    "axe_loaded": true,
+    "state_count": 62,
+    "violation_count": 0,
+    "violations_by_id": {},
+    "violations": [],
+    "verdict": "PASS"
+   },
+   "not_covered": [
+    "firefox"
+   ],
+   "verdict": "PASS"
+  },
+  "D3_tab_order": {
+   "chromium": {
+    "dom_tabbable_count": 22,
+    "positive_tabindex_elements": [],
+    "tab_sequence_length": 21,
+    "sequence_equals_dom_order": true,
+    "cycle_closed_by_wrapping": false,
+    "cycle_exited_document_at_end": true,
+    "left_document_before_cycle_complete": false,
+    "all_dom_tabbables_reached": true,
+    "unreached": [
+     [
+      "button",
+      "",
+      "navbtn.active",
+      "总览"
+     ]
+    ],
+    "focus_indicator_invisible_stops": [],
+    "focus_out_of_viewport_stops": [],
+    "sequence": [
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "navbtn",
+      "text": "市场洞察",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 166,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "navbtn",
+      "text": "机会管理",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 166,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "navbtn",
+      "text": "科研项目",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 166,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "navbtn",
+      "text": "科研团队",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 166,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "navbtn",
+      "text": "经营分析",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 166,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "navbtn",
+      "text": "知识中心",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 166,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "navbtn",
+      "text": "决策中心",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 166,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "input",
+      "id": "search",
+      "cls": "",
+      "text": "",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 260,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "real",
+      "cls": "on",
+      "text": "候选台账",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "rgba(21, 45, 60, 0.082) 0px 1px 3px 0px",
+      "focusIndicatorVisible": true,
+      "w": 60,
+      "h": 28,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "demo",
+      "cls": "",
+      "text": "演示沙盒",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 66,
+      "h": 28,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "btn",
+      "text": "✦ Agent",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 70,
+      "h": 35,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "worktab.active",
+      "text": "今日经营",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "rgb(36, 103, 141) 0px -2px 0px 0px inset",
+      "focusIndicatorVisible": true,
+      "w": 66,
+      "h": 33,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "a-button",
+      "text": "全部候选 →",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 103,
+      "h": 36,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "a-row-O008",
+      "cls": "a-name",
+      "text": "Dis-Chem Product Data Enrichme",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "rgba(23, 101, 144, 0.14) 0px 0px 0px 3px inset",
+      "focusIndicatorVisible": true,
+      "w": 225,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "a-row-O010",
+      "cls": "a-name",
+      "text": "Starlight Arena",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "rgba(23, 101, 144, 0.14) 0px 0px 0px 3px inset",
+      "focusIndicatorVisible": true,
+      "w": 114,
+      "h": 21,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "a-row-O020",
+      "cls": "a-name",
+      "text": "GenAI for Good · Cities Editio",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "rgba(23, 101, 144, 0.14) 0px 0px 0px 3px inset",
+      "focusIndicatorVisible": true,
+      "w": 225,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "a-row-O021",
+      "cls": "a-name",
+      "text": "Underwater Vessel Noise Challe",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "rgba(23, 101, 144, 0.14) 0px 0px 0px 3px inset",
+      "focusIndicatorVisible": true,
+      "w": 225,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "a-row-O002",
+      "cls": "a-name",
+      "text": "Huawei ICPC Online Challenge 2",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "rgba(23, 101, 144, 0.14) 0px 0px 0px 3px inset",
+      "focusIndicatorVisible": true,
+      "w": 225,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "a-row-O001",
+      "cls": "a-name",
+      "text": "FrontierOR Challenge",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "rgba(23, 101, 144, 0.14) 0px 0px 0px 3px inset",
+      "focusIndicatorVisible": true,
+      "w": 158,
+      "h": 21,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "a",
+      "id": "",
+      "cls": "a-source-link",
+      "text": "Codeforces · 来源入口 ↗",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 160,
+      "h": 17,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "a-button.a-primary",
+      "text": "进入候选列表 →",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 328,
+      "h": 38,
+      "inViewport": true
+     }
+    ],
+    "dom_order": [
+     [
+      "button",
+      "",
+      "navbtn.active",
+      "总览"
+     ],
+     [
+      "button",
+      "",
+      "navbtn",
+      "市场洞察"
+     ],
+     [
+      "button",
+      "",
+      "navbtn",
+      "机会管理"
+     ],
+     [
+      "button",
+      "",
+      "navbtn",
+      "科研项目"
+     ],
+     [
+      "button",
+      "",
+      "navbtn",
+      "科研团队"
+     ],
+     [
+      "button",
+      "",
+      "navbtn",
+      "经营分析"
+     ],
+     [
+      "button",
+      "",
+      "navbtn",
+      "知识中心"
+     ],
+     [
+      "button",
+      "",
+      "navbtn",
+      "决策中心"
+     ],
+     [
+      "input",
+      "search",
+      "",
+      ""
+     ],
+     [
+      "button",
+      "real",
+      "on",
+      "候选台账"
+     ],
+     [
+      "button",
+      "demo",
+      "",
+      "演示沙盒"
+     ],
+     [
+      "button",
+      "",
+      "btn",
+      "✦ Agent"
+     ],
+     [
+      "button",
+      "",
+      "worktab.active",
+      "今日经营"
+     ],
+     [
+      "button",
+      "",
+      "a-button",
+      "全部候选 →"
+     ],
+     [
+      "button",
+      "a-row-O008",
+      "a-name",
+      "Dis-Chem Product Data Enrichme"
+     ],
+     [
+      "button",
+      "a-row-O010",
+      "a-name",
+      "Starlight Arena"
+     ],
+     [
+      "button",
+      "a-row-O020",
+      "a-name",
+      "GenAI for Good · Cities Editio"
+     ],
+     [
+      "button",
+      "a-row-O021",
+      "a-name",
+      "Underwater Vessel Noise Challe"
+     ],
+     [
+      "button",
+      "a-row-O002",
+      "a-name",
+      "Huawei ICPC Online Challenge 2"
+     ],
+     [
+      "button",
+      "a-row-O001",
+      "a-name",
+      "FrontierOR Challenge"
+     ],
+     [
+      "a",
+      "",
+      "a-source-link",
+      "Codeforces · 来源入口 ↗"
+     ],
+     [
+      "button",
+      "",
+      "a-button.a-primary",
+      "进入候选列表 →"
+     ]
+    ],
+    "verdict": "PASS"
+   },
+   "firefox": {
+    "available": false,
+    "launch_error": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process.",
+    "verdict": "NOT_COVERED"
+   },
+   "webkit": {
+    "available": false,
+    "verdict": "NOT_COVERED",
+    "reason": "keyboard Tab unusable in this engine build (minimal-page control failed) — environment gap, not a candidate defect",
+    "tab_capability_probe_activeElement": "",
+    "tab_capability_probe_expected": "__t_b",
+    "tab_capability_probe_page": "minimal (no candidate content)"
+   },
+   "not_covered": [
+    "firefox",
+    "webkit"
+   ],
+   "verdict": "PASS"
+  },
+  "D4_print": {
+   "chromium": {
+    "clientWidth": 1440,
+    "scrollWidth": 1440,
+    "horizontalScroll": false,
+    "overflowOffenders": [],
+    "overflowOffenderCount": 0,
+    "textLen": 1351,
+    "screenshot": "shots/A19/print_chromium.png",
+    "verdict": "PASS"
+   },
+   "firefox": {
+    "available": false,
+    "launch_error": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process.",
+    "verdict": "NOT_COVERED"
+   },
+   "webkit": {
+    "clientWidth": 1440,
+    "scrollWidth": 1440,
+    "horizontalScroll": false,
+    "overflowOffenders": [],
+    "overflowOffenderCount": 0,
+    "textLen": 1351,
+    "screenshot": "shots/A19/print_webkit.png",
+    "verdict": "PASS"
+   },
+   "not_covered": [
+    "firefox"
+   ],
+   "verdict": "PASS"
+  },
+  "D5_reduced_motion": {
+   "chromium": {
+    "reduceMatches": true,
+    "animatedElements": [],
+    "animatedCount": 0,
+    "control_injected_animatedCount": 246,
+    "control_detected": true,
+    "after_uninject_animatedCount": 0,
+    "control_reverted": true,
+    "verdict": "PASS"
+   },
+   "firefox": {
+    "available": false,
+    "launch_error": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process.",
+    "verdict": "NOT_COVERED"
+   },
+   "webkit": {
+    "reduceMatches": true,
+    "animatedElements": [],
+    "animatedCount": 0,
+    "control_injected_animatedCount": 223,
+    "control_detected": true,
+    "after_uninject_animatedCount": 0,
+    "control_reverted": true,
+    "verdict": "PASS"
+   },
+   "not_covered": [
+    "firefox"
+   ],
+   "verdict": "PASS"
+  },
+  "D6_dark": {
+   "chromium": {
+    "darkMatches": true,
+    "bodyBg": [
+     243,
+     245,
+     247
+    ],
+    "bodyBgLuminance": 0.911,
+    "htmlColorScheme": "normal",
+    "supportsDark": false,
+    "textLen": 1351,
+    "contrast_violations_dark": 0,
+    "control_bodyBgLuminance": 0.005,
+    "control_detected": true,
+    "verdict": "RECORDED"
+   },
+   "firefox": {
+    "available": false,
+    "launch_error": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process.",
+    "verdict": "NOT_COVERED"
+   },
+   "webkit": {
+    "darkMatches": true,
+    "bodyBg": [
+     243,
+     245,
+     247
+    ],
+    "bodyBgLuminance": 0.911,
+    "htmlColorScheme": "normal",
+    "supportsDark": false,
+    "textLen": 1351,
+    "contrast_violations_dark": 0,
+    "control_bodyBgLuminance": 0.005,
+    "control_detected": true,
+    "verdict": "RECORDED"
+   },
+   "not_covered": [
+    "firefox"
+   ],
+   "verdict": "RECORDED"
+  },
+  "D7_reflow": {
+   "chromium": {
+    "clientWidth": 320,
+    "scrollWidth": 320,
+    "horizontalScroll": false,
+    "overflowOffenders": [
+     {
+      "tag": "div",
+      "id": "nav",
+      "cls": "",
+      "left": 33,
+      "right": 336,
+      "w": 303
+     },
+     {
+      "tag": "button",
+      "id": "",
+      "cls": "navbtn",
+      "left": 299,
+      "right": 336,
+      "w": 37
+     },
+     {
+      "tag": "svg",
+      "id": "",
+      "cls": "",
+      "left": 309,
+      "right": 326,
+      "w": 17
+     },
+     {
+      "tag": "path",
+      "id": "",
+      "cls": "",
+      "left": 310,
+      "right": 325,
+      "w": 14
+     }
+    ],
+    "overflowOffenderCount": 4,
+    "textLen": 1252,
+    "screenshot": "shots/A19/reflow320_chromium.png",
+    "control_horizontalScroll": true,
+    "control_offenderCount": 5,
+    "control_detected": true,
+    "verdict": "PASS"
+   },
+   "firefox": {
+    "available": false,
+    "launch_error": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process.",
+    "verdict": "NOT_COVERED"
+   },
+   "webkit": {
+    "clientWidth": 320,
+    "scrollWidth": 320,
+    "horizontalScroll": false,
+    "overflowOffenders": [
+     {
+      "tag": "div",
+      "id": "nav",
+      "cls": "",
+      "left": 33,
+      "right": 336,
+      "w": 303
+     },
+     {
+      "tag": "button",
+      "id": "",
+      "cls": "navbtn",
+      "left": 299,
+      "right": 336,
+      "w": 37
+     },
+     {
+      "tag": "svg",
+      "id": "",
+      "cls": "",
+      "left": 309,
+      "right": 326,
+      "w": 17
+     },
+     {
+      "tag": "path",
+      "id": "",
+      "cls": "",
+      "left": 310,
+      "right": 325,
+      "w": 14
+     }
+    ],
+    "overflowOffenderCount": 4,
+    "textLen": 1252,
+    "screenshot": "shots/A19/reflow320_webkit.png",
+    "control_horizontalScroll": true,
+    "control_offenderCount": 5,
+    "control_detected": true,
+    "verdict": "PASS"
+   },
+   "not_covered": [
+    "firefox"
+   ],
+   "verdict": "PASS"
+  },
+  "D8_touch": {
+   "chromium": {
+    "route_before": "overview",
+    "tapped_button": {
+     "i": 1,
+     "route": "map",
+     "t": ""
+    },
+    "route_after": "map",
+    "tap_ok": true,
+    "tap_error": null,
+    "route_changed": true,
+    "route_reached_expected": true,
+    "tap_target_count": 17,
+    "tap_targets_under_24px": [
+     {
+      "tag": "button",
+      "cls": "link",
+      "w": 162,
+      "h": 19
+     },
+     {
+      "tag": "button",
+      "cls": "link",
+      "w": 152,
+      "h": 19
+     }
+    ],
+    "tap_targets_under_24px_count": 2,
+    "target_size_standard_note": "WCAG 2.1 AA 无最小点尺寸要求（2.5.5 Target Size (Enhanced) 属 AAA）；WCAG 2.2 AA 的 2.5.8（24x24 CSS px）不属本项目判据口径 ⇒ 尺寸只作**记录**，不作闸门",
+    "verdict": "PASS"
+   },
+   "firefox": {
+    "available": false,
+    "launch_error": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process.",
+    "verdict": "NOT_COVERED"
+   },
+   "webkit": {
+    "route_before": "overview",
+    "tapped_button": {
+     "i": 1,
+     "route": "map",
+     "t": ""
+    },
+    "route_after": "map",
+    "tap_ok": true,
+    "tap_error": null,
+    "route_changed": true,
+    "route_reached_expected": true,
+    "tap_target_count": 17,
+    "tap_targets_under_24px": [
+     {
+      "tag": "button",
+      "cls": "link",
+      "w": 162,
+      "h": 19
+     },
+     {
+      "tag": "button",
+      "cls": "link",
+      "w": 152,
+      "h": 19
+     }
+    ],
+    "tap_targets_under_24px_count": 2,
+    "target_size_standard_note": "WCAG 2.1 AA 无最小点尺寸要求（2.5.5 Target Size (Enhanced) 属 AAA）；WCAG 2.2 AA 的 2.5.8（24x24 CSS px）不属本项目判据口径 ⇒ 尺寸只作**记录**，不作闸门",
+    "verdict": "PASS"
+   },
+   "not_covered": [
+    "firefox"
+   ],
+   "verdict": "PASS"
+  }
+ },
+ "controls": {
+  "chromium": {
+   "contrast_before": 0,
+   "contrast_after_injected": 8,
+   "contrast_control_detected": true,
+   "axe_violations_under_injection": [
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 1,
+     "targets": [
+      "#__ctl_empty"
+     ]
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 8,
+     "targets": [
+      "button[title=\"总览\"] > span",
+      "button[onclick=\"go('map')\"] > span",
+      "button[onclick=\"go('opportunities')\"] > span"
+     ]
+    }
+   ],
+   "axe_control_detected": true,
+   "axe_ids": [
+    "button-name",
+    "color-contrast"
+   ]
+  },
+  "firefox": {
+   "available": false,
+   "launch_error": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process.",
+   "verdict": "NOT_COVERED"
+  },
+  "webkit": {
+   "contrast_before": 0,
+   "contrast_after_injected": 8,
+   "contrast_control_detected": true,
+   "axe_violations_under_injection": [
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 1,
+     "targets": [
+      "#__ctl_empty"
+     ]
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 8,
+     "targets": [
+      "button[title=\"总览\"] > span",
+      "button[onclick=\"go('map')\"] > span",
+      "button[onclick=\"go('opportunities')\"] > span"
+     ]
+    }
+   ],
+   "axe_control_detected": true,
+   "axe_ids": [
+    "button-name",
+    "color-contrast"
+   ]
+  }
+ },
+ "controls_not_covered": [
+  "firefox"
+ ],
+ "controls_verdict": "PASS",
+ "dimension_verdicts": {
+  "D1_cross_browser": "PASS",
+  "D2_axe_core": "PASS",
+  "D3_tab_order": "PASS",
+  "D4_print": "PASS",
+  "D5_reduced_motion": "PASS",
+  "D6_dark": "RECORDED",
+  "D7_reflow": "PASS",
+  "D8_touch": "PASS"
+ },
+ "engines_not_launchable": [
+  "firefox"
+ ],
+ "not_covered_engines": [
+  "firefox"
+ ],
+ "not_covered_reasons": {
+  "firefox": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process."
+ },
+ "dimension_gaps": [
+  {
+   "dimension": "D1_cross_browser",
+   "engine": "firefox",
+   "reason": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process."
+  },
+  {
+   "dimension": "D2_axe_core",
+   "engine": "firefox",
+   "reason": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process."
+  },
+  {
+   "dimension": "D3_tab_order",
+   "engine": "firefox",
+   "reason": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process."
+  },
+  {
+   "dimension": "D3_tab_order",
+   "engine": "webkit",
+   "reason": "keyboard Tab unusable in this engine build (minimal-page control failed) — environment gap, not a candidate defect"
+  },
+  {
+   "dimension": "D4_print",
+   "engine": "firefox",
+   "reason": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process."
+  },
+  {
+   "dimension": "D5_reduced_motion",
+   "engine": "firefox",
+   "reason": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process."
+  },
+  {
+   "dimension": "D6_dark",
+   "engine": "firefox",
+   "reason": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process."
+  },
+  {
+   "dimension": "D7_reflow",
+   "engine": "firefox",
+   "reason": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process."
+  },
+  {
+   "dimension": "D8_touch",
+   "engine": "firefox",
+   "reason": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process."
+  }
+ ],
+ "engine_coverage": {
+  "chromium": "covered",
+  "firefox": "NOT_COVERED",
+  "webkit": "covered"
+ },
+ "overall": "PASS"
+}
