@@ -1,0 +1,10 @@
+--- A7_baseline.html ---
+FAIL P2@1440 table-viewport scroll restore (body range=118px, table scrollable=True)
+   before=[0, 930] saved=[0, 930] after=[0, 338]
+exit=1
+--- A14.html ---
+PASS P2@1440 table-viewport scroll restore (body range=0px, table scrollable=True)
+   before=[0, 930] saved=[0, 930] after=[0, 930]
+--- A15.html ---
+PASS P2@1440 table-viewport scroll restore (body range=0px, table scrollable=True)
+   before=[0, 930] saved=[0, 930] after=[0, 930]

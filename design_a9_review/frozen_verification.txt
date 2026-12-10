@@ -1,0 +1,24 @@
+Read-only frozen artifact verification — A9 round (2026-12-05)
+
+Sources verified locally (read-only, no writes):
+  ~/Downloads/Research_Intelligence_R11/round3/MANIFEST.sha256          66/66 OK, 0 mismatches
+  round3/ROI_R12_package/ROI_R12_MANIFEST.sha256                        6/6  OK, 0 mismatches
+  round3/ROI_R11_package/ROI_R11_MANIFEST.sha256                        4/4  OK, 0 mismatches
+  round3/TRS_v0.9.0-rc2/MANIFEST.sha256                               20/20 OK, 0 mismatches
+
+A8 candidate package (scored candidate behind the FAIL verdict, read-only):
+  design_a8_review/MANIFEST.sha256                                     33/33 OK, 0 mismatches
+  (28 phase artifacts listed by that manifest were absent from the staged
+   directory; they were restored byte-exact from the local build directory
+   /tmp/roi-a8-x and each restored file was hash-checked against the
+   manifest before copying. A8.html itself was NOT modified:
+   sha256 e06d3c91b05f25be2831def6ddabad82f0d944f77c6f6bbc5535a1ab8175f354)
+
+A9 candidate package:
+  design_a9_review/MANIFEST.sha256                                     verified OK (see MANIFEST.sha256)
+
+No frozen artifact was written or modified during A9.
+A9 is a NEW candidate: /tmp/roi-a9-x/A9.html
+  sha256 360fdc16e823168201d57bbcd3df853af17dc230a88d1c1f5141e24be250fd92
+A8.html, A7_baseline.html, the advisor packet /tmp/roi-advisor-a8-packet/ and
+/tmp/roi-a8-x were left untouched as provenance.

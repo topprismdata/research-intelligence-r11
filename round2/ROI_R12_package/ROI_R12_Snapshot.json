@@ -1,0 +1,24 @@
+{
+  "as_of": "2026-12-05",
+  "old_count": 15,
+  "new_count": 9,
+  "candidate_count": 24,
+  "r12_leads": 16,
+  "not_admitted": 7,
+  "source_count": 35,
+  "surveyed_sources": 11,
+  "eligibility_unknown": 24,
+  "geography_known": 3,
+  "geography_unknown": 21,
+  "nominal_cash_subset": null,
+  "cash_subset_ids": [],
+  "cash_subset_scope": "已撤销：不是有效现金奖池、不是当前可争取额，无对应 metric_id；“选定样本历史及当前名义公布现金额”定义本身亦未获得 metric_id。",
+  "priority_counts": {
+    "重点": 2,
+    "储备": 1,
+    "观察": 13,
+    "快速筛查": 5,
+    "待核验": 3
+  },
+  "cash_subset_status": "RETRACTED"
+}

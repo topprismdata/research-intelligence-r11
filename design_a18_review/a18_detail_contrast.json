@@ -1,0 +1,380 @@
+{
+ "A18_candidate": {
+  "file": "/tmp/roi-advisor-a18-packet/K_4_detail_1440.png",
+  "band_row": 679,
+  "main_mid_x": 583,
+  "gutter_x": 208,
+  "rail_mid_x": 1184,
+  "leftover_rgb": [
+   245,
+   247,
+   248
+  ],
+  "page_rgb": [
+   245,
+   247,
+   248
+  ],
+  "rail_rgb": [
+   248,
+   250,
+   251
+  ],
+  "leftover_vs_page": 0,
+  "leftover_vs_rail": 3,
+  "page_vs_rail": 3,
+  "rule_run_at_rail_edge": [
+   952,
+   952,
+   [
+    216,
+    225,
+    229
+   ]
+  ],
+  "runs_at_band_row": [
+   [
+    0,
+    189,
+    [
+     19,
+     45,
+     59
+    ]
+   ],
+   [
+    190,
+    951,
+    [
+     245,
+     247,
+     248
+    ]
+   ],
+   [
+    953,
+    970,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    972,
+    1114,
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   [
+    1116,
+    1415,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    1416,
+    1439,
+    [
+     245,
+     247,
+     248
+    ]
+   ]
+  ],
+  "dom": {
+   "contentBottom": 631,
+   "mainRect": [
+    214,
+    275,
+    952,
+    648
+   ],
+   "railRect": [
+    952,
+    275,
+    1416,
+    728
+   ],
+   "gridRect": [
+    214,
+    273,
+    1416,
+    728
+   ],
+   "mainH": 373,
+   "railH": 454,
+   "band": 97,
+   "slack": 17,
+   "gridBg": "rgba(0, 0, 0, 0)",
+   "gridBorderBottom": "0px",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "mainBorderBottom": "1px",
+   "mainAlignSelf": "start",
+   "railBg": "rgb(248, 250, 251)",
+   "railBorderBottom": "1px",
+   "railBorderLeft": "1px",
+   "columns": "737.578px 464.422px"
+  },
+  "leftover_is_page": true,
+  "leftover_is_white": false
+ },
+ "A16_parent": {
+  "file": "/tmp/roi-advisor-a18-parent/P_4_detail_1440.png",
+  "band_row": 679,
+  "main_mid_x": 583,
+  "gutter_x": 208,
+  "rail_mid_x": 1184,
+  "leftover_rgb": [
+   255,
+   255,
+   255
+  ],
+  "page_rgb": [
+   245,
+   247,
+   248
+  ],
+  "rail_rgb": [
+   248,
+   250,
+   251
+  ],
+  "leftover_vs_page": 10,
+  "leftover_vs_rail": 7,
+  "page_vs_rail": 3,
+  "rule_run_at_rail_edge": [
+   952,
+   952,
+   [
+    216,
+    225,
+    229
+   ]
+  ],
+  "runs_at_band_row": [
+   [
+    0,
+    189,
+    [
+     19,
+     45,
+     59
+    ]
+   ],
+   [
+    190,
+    213,
+    [
+     245,
+     247,
+     248
+    ]
+   ],
+   [
+    214,
+    951,
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   [
+    953,
+    970,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    972,
+    1114,
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   [
+    1116,
+    1415,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    1416,
+    1439,
+    [
+     245,
+     247,
+     248
+    ]
+   ]
+  ],
+  "dom": {
+   "contentBottom": 631,
+   "mainRect": [
+    214,
+    275,
+    952,
+    727
+   ],
+   "railRect": [
+    952,
+    275,
+    1416,
+    727
+   ],
+   "gridRect": [
+    214,
+    273,
+    1416,
+    728
+   ],
+   "mainH": 453,
+   "railH": 453,
+   "band": 97,
+   "slack": 96,
+   "gridBg": "rgb(255, 255, 255)",
+   "gridBorderBottom": "1px",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "mainBorderBottom": "0px",
+   "mainAlignSelf": "auto",
+   "railBg": "rgb(248, 250, 251)",
+   "railBorderBottom": "0px",
+   "railBorderLeft": "1px",
+   "columns": "737.578px 464.422px"
+  },
+  "leftover_is_page": false,
+  "leftover_is_white": true
+ },
+ "A7_reference": {
+  "file": "/tmp/roi-advisor-a18-packet/M_4_detail_1440.png",
+  "band_row": 823,
+  "main_mid_x": 583,
+  "gutter_x": 210,
+  "rail_mid_x": 1182,
+  "leftover_rgb": [
+   255,
+   255,
+   255
+  ],
+  "page_rgb": [
+   245,
+   247,
+   248
+  ],
+  "rail_rgb": [
+   248,
+   250,
+   251
+  ],
+  "leftover_vs_page": 10,
+  "leftover_vs_rail": 7,
+  "page_vs_rail": 3,
+  "rule_run_at_rail_edge": [
+   951,
+   951,
+   [
+    216,
+    225,
+    229
+   ]
+  ],
+  "runs_at_band_row": [
+   [
+    0,
+    189,
+    [
+     19,
+     45,
+     59
+    ]
+   ],
+   [
+    190,
+    215,
+    [
+     245,
+     247,
+     248
+    ]
+   ],
+   [
+    216,
+    950,
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   [
+    952,
+    1413,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    1414,
+    1439,
+    [
+     245,
+     247,
+     248
+    ]
+   ]
+  ],
+  "dom": {
+   "contentBottom": 815,
+   "mainRect": [
+    216,
+    305,
+    951,
+    831
+   ],
+   "railRect": [
+    951,
+    305,
+    1414,
+    831
+   ],
+   "gridRect": [
+    216,
+    303,
+    1414,
+    832
+   ],
+   "mainH": 526,
+   "railH": 526,
+   "band": 17,
+   "slack": 16,
+   "gridBg": "rgb(255, 255, 255)",
+   "gridBorderBottom": "1px",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "mainBorderBottom": "0px",
+   "mainAlignSelf": "auto",
+   "railBg": "rgb(248, 250, 251)",
+   "railBorderBottom": "0px",
+   "railBorderLeft": "1px",
+   "columns": "735.125px 462.875px"
+  },
+  "leftover_is_page": false,
+  "leftover_is_white": true
+ }
+}

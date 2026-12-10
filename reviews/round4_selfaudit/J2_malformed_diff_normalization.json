@@ -1,0 +1,9 @@
+{
+  "hunk": "R2-H47",
+  "line": 1847,
+  "raw_malformed_line": "-}+  \"page_errors_extended\": [],",
+  "old_slice_equal_after_in_memory_split": true,
+  "new_slice_equal_after_in_memory_split": true,
+  "reconstructed_bytes_equal_after_in_memory_split": true,
+  "original_diff_modified": false
+}

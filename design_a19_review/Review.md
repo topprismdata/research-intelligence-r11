@@ -1,0 +1,223 @@
+# ROI R12 · Design A · A19 轮评审记录
+
+**轮次**：A19（2026-12-10 开启）
+**性质**：**在 A18 冻结态之上**做三项所有者裁决的修复（F1 / F2 / F3）。
+**A18 冻结态不变**：`A18.html` / `A16_parent.html` / `A7_baseline.html` 三件字节未动，A18 包清单与根 registry 全绿。
+
+---
+
+## 1. 本轮字节范围
+
+| 项 | 值 |
+|---|---|
+| 父候选 | `design_a18_review/A18.html` = `9357eb42981a6e0eeeb2cecafed305f7831278097bb425bd458158a4772d7974` |
+| 参考件（M） | `design_a19_review/A7_baseline.html` = `b73d2de55ace80114911cd886562cf15f28c1565b45aa342b6966dce7918a101`（= `A7_baseline.html`，与 A18/A16 各轮**同一份**） |
+| 本轮候选 | `design_a19_review/A19.html` = `faa33f9166905c844d75cc800aa1aaf7362b3fe19852cb6937efed9a757f5f2a` |
+| 字节范围 | **7 处源内枚举编辑**（F1 ×1、F2 ×5、F3 ×1） |
+| 字节域证明 | 把 7 处编辑**反向**执行后**逐字节还原 A18**（`build_a19.py` 内断言） |
+
+**构建纪律**（承 `roi-design-a-candidate-round` §5 / §6）：每处替换断言命中次数为 1；载荷经 `repr` 往返自证；反向还原断言；替换后另断言三处**不在范围内**的 `<h3>` 原样保留。
+
+### 1.1 七处编辑逐条
+
+| # | 位置 | 旧 | 新 | 归属 |
+|---|---|---|---|---|
+| 1 | `A18.html:441` `renderAgent` | `let k=R11K.find(k=>k.id===knowledgeId);document.getElementById('ctx').innerHTML=` | 同句后加 `if(!k){document.getElementById('ctx').innerHTML='';return;}` | **F1** |
+| 2 | `.footer{…}` | `color:#7e92a0` | `color:#62727d` | **F2** |
+| 3 | `th{…}` | `color:#637a8b` | `color:#5d7383` | **F2** |
+| 4 | `.kpi span{…}` | `color:#657c8b` | `color:#627887` | **F2** |
+| 5 | `.badge.warn{…}` | `color:#976319` | `color:#956219` | **F2** |
+| 6 | `.lcstage small{…}` | `color:#718797` | `color:#5e707d` | **F2** |
+| 7 | `pipeline()` 卡片标题 | `<h3>${E(k)}</h3>` | `<h2>${E(k)}</h2>` | **F3** |
+
+**F2 为什么是「改源色值」而不是注入覆盖**：实测按选择器一刀切（`th{color:…!important}`）只覆盖 359/368，残留 9 个，其中 **8 个 `th` 原本合规**（由另一条规则管辖、表背景也不同），被一刀切打到 4.38 < 4.5。改源规则色值则只影响该规则**实际管辖**的元素。新色值由 `plan_f2.py` 按「该规则管辖元素出现的全部背景」实算。
+
+**F3 为什么只改一处**：全文共 **4 处 `<h3>` 模板** —— `assets`/`history` 的 2 处与 `detail` 的 1 处**都没有跳级**（实测层级分别为 `[1]`、`[1,2,…,2]`），改动它们只会制造无谓像素变动；唯一有跳级的是 `pipeline()` 的卡片标题（层级 `[1,3,3,3,3,3]`），而 `perfpipe` 路由**复用同一函数**（`case'perfpipe':return pipeline()`）⇒ 一处即覆盖两条路由。
+
+---
+
+## 2. 所有者签署的裁决
+
+**裁决文件**：`design_a19_review/scope_decision.md`（2026-12-10，附全部实测依据）
+
+| 项 | 裁决 |
+|---|---|
+| **F1** `renderAgent` 空值守卫缺失 | **修** —— 1 处守卫 + 1 条新增「路由级非崩溃」判据 |
+| **F2** 对比度未达 WCAG AA | **全修** —— 按 (前景,背景) 组合逐处改源色值 |
+| **F3** 标题层级跳级 | **修 · 换标签 `h3`→`h2`** —— 语义正确；代价落在盲评包外的两条路由 |
+
+**明确不在本轮范围**：F2 若仍有未覆盖的组合只能作已知遗留（不得为让判据变绿而放宽阈值）；F3 的 ARIA 覆盖变体未采纳；A18 §12.9 披露的其余「未做」不在本轮。
+
+---
+
+## 3. 改了什么：实测前后
+
+### 3.1 F1 —— 路由级崩溃（真缺陷，UI 不可达）
+
+| 事实 | 值 |
+|---|---|
+| 崩溃复现 | 真机 Chrome / `file://`：`TypeError: Cannot read properties of undefined (reading 'title')`，栈顶 `renderAgent (A18.html:441:690)`；1440 与 390 一致 |
+| 根因 | `let k=R11K.find(k=>k.id===knowledgeId); … E(k.title)`，`knowledgeId=null` ⇒ `k` 为 undefined |
+| 注意 | `knowledgeDetail()`（第 430 行）**已有**守卫 `if(!k)return knowledgePage();`；缺守卫的是 `renderAgent` |
+| 合法入口 | `openKnowledge('K001')` **不抛**，`knowledgeId` 先赋值再跳转 |
+| UI 可达性 | 31 路由 × **997 个可点击元素**：引用 knowledge 的处理器 **13 个全部是 `openKnowledge('K0xx')`**，**直接 `go('knowledge-record')` 的 0 个**；逐个真实点击 ⇒ 进入时 `knowledgeId` **恒非空** |
+| 修后 | `A19_route_no_crash` **0 违规 / 31 路由**（两模式） |
+| 像素代价 | **0 px**（不可达路径；合法路径行为不变） |
+
+### 3.2 F2 —— 对比度
+
+| 事实 | 值 |
+|---|---|
+| 改前 | **368** 个违规元素实例（各测量点之和）/ **5 类 (前景,背景) 组合**；A18、A16、A7 **逐测量点完全相同** ⇒ 共有 trait |
+| 主导项 | `.footer` `rgb(126,146,160)` on `rgb(243,245,247)` ⇒ **2.95**（最差） |
+| 改后 | **0**（同一把尺，31 路由 × 2 模式） |
+| 新色值的达标情况 | `.footer` 2.95→**4.55**；`th` 4.13→**4.55**；`.kpi span` 4.37→**4.55**；`.badge.warn` 4.49→**4.55**；`.lcstage small` 3.32→**4.55** |
+| 像素代价 | 盲评包 **7 001 px** 合计（1440 四视图各 1 387–1 405 px ≈ **0.108%**；**390 两视图与 1024 视图 0 px**） |
+| 标尺对照 | A18 相对 A16 的已知差异 = **327 056 px** ⇒ 本轮代价约为其 **1/47** |
+| 连带效应 | 修完**不再是共有 trait**（A19 优于 A7 参考件）。跨轮可比性不丢：§0/§9 只认同轮 K−M 差，**M 侧 A7 本轮逐字节未动**（8 张 M PNG 与 A18 轮同一份，逐字节相同） |
+
+### 3.3 F3 —— 标题层级
+
+| 事实 | 值 |
+|---|---|
+| 位置 | **仅 `pipeline` 与 `perfpipe`**（real 模式），层级 `[1,3,3,3,3,3]`，h3 文本 `重点/储备/观察/快速筛查/待核验` |
+| 共有性 | A18/A16/A7 三件跳级完全相同 ⇒ 共有 trait |
+| 盲评包中性（**非空洞**） | 这两条路由**不在**盲评包 8 个视图里；实测包内三个视图状态（overview / opportunities / record）**h3 数量均为 0**、h2 各 2 个 |
+| 换标签代价 | pipeline/perfpipe 各 **70 600 px @1440（5.4475%）**、**25 894 px @390（7.8667%）**；**盲评包 0 px** |
+| 修后 | `A19_no_heading_jump` **0 跳级**（31 路由 × 2 模式） |
+| 语义 | 卡片标题本就是页面的一级分区，`h2` 是正确层级（页内无 `h2` 可继承 ⇒ 引用 h2 不构成跳级） |
+
+---
+
+## 4. 三阶段检查（冻结判据套件）
+
+**套件**：`check_a19.py`，由 `gen_check_a19.py` 从**冻结的** `design_a18_review/check_a18.py` 生成。
+**对比度尺**：`MEASURE_FN` 在生成时**从冻结包的门禁源码**（`design_a18_review/gate/gate_a18_file_nav.py`）抽取注入 ⇒ 与 A18 的 file:// 门禁**同一把尺**（抽取时 sha256 `dc0812ab70ea8ab5…`）。
+
+| 相位 | 目标 | 通过 | 说明 |
+|---|---|---|---|
+| `A7_CONTROL` | A7 参考件 | **54 / 103** | 参考件本身不满足 A18/A19 的判据（预期；它不是本轮候选） |
+| `RED_A18` | A18 父候选 | **94 / 103** | 失败 **9 条记录** = 3 条判据 × 3 视口 |
+| `GREEN_A19` | A19 本轮候选 | **103 / 103** | 全绿 |
+
+**RED 恰好失败的三条 DISCRIMINATING**：`A19_route_no_crash`、`A19_contrast_aa`、`A19_no_heading_jump`。
+**两条 INVARIANT**（本轮范围守卫，RED 与 GREEN 都必须通过）：`A19_invariant_pipeline_cards`（F3 不得动卡片数与标题）、`A19_invariant_footer_present`（F2 不得动页脚存在与文本）。
+
+⇒ **四件断言全部为 True**：`red_fails_exactly_discriminating` / `green_fully_green` / `red_invariants_pass` / `green_invariants_pass`。
+⇒ 冻结判据的 id 与顺序、以及 38 处 `record()` 调用在生成前后**逐条核对未改动**（`gen_check_a19.py` 自证）。
+⇒ 失败**记录数**与去重后的**判据 id 数**分别报告（记录数 ≠ 判据数）。
+
+### 4.1 外部常设行为门
+
+`roi-a7-keyboard-gate.py`、`roi-a8-p2-geo.py` **不在本工作集内** ⇒ 本轮**不引用**其结论，也**不把空输出当通过**（沿用 A18 §7 的口径）。
+
+---
+
+## 5. 像素恒等 / 作用域证明（三腿，阈值 0）
+
+抓包脚本 `capture_scope.py` 是冻结盲评包抓包脚本的副本，并已验证「不注入时副本的 K 侧 8 张 PNG 与冻结包**逐像素 0 差**」⇒ 本节数字与冻结包**同尺度**。
+
+| 腿 | 内容 | 结果 |
+|---|---|---|
+| **腿 1** | 未被改变触达的视口（390 / 1024）上 A19 与 A18 逐像素相同 | **0 px**（390 = 0，1024 = 0） |
+| **腿 2** | 确实改变的视口（1440）上 A19 与 A18 **必须不等**（否则腿 1 是空洞的） | **7 001 px** |
+| **腿 3** | 字节域：7 处编辑反向执行后逐字节还原 A18 | 通过（`build_a19.py` 断言） |
+
+逐视图差分（K 侧，A19 vs A18）：`home_1440` 1405 · `list_selected_1440` 1397 · `list_empty_1440` 1397 · `detail_1440` 1405 · `list_390` 0 · `detail_390` 0 · `focus_1440` 1397 · `list_1024` 0。
+**M 侧（A7 参考件）8 张与 A18 轮逐字节相同** ⇒ 参考件跨轮一致。
+
+---
+
+## 6. 盲评轮
+
+**状态**：见 `design_a19_review/Review.md` §6（与本节同步）。
+
+---
+
+## 7. 已知遗留
+
+| 项 | 性质 | 处置 |
+|---|---|---|
+| **F2 改为「不再是共有 trait」** | 本轮**有意**造成：修完后 A19 不再与 A7 参考件共有这 5 类对比度问题 | 已知后果，非缺陷；A19 优于参考件 |
+| **F3 的 ARIA 覆盖变体未采纳** | 0 px 但需把跳级判据口径从「DOM 标签」改为「可访问性层级」 | 所有者裁决不采纳；若日后重开，需先改判据口径 |
+| **`A19_invariant_pipeline_cards` 把 pipeline 卡片数写死为 5** | 判据的护栏是「数量 + 标题非空且唯一」 | 若日后数据源增删优先级类别，该 INVARIANT 需随数据更新 |
+| **A18 §12.9 披露的其余未做项** | 跨浏览器、屏幕阅读器、axe-core、Tab 序录制、打印/reduced-motion/暗色/高缩放/触控 | 不在本轮范围（见 §8） |
+
+---
+
+## 8. 本轮明确未做
+
+- **未测 Safari / Firefox / Edge** ⇒ 跨浏览器差异**未知**。
+- **未做屏幕阅读器实测**（VoiceOver / NVDA）⇒ ARIA 语义的实际朗读效果**未知**。本轮的 F3 是**语义**修复（`h3`→`h2`），其无障碍收益**未经屏幕阅读器验证**。
+- **未跑 axe-core 等第三方规则集** ⇒ 本轮的自建探针**不等于完整无障碍合规**；`A19_contrast_aa` 用的是 WCAG 2.1 AA 的对比度阈值，**未覆盖** axe-core 的其余规则。
+- **未做全键盘流程逐元素录制**（Tab 序逐项断言）。
+- **未测** 打印样式、`prefers-reduced-motion`、`prefers-color-scheme`（暗色）、高缩放、触控手势。
+- **未做真机 `file://` 下的「发起只读会话」** ⇒ `fetch('/api/session')` 需要服务端（**非阻断**）。
+- **未做独立第三方复核** ⇒ 本文件是**开发者本地测试记录**，不是独立验收（沿用 A15 closeout §8 / A18 的口径）。
+- **未把 A19 登记进根 registry** ⇒ 按 §12 的纪律，registry 跟随所有者关于*何时*登记的决定，不是*是否*；A19 是否晋级由所有者裁决。
+
+---
+
+## 9. 限制
+
+- **跨轮不可比的是席位分数**：盲评均分只认同轮 K−M 差（§0：同一静态特征在两轮分别得 9.0 与 7.8，席内差可达 0.54）。M 侧参考件本轮逐字节未动 ⇒ K−M 差可跨轮读。
+- **像素代价只覆盖盲评包的 8 个视图**：F3 的真实影响在 `pipeline`/`perfpipe` 两条**不在包内**的路由上（各 70 600 px @1440），盲评包看不见。
+- **对比度按「有效背景 = 沿祖先链第一个 alpha>0.95 的 backgroundColor」判定**，不做两点采样；该口径与 A18 的 file:// 门禁**完全一致**，但与某些像素级采样口径可能有出入。
+- **判据套件用 `page.set_content()` 加载 HTML**（沿用 A18 的口径），不是 `file://`；本轮的 `file://` 侧证据来自 A18 冻结包的门禁。
+
+---
+
+## 10. 机器核对表（供 `check_record_a19.py` 对账）
+
+| 键 | 值 |
+|---|---|
+| `A19_sha256` | `faa33f9166905c844d75cc800aa1aaf7362b3fe19852cb6937efed9a757f5f2a` |
+| `A18_parent_sha256` | `9357eb42981a6e0eeeb2cecafed305f7831278097bb425bd458158a4772d7974` |
+| `A7_baseline_sha256` | `b73d2de55ace80114911cd886562cf15f28c1565b45aa342b6966dce7918a101` |
+| `phase_A7_CONTROL_total` | `103` |
+| `phase_A7_CONTROL_pass` | `54` |
+| `phase_A7_CONTROL_canonical_digest` | `3b35d15181e544b96027cd1e297af87b06428d66015f317a26e4ff3afcf9957b` |
+| `phase_A7_CONTROL_failing_ids` | `1ab0f1057c0b85fe` |
+| `phase_RED_A18_total` | `103` |
+| `phase_RED_A18_pass` | `94` |
+| `phase_RED_A18_canonical_digest` | `cc9116d848f0ea60db4f98a8a4d5b44ca525a188cf28b450bf4eef8ef8220af4` |
+| `phase_RED_A18_failing_ids` | `0ad59a149b55e82e` |
+| `phase_GREEN_A19_total` | `103` |
+| `phase_GREEN_A19_pass` | `103` |
+| `phase_GREEN_A19_canonical_digest` | `365ecc4dbbeeccaf46209bc6e4926699d8c118b34282115f13bc328f044cb591` |
+| `phase_GREEN_A19_failing_ids` | `e3b0c44298fc1c14` |
+| `identity_leg1_unscoped_px` | `0` |
+| `identity_leg2_scoped_px` | `7001` |
+| `identity_view_K_1_home_1440` | `1405` |
+| `identity_view_K_2_list_selected_1440` | `1397` |
+| `identity_view_K_3_list_empty_1440` | `1397` |
+| `identity_view_K_4_detail_1440` | `1405` |
+| `identity_view_K_5_list_390` | `0` |
+| `identity_view_K_6_detail_390` | `0` |
+| `identity_view_K_7_focus_1440` | `1397` |
+| `identity_view_K_8_list_1024` | `0` |
+| `packet_files` | `16` |
+
+**散文侧的三相位数字**（与上表逐项对上）：
+A7_CONTROL 通过 54 / 103；RED_A18 通过 94 / 103；GREEN_A19 通过 103 / 103。
+
+---
+
+## 11. 交付清单
+
+| 项 | 位置 |
+|---|---|
+| 候选 / 父件 / 参考件 | `A19.html` · `A18_parent.html` · `A7_baseline.html` |
+| 构建脚本（枚举替换 + 字节域证明） | `build_a19.py` |
+| 判据套件生成器 / 生成物 | `gen_check_a19.py` → `check_a19.py`（判据块 `a19_block.txt`） |
+| 逐记录规范化唯一实现 | `a19_records.py`（含固定测试向量，防两份实现漂移） |
+| 三相位原始结果 | `results_A7_CONTROL.json` · `results_RED_A18.json` · `results_GREEN_A19.json` |
+| 三相位套件截图 | `phase_A7_CONTROL/` · `phase_RED_A18/` · `phase_GREEN_A19/`（各 8 张） |
+| 盲评包（**复制**自抓包原件，非重抓） | `packet/`（16 张 + `packet_manifest.sha256`） |
+| 像素恒等三腿 | `verify_a19_identity.py` → `a19_identity.json`（截图在 `identity/`） |
+| 范围裁剪证据 | `scope_probe.py` → `scope_A18.json`；`plan_f2.py`；`capture_scope.py` |
+| 范围裁决 | `scope_decision.md` |
+| 盲评简报 | `advisor_brief_local_a19.txt`（与 A18 版**仅差包路径一行**） |
+| 账本校验 / 记录核对 | `check_ledger_a19.py`（含变异测试）· `check_record_a19.py`（含工件级变异测试） |
+| 裁定测量仪 | `measure_adjudication_a19.py` → `adjudication_A19.json` |
+| 包清单 / 复现入口 | `make_manifest_a19.py` · `reproduce.sh` |

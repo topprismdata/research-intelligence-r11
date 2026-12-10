@@ -1,0 +1,1640 @@
+{
+ "K_A18@1440": {
+  "topright": [
+   {
+    "txt": "候选台账",
+    "cls": "on",
+    "border": "0px none rgb(37, 55, 70)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(37, 55, 70)",
+    "fw": "400",
+    "shadow": "rgba(21, 45, 60, 0.082) 0px 1px 3px 0px",
+    "rect": [
+     1205,
+     17,
+     60,
+     28
+    ]
+   },
+   {
+    "txt": "演示沙盒",
+    "cls": "",
+    "border": "1px solid rgb(185, 200, 210)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(35, 95, 128)",
+    "fw": "600",
+    "shadow": "none",
+    "rect": [
+     1265,
+     17,
+     66,
+     28
+    ]
+   }
+  ],
+  "listfold": {
+   "selectedRow": [
+    694,
+    734
+   ],
+   "selectedBelowFoldPx": 0,
+   "selectedVisibleInWrap": true,
+   "previewPanel": [
+    233,
+    763
+   ],
+   "previewBelowFoldPx": 0,
+   "sortSelect": [
+    795,
+    971,
+    176
+   ],
+   "sortSelectGapToRightEdge": 469,
+   "sortSelectGapToLeftEdge": 795,
+   "innerH": 900,
+   "innerW": 1440
+  },
+  "overflow": {
+   "docScrollH": 900,
+   "docClientH": 900,
+   "docOverflowPx": 0,
+   "bodyScrollH": 800,
+   "bodyClientH": 800,
+   "bodyOverflowPx": 0,
+   "docScrollable": false,
+   "bodyScrollable": false,
+   "wrapMaxH": "460px",
+   "elementsWiderThanViewport": [],
+   "innerW": 1440,
+   "innerH": 900
+  },
+  "empty": {
+   "emptyText": "没有符合筛选条件的记录 候选台账未改变。请清除或调整筛选。 清除筛选",
+   "emptyPresent": true,
+   "badges": [],
+   "footnoteCandidates": []
+  },
+  "focus": {
+   "ring": {
+    "id": "a-row-O008",
+    "tag": "BUTTON",
+    "outline": "solid 2px rgb(23, 101, 144)",
+    "outlineOffset": "-2px",
+    "rect": [
+     227,
+     397,
+     225,
+     40
+    ]
+   },
+   "selected": {
+    "id": "a-row-O002",
+    "cls": "a-name",
+    "outline": "none 3px rgb(24, 76, 105)",
+    "borderLeft": "0px none rgb(24, 76, 105)",
+    "background": "rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "beforeContent": "none",
+    "beforeBorder": "0px none rgb(24, 76, 105)",
+    "rect": [
+     227,
+     694,
+     452,
+     734
+    ],
+    "belowFoldPx": 0
+   },
+   "innerH": 900
+  },
+  "detailfold": {
+   "eventNode": [
+    {
+     "text": "外部事件节点",
+     "top": 525,
+     "bottom": 545,
+     "belowFoldPx": 0
+    },
+    {
+     "text": "// Design A presentation",
+     "top": 0,
+     "bottom": 0,
+     "belowFoldPx": 0
+    }
+   ],
+   "blocks": [
+    {
+     "head": "参赛主体资格",
+     "top": 333,
+     "bottom": 415,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部截止候选",
+     "top": 415,
+     "bottom": 515,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "日期口径",
+     "top": 515,
+     "bottom": 631,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "官方 / 登记来源",
+     "top": 333,
+     "bottom": 415,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "本轮复核摘述",
+     "top": 415,
+     "bottom": 515,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部事件节点",
+     "top": 515,
+     "bottom": 631,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "公布奖励 / 原始口径",
+     "top": 430,
+     "bottom": 523,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "市场状态",
+     "top": 523,
+     "bottom": 589,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "实际项目 / 团队 / 成本 /",
+     "top": 589,
+     "bottom": 654,
+     "belowFoldPx": 0
+    }
+   ],
+   "innerH": 900,
+   "hasEventText": true
+  }
+ },
+ "K_A18@1024": {
+  "topright": [
+   {
+    "txt": "候选台账",
+    "cls": "on",
+    "border": "0px none rgb(37, 55, 70)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(37, 55, 70)",
+    "fw": "400",
+    "shadow": "rgba(21, 45, 60, 0.082) 0px 1px 3px 0px",
+    "rect": [
+     799,
+     17,
+     60,
+     28
+    ]
+   },
+   {
+    "txt": "演示沙盒",
+    "cls": "",
+    "border": "1px solid rgb(185, 200, 210)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(35, 95, 128)",
+    "fw": "600",
+    "shadow": "none",
+    "rect": [
+     859,
+     17,
+     66,
+     28
+    ]
+   }
+  ],
+  "listfold": {
+   "selectedRow": [
+    675,
+    715
+   ],
+   "selectedBelowFoldPx": 0,
+   "selectedVisibleInWrap": true,
+   "previewPanel": [
+    233,
+    790
+   ],
+   "previewBelowFoldPx": 22,
+   "sortSelect": [
+    451,
+    610,
+    159
+   ],
+   "sortSelectGapToRightEdge": 414,
+   "sortSelectGapToLeftEdge": 451,
+   "innerH": 768,
+   "innerW": 1024
+  },
+  "overflow": {
+   "docScrollH": 768,
+   "docClientH": 768,
+   "docOverflowPx": 0,
+   "bodyScrollH": 751,
+   "bodyClientH": 668,
+   "bodyOverflowPx": 83,
+   "docScrollable": false,
+   "bodyScrollable": true,
+   "wrapMaxH": "360px",
+   "elementsWiderThanViewport": [],
+   "innerW": 1024,
+   "innerH": 768
+  },
+  "empty": {
+   "emptyText": "没有符合筛选条件的记录 候选台账未改变。请清除或调整筛选。 清除筛选",
+   "emptyPresent": true,
+   "badges": [],
+   "footnoteCandidates": []
+  },
+  "focus": {
+   "ring": {
+    "id": "a-row-O008",
+    "tag": "BUTTON",
+    "outline": "solid 2px rgb(23, 101, 144)",
+    "outlineOffset": "-2px",
+    "rect": [
+     105,
+     455,
+     153,
+     59
+    ]
+   },
+   "selected": {
+    "id": "a-row-O002",
+    "cls": "a-name",
+    "outline": "none 3px rgb(24, 76, 105)",
+    "borderLeft": "0px none rgb(24, 76, 105)",
+    "background": "rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "beforeContent": "none",
+    "beforeBorder": "0px none rgb(24, 76, 105)",
+    "rect": [
+     105,
+     880,
+     258,
+     920
+    ],
+    "belowFoldPx": 152
+   },
+   "innerH": 768
+  },
+  "detailfold": {
+   "eventNode": [
+    {
+     "text": "外部事件节点",
+     "top": 546,
+     "bottom": 565,
+     "belowFoldPx": 0
+    },
+    {
+     "text": "// Design A presentation",
+     "top": 0,
+     "bottom": 0,
+     "belowFoldPx": 0
+    }
+   ],
+   "blocks": [
+    {
+     "head": "参赛主体资格",
+     "top": 333,
+     "bottom": 435,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部截止候选",
+     "top": 435,
+     "bottom": 536,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "日期口径",
+     "top": 536,
+     "bottom": 651,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "官方 / 登记来源",
+     "top": 333,
+     "bottom": 435,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "本轮复核摘述",
+     "top": 435,
+     "bottom": 536,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部事件节点",
+     "top": 536,
+     "bottom": 651,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "公布奖励 / 原始口径",
+     "top": 450,
+     "bottom": 544,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "市场状态",
+     "top": 544,
+     "bottom": 609,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "实际项目 / 团队 / 成本 /",
+     "top": 609,
+     "bottom": 675,
+     "belowFoldPx": 0
+    }
+   ],
+   "innerH": 768,
+   "hasEventText": true
+  }
+ },
+ "K_A18@390": {
+  "topright": [
+   {
+    "txt": "候选台账",
+    "cls": "on",
+    "border": "0px none rgb(37, 55, 70)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(37, 55, 70)",
+    "fw": "400",
+    "shadow": "rgba(21, 45, 60, 0.082) 0px 1px 3px 0px",
+    "rect": [
+     12,
+     47,
+     48,
+     28
+    ]
+   },
+   {
+    "txt": "演示沙盒",
+    "cls": "",
+    "border": "1px solid rgb(185, 200, 210)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(35, 95, 128)",
+    "fw": "600",
+    "shadow": "none",
+    "rect": [
+     60,
+     47,
+     62,
+     28
+    ]
+   }
+  ],
+  "listfold": {
+   "selectedRow": [
+    1249,
+    1270
+   ],
+   "selectedBelowFoldPx": 426,
+   "selectedVisibleInWrap": true,
+   "previewPanel": [
+    4945,
+    5421
+   ],
+   "previewBelowFoldPx": 4577,
+   "sortSelect": [
+    164,
+    241,
+    77
+   ],
+   "sortSelectGapToRightEdge": 149,
+   "sortSelectGapToLeftEdge": 164,
+   "innerH": 844,
+   "innerW": 390
+  },
+  "overflow": {
+   "docScrollH": 844,
+   "docClientH": 844,
+   "docOverflowPx": 0,
+   "bodyScrollH": 5353,
+   "bodyClientH": 733,
+   "bodyOverflowPx": 4620,
+   "docScrollable": false,
+   "bodyScrollable": true,
+   "wrapMaxH": "none",
+   "elementsWiderThanViewport": [],
+   "innerW": 390,
+   "innerH": 844
+  },
+  "empty": {
+   "emptyText": "没有符合筛选条件的记录 候选台账未改变。请清除或调整筛选。 清除筛选",
+   "emptyPresent": true,
+   "badges": [],
+   "footnoteCandidates": []
+  },
+  "focus": {
+   "ring": {
+    "id": "a-row-O008",
+    "tag": "BUTTON",
+    "outline": "solid 2px rgb(23, 101, 144)",
+    "outlineOffset": "-2px",
+    "rect": [
+     31,
+     459,
+     318,
+     40
+    ]
+   },
+   "selected": {
+    "id": "a-row-O002",
+    "cls": "a-name",
+    "outline": "none 3px rgb(24, 76, 105)",
+    "borderLeft": "0px none rgb(24, 76, 105)",
+    "background": "rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "beforeContent": "none",
+    "beforeBorder": "0px none rgb(24, 76, 105)",
+    "rect": [
+     31,
+     1249,
+     262,
+     1270
+    ],
+    "belowFoldPx": 426
+   },
+   "innerH": 844
+  },
+  "detailfold": {
+   "eventNode": [
+    {
+     "text": "外部事件节点",
+     "top": 773,
+     "bottom": 793,
+     "belowFoldPx": 0
+    },
+    {
+     "text": "// Design A presentation",
+     "top": 0,
+     "bottom": 0,
+     "belowFoldPx": 0
+    }
+   ],
+   "blocks": [
+    {
+     "head": "参赛主体资格",
+     "top": 461,
+     "bottom": 554,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部截止候选",
+     "top": 461,
+     "bottom": 554,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "日期口径",
+     "top": 554,
+     "bottom": 631,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "官方 / 登记来源",
+     "top": 631,
+     "bottom": 708,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "本轮复核摘述",
+     "top": 708,
+     "bottom": 765,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部事件节点",
+     "top": 765,
+     "bottom": 877,
+     "belowFoldPx": 33
+    },
+    {
+     "head": "公布奖励 / 原始口径",
+     "top": 1043,
+     "bottom": 1135,
+     "belowFoldPx": 291
+    },
+    {
+     "head": "市场状态",
+     "top": 1135,
+     "bottom": 1201,
+     "belowFoldPx": 357
+    },
+    {
+     "head": "实际项目 / 团队 / 成本 /",
+     "top": 1201,
+     "bottom": 1266,
+     "belowFoldPx": 422
+    }
+   ],
+   "innerH": 844,
+   "hasEventText": true
+  }
+ },
+ "M_A7@1440": {
+  "topright": [
+   {
+    "txt": "候选台账",
+    "cls": "on",
+    "border": "0px none rgb(37, 55, 70)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(37, 55, 70)",
+    "fw": "400",
+    "shadow": "rgba(21, 45, 60, 0.082) 0px 1px 3px 0px",
+    "rect": [
+     1211,
+     17,
+     60,
+     27
+    ]
+   },
+   {
+    "txt": "演示沙盒",
+    "cls": "",
+    "border": "0px none rgb(82, 103, 119)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(82, 103, 119)",
+    "fw": "400",
+    "shadow": "none",
+    "rect": [
+     1271,
+     17,
+     60,
+     27
+    ]
+   }
+  ],
+  "listfold": {
+   "selectedRow": [
+    741,
+    760
+   ],
+   "selectedBelowFoldPx": 0,
+   "selectedVisibleInWrap": true,
+   "previewPanel": [
+    263,
+    794
+   ],
+   "previewBelowFoldPx": 0,
+   "sortSelect": [
+    894,
+    971,
+    77
+   ],
+   "sortSelectGapToRightEdge": 469,
+   "sortSelectGapToLeftEdge": 894,
+   "innerH": 900,
+   "innerW": 1440
+  },
+  "overflow": {
+   "docScrollH": 900,
+   "docClientH": 900,
+   "docOverflowPx": 0,
+   "bodyScrollH": 918,
+   "bodyClientH": 800,
+   "bodyOverflowPx": 118,
+   "docScrollable": false,
+   "bodyScrollable": true,
+   "wrapMaxH": "530px",
+   "elementsWiderThanViewport": [],
+   "innerW": 1440,
+   "innerH": 900
+  },
+  "empty": {
+   "emptyText": "没有符合筛选条件的记录 候选台账未改变。请清除或调整筛选。 清除筛选",
+   "emptyPresent": true,
+   "badges": [],
+   "footnoteCandidates": []
+  },
+  "focus": {
+   "ring": {
+    "id": "a-row-O008",
+    "tag": "BUTTON",
+    "outline": "solid 2px rgb(23, 101, 144)",
+    "outlineOffset": "3px",
+    "rect": [
+     234,
+     445,
+     241,
+     38
+    ]
+   },
+   "selected": {
+    "id": "a-row-O002",
+    "cls": "a-name",
+    "outline": "none 3px rgb(24, 76, 105)",
+    "borderLeft": "0px none rgb(24, 76, 105)",
+    "background": "rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "beforeContent": "none",
+    "beforeBorder": "0px none rgb(24, 76, 105)",
+    "rect": [
+     234,
+     741,
+     455,
+     760
+    ],
+    "belowFoldPx": 0
+   },
+   "innerH": 900
+  },
+  "detailfold": {
+   "eventNode": [
+    {
+     "text": "外部事件节点",
+     "top": 710,
+     "bottom": 729,
+     "belowFoldPx": 0
+    },
+    {
+     "text": "// Design A presentation",
+     "top": 0,
+     "bottom": 0,
+     "belowFoldPx": 0
+    }
+   ],
+   "blocks": [
+    {
+     "head": "参赛主体资格",
+     "top": 373,
+     "bottom": 474,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部截止候选",
+     "top": 373,
+     "bottom": 474,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "日期口径",
+     "top": 474,
+     "bottom": 556,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "官方 / 登记来源",
+     "top": 556,
+     "bottom": 638,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "本轮复核摘述",
+     "top": 638,
+     "bottom": 700,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部事件节点",
+     "top": 700,
+     "bottom": 815,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "公布奖励 / 原始口径",
+     "top": 470,
+     "bottom": 564,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "市场状态",
+     "top": 564,
+     "bottom": 629,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "实际项目 / 团队 / 成本 /",
+     "top": 629,
+     "bottom": 695,
+     "belowFoldPx": 0
+    }
+   ],
+   "innerH": 900,
+   "hasEventText": true
+  }
+ },
+ "M_A7@1024": {
+  "topright": [
+   {
+    "txt": "候选台账",
+    "cls": "on",
+    "border": "0px none rgb(37, 55, 70)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(37, 55, 70)",
+    "fw": "400",
+    "shadow": "rgba(21, 45, 60, 0.082) 0px 1px 3px 0px",
+    "rect": [
+     805,
+     17,
+     60,
+     27
+    ]
+   },
+   {
+    "txt": "演示沙盒",
+    "cls": "",
+    "border": "0px none rgb(82, 103, 119)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(82, 103, 119)",
+    "fw": "400",
+    "shadow": "none",
+    "rect": [
+     865,
+     17,
+     60,
+     27
+    ]
+   }
+  ],
+  "listfold": {
+   "selectedRow": [
+    850,
+    888
+   ],
+   "selectedBelowFoldPx": 120,
+   "selectedVisibleInWrap": true,
+   "previewPanel": [
+    263,
+    821
+   ],
+   "previewBelowFoldPx": 53,
+   "sortSelect": [
+    593,
+    670,
+    77
+   ],
+   "sortSelectGapToRightEdge": 354,
+   "sortSelectGapToLeftEdge": 593,
+   "innerH": 768,
+   "innerW": 1024
+  },
+  "overflow": {
+   "docScrollH": 768,
+   "docClientH": 768,
+   "docOverflowPx": 0,
+   "bodyScrollH": 962,
+   "bodyClientH": 668,
+   "bodyOverflowPx": 294,
+   "docScrollable": false,
+   "bodyScrollable": true,
+   "wrapMaxH": "530px",
+   "elementsWiderThanViewport": [],
+   "innerW": 1024,
+   "innerH": 768
+  },
+  "empty": {
+   "emptyText": "没有符合筛选条件的记录 候选台账未改变。请清除或调整筛选。 清除筛选",
+   "emptyPresent": true,
+   "badges": [],
+   "footnoteCandidates": []
+  },
+  "focus": {
+   "ring": {
+    "id": "a-row-O008",
+    "tag": "BUTTON",
+    "outline": "solid 2px rgb(23, 101, 144)",
+    "outlineOffset": "3px",
+    "rect": [
+     112,
+     491,
+     182,
+     38
+    ]
+   },
+   "selected": {
+    "id": "a-row-O002",
+    "cls": "a-name",
+    "outline": "none 3px rgb(24, 76, 105)",
+    "borderLeft": "0px none rgb(24, 76, 105)",
+    "background": "rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "beforeContent": "none",
+    "beforeBorder": "0px none rgb(24, 76, 105)",
+    "rect": [
+     112,
+     850,
+     294,
+     888
+    ],
+    "belowFoldPx": 120
+   },
+   "innerH": 768
+  },
+  "detailfold": {
+   "eventNode": [
+    {
+     "text": "外部事件节点",
+     "top": 710,
+     "bottom": 729,
+     "belowFoldPx": 0
+    },
+    {
+     "text": "// Design A presentation",
+     "top": 0,
+     "bottom": 0,
+     "belowFoldPx": 0
+    }
+   ],
+   "blocks": [
+    {
+     "head": "参赛主体资格",
+     "top": 373,
+     "bottom": 474,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部截止候选",
+     "top": 373,
+     "bottom": 474,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "日期口径",
+     "top": 474,
+     "bottom": 556,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "官方 / 登记来源",
+     "top": 556,
+     "bottom": 638,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "本轮复核摘述",
+     "top": 638,
+     "bottom": 700,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部事件节点",
+     "top": 700,
+     "bottom": 815,
+     "belowFoldPx": 47
+    },
+    {
+     "head": "公布奖励 / 原始口径",
+     "top": 491,
+     "bottom": 584,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "市场状态",
+     "top": 584,
+     "bottom": 650,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "实际项目 / 团队 / 成本 /",
+     "top": 650,
+     "bottom": 715,
+     "belowFoldPx": 0
+    }
+   ],
+   "innerH": 768,
+   "hasEventText": true
+  }
+ },
+ "M_A7@390": {
+  "topright": [
+   {
+    "txt": "候选台账",
+    "cls": "on",
+    "border": "0px none rgb(37, 55, 70)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(37, 55, 70)",
+    "fw": "400",
+    "shadow": "rgba(21, 45, 60, 0.082) 0px 1px 3px 0px",
+    "rect": [
+     12,
+     48,
+     48,
+     24
+    ]
+   },
+   {
+    "txt": "演示沙盒",
+    "cls": "",
+    "border": "0px none rgb(82, 103, 119)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(82, 103, 119)",
+    "fw": "400",
+    "shadow": "none",
+    "rect": [
+     60,
+     48,
+     48,
+     24
+    ]
+   }
+  ],
+  "listfold": {
+   "selectedRow": [
+    1110,
+    1129
+   ],
+   "selectedBelowFoldPx": 285,
+   "selectedVisibleInWrap": true,
+   "previewPanel": [
+    4099,
+    4605
+   ],
+   "previewBelowFoldPx": 3761,
+   "sortSelect": [
+    250,
+    327,
+    77
+   ],
+   "sortSelectGapToRightEdge": 63,
+   "sortSelectGapToLeftEdge": 250,
+   "innerH": 844,
+   "innerW": 390
+  },
+  "overflow": {
+   "docScrollH": 844,
+   "docClientH": 844,
+   "docOverflowPx": 0,
+   "bodyScrollH": 4541,
+   "bodyClientH": 736,
+   "bodyOverflowPx": 3805,
+   "docScrollable": false,
+   "bodyScrollable": true,
+   "wrapMaxH": "none",
+   "elementsWiderThanViewport": [],
+   "innerW": 390,
+   "innerH": 844
+  },
+  "empty": {
+   "emptyText": "没有符合筛选条件的记录 候选台账未改变。请清除或调整筛选。 清除筛选",
+   "emptyPresent": true,
+   "badges": [],
+   "footnoteCandidates": []
+  },
+  "focus": {
+   "ring": {
+    "id": "a-row-O008",
+    "tag": "BUTTON",
+    "outline": "solid 2px rgb(23, 101, 144)",
+    "outlineOffset": "3px",
+    "rect": [
+     24,
+     498,
+     318,
+     19
+    ]
+   },
+   "selected": {
+    "id": "a-row-O002",
+    "cls": "a-name",
+    "outline": "none 3px rgb(24, 76, 105)",
+    "borderLeft": "0px none rgb(24, 76, 105)",
+    "background": "rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "beforeContent": "none",
+    "beforeBorder": "0px none rgb(24, 76, 105)",
+    "rect": [
+     24,
+     1110,
+     245,
+     1129
+    ],
+    "belowFoldPx": 285
+   },
+   "innerH": 844
+  },
+  "detailfold": {
+   "eventNode": [
+    {
+     "text": "外部事件节点",
+     "top": 750,
+     "bottom": 769,
+     "belowFoldPx": 0
+    },
+    {
+     "text": "// Design A presentation",
+     "top": 0,
+     "bottom": 0,
+     "belowFoldPx": 0
+    }
+   ],
+   "blocks": [
+    {
+     "head": "参赛主体资格",
+     "top": 437,
+     "bottom": 531,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部截止候选",
+     "top": 437,
+     "bottom": 531,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "日期口径",
+     "top": 531,
+     "bottom": 608,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "官方 / 登记来源",
+     "top": 608,
+     "bottom": 684,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "本轮复核摘述",
+     "top": 684,
+     "bottom": 742,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部事件节点",
+     "top": 742,
+     "bottom": 853,
+     "belowFoldPx": 9
+    },
+    {
+     "head": "公布奖励 / 原始口径",
+     "top": 1000,
+     "bottom": 1092,
+     "belowFoldPx": 248
+    },
+    {
+     "head": "市场状态",
+     "top": 1092,
+     "bottom": 1157,
+     "belowFoldPx": 313
+    },
+    {
+     "head": "实际项目 / 团队 / 成本 /",
+     "top": 1157,
+     "bottom": 1223,
+     "belowFoldPx": 379
+    }
+   ],
+   "innerH": 844,
+   "hasEventText": true
+  }
+ },
+ "P_A16@1440": {
+  "topright": [
+   {
+    "txt": "候选台账",
+    "cls": "on",
+    "border": "0px none rgb(37, 55, 70)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(37, 55, 70)",
+    "fw": "400",
+    "shadow": "rgba(21, 45, 60, 0.082) 0px 1px 3px 0px",
+    "rect": [
+     1205,
+     17,
+     60,
+     28
+    ]
+   },
+   {
+    "txt": "演示沙盒",
+    "cls": "",
+    "border": "1px solid rgb(185, 200, 210)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(35, 95, 128)",
+    "fw": "600",
+    "shadow": "none",
+    "rect": [
+     1265,
+     17,
+     66,
+     28
+    ]
+   }
+  ],
+  "listfold": {
+   "selectedRow": [
+    694,
+    734
+   ],
+   "selectedBelowFoldPx": 0,
+   "selectedVisibleInWrap": true,
+   "previewPanel": [
+    233,
+    763
+   ],
+   "previewBelowFoldPx": 0,
+   "sortSelect": [
+    795,
+    971,
+    176
+   ],
+   "sortSelectGapToRightEdge": 469,
+   "sortSelectGapToLeftEdge": 795,
+   "innerH": 900,
+   "innerW": 1440
+  },
+  "overflow": {
+   "docScrollH": 900,
+   "docClientH": 900,
+   "docOverflowPx": 0,
+   "bodyScrollH": 800,
+   "bodyClientH": 800,
+   "bodyOverflowPx": 0,
+   "docScrollable": false,
+   "bodyScrollable": false,
+   "wrapMaxH": "460px",
+   "elementsWiderThanViewport": [],
+   "innerW": 1440,
+   "innerH": 900
+  },
+  "empty": {
+   "emptyText": "没有符合筛选条件的记录 候选台账未改变。请清除或调整筛选。 清除筛选",
+   "emptyPresent": true,
+   "badges": [],
+   "footnoteCandidates": []
+  },
+  "focus": {
+   "ring": {
+    "id": "a-row-O008",
+    "tag": "BUTTON",
+    "outline": "solid 2px rgb(23, 101, 144)",
+    "outlineOffset": "-2px",
+    "rect": [
+     227,
+     397,
+     225,
+     40
+    ]
+   },
+   "selected": {
+    "id": "a-row-O002",
+    "cls": "a-name",
+    "outline": "none 3px rgb(24, 76, 105)",
+    "borderLeft": "0px none rgb(24, 76, 105)",
+    "background": "rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "beforeContent": "none",
+    "beforeBorder": "0px none rgb(24, 76, 105)",
+    "rect": [
+     227,
+     694,
+     452,
+     734
+    ],
+    "belowFoldPx": 0
+   },
+   "innerH": 900
+  },
+  "detailfold": {
+   "eventNode": [
+    {
+     "text": "外部事件节点",
+     "top": 525,
+     "bottom": 545,
+     "belowFoldPx": 0
+    },
+    {
+     "text": "// Design A presentation",
+     "top": 0,
+     "bottom": 0,
+     "belowFoldPx": 0
+    }
+   ],
+   "blocks": [
+    {
+     "head": "参赛主体资格",
+     "top": 333,
+     "bottom": 415,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部截止候选",
+     "top": 415,
+     "bottom": 515,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "日期口径",
+     "top": 515,
+     "bottom": 631,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "官方 / 登记来源",
+     "top": 333,
+     "bottom": 415,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "本轮复核摘述",
+     "top": 415,
+     "bottom": 515,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部事件节点",
+     "top": 515,
+     "bottom": 631,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "公布奖励 / 原始口径",
+     "top": 430,
+     "bottom": 523,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "市场状态",
+     "top": 523,
+     "bottom": 589,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "实际项目 / 团队 / 成本 /",
+     "top": 589,
+     "bottom": 654,
+     "belowFoldPx": 0
+    }
+   ],
+   "innerH": 900,
+   "hasEventText": true
+  }
+ },
+ "P_A16@1024": {
+  "topright": [
+   {
+    "txt": "候选台账",
+    "cls": "on",
+    "border": "0px none rgb(37, 55, 70)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(37, 55, 70)",
+    "fw": "400",
+    "shadow": "rgba(21, 45, 60, 0.082) 0px 1px 3px 0px",
+    "rect": [
+     799,
+     17,
+     60,
+     28
+    ]
+   },
+   {
+    "txt": "演示沙盒",
+    "cls": "",
+    "border": "1px solid rgb(185, 200, 210)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(35, 95, 128)",
+    "fw": "600",
+    "shadow": "none",
+    "rect": [
+     859,
+     17,
+     66,
+     28
+    ]
+   }
+  ],
+  "listfold": {
+   "selectedRow": [
+    675,
+    715
+   ],
+   "selectedBelowFoldPx": 0,
+   "selectedVisibleInWrap": true,
+   "previewPanel": [
+    233,
+    790
+   ],
+   "previewBelowFoldPx": 22,
+   "sortSelect": [
+    451,
+    610,
+    159
+   ],
+   "sortSelectGapToRightEdge": 414,
+   "sortSelectGapToLeftEdge": 451,
+   "innerH": 768,
+   "innerW": 1024
+  },
+  "overflow": {
+   "docScrollH": 768,
+   "docClientH": 768,
+   "docOverflowPx": 0,
+   "bodyScrollH": 751,
+   "bodyClientH": 668,
+   "bodyOverflowPx": 83,
+   "docScrollable": false,
+   "bodyScrollable": true,
+   "wrapMaxH": "360px",
+   "elementsWiderThanViewport": [],
+   "innerW": 1024,
+   "innerH": 768
+  },
+  "empty": {
+   "emptyText": "没有符合筛选条件的记录 候选台账未改变。请清除或调整筛选。 清除筛选",
+   "emptyPresent": true,
+   "badges": [],
+   "footnoteCandidates": []
+  },
+  "focus": {
+   "ring": {
+    "id": "a-row-O008",
+    "tag": "BUTTON",
+    "outline": "solid 2px rgb(23, 101, 144)",
+    "outlineOffset": "-2px",
+    "rect": [
+     105,
+     455,
+     153,
+     59
+    ]
+   },
+   "selected": {
+    "id": "a-row-O002",
+    "cls": "a-name",
+    "outline": "none 3px rgb(24, 76, 105)",
+    "borderLeft": "0px none rgb(24, 76, 105)",
+    "background": "rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "beforeContent": "none",
+    "beforeBorder": "0px none rgb(24, 76, 105)",
+    "rect": [
+     105,
+     880,
+     258,
+     920
+    ],
+    "belowFoldPx": 152
+   },
+   "innerH": 768
+  },
+  "detailfold": {
+   "eventNode": [
+    {
+     "text": "外部事件节点",
+     "top": 546,
+     "bottom": 565,
+     "belowFoldPx": 0
+    },
+    {
+     "text": "// Design A presentation",
+     "top": 0,
+     "bottom": 0,
+     "belowFoldPx": 0
+    }
+   ],
+   "blocks": [
+    {
+     "head": "参赛主体资格",
+     "top": 333,
+     "bottom": 435,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部截止候选",
+     "top": 435,
+     "bottom": 536,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "日期口径",
+     "top": 536,
+     "bottom": 651,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "官方 / 登记来源",
+     "top": 333,
+     "bottom": 435,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "本轮复核摘述",
+     "top": 435,
+     "bottom": 536,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部事件节点",
+     "top": 536,
+     "bottom": 651,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "公布奖励 / 原始口径",
+     "top": 450,
+     "bottom": 544,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "市场状态",
+     "top": 544,
+     "bottom": 609,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "实际项目 / 团队 / 成本 /",
+     "top": 609,
+     "bottom": 675,
+     "belowFoldPx": 0
+    }
+   ],
+   "innerH": 768,
+   "hasEventText": true
+  }
+ },
+ "P_A16@390": {
+  "topright": [
+   {
+    "txt": "候选台账",
+    "cls": "on",
+    "border": "0px none rgb(37, 55, 70)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(37, 55, 70)",
+    "fw": "400",
+    "shadow": "rgba(21, 45, 60, 0.082) 0px 1px 3px 0px",
+    "rect": [
+     12,
+     47,
+     48,
+     28
+    ]
+   },
+   {
+    "txt": "演示沙盒",
+    "cls": "",
+    "border": "1px solid rgb(185, 200, 210)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(35, 95, 128)",
+    "fw": "600",
+    "shadow": "none",
+    "rect": [
+     60,
+     47,
+     62,
+     28
+    ]
+   }
+  ],
+  "listfold": {
+   "selectedRow": [
+    1249,
+    1270
+   ],
+   "selectedBelowFoldPx": 426,
+   "selectedVisibleInWrap": true,
+   "previewPanel": [
+    4945,
+    5421
+   ],
+   "previewBelowFoldPx": 4577,
+   "sortSelect": [
+    164,
+    241,
+    77
+   ],
+   "sortSelectGapToRightEdge": 149,
+   "sortSelectGapToLeftEdge": 164,
+   "innerH": 844,
+   "innerW": 390
+  },
+  "overflow": {
+   "docScrollH": 844,
+   "docClientH": 844,
+   "docOverflowPx": 0,
+   "bodyScrollH": 5353,
+   "bodyClientH": 733,
+   "bodyOverflowPx": 4620,
+   "docScrollable": false,
+   "bodyScrollable": true,
+   "wrapMaxH": "none",
+   "elementsWiderThanViewport": [],
+   "innerW": 390,
+   "innerH": 844
+  },
+  "empty": {
+   "emptyText": "没有符合筛选条件的记录 候选台账未改变。请清除或调整筛选。 清除筛选",
+   "emptyPresent": true,
+   "badges": [],
+   "footnoteCandidates": []
+  },
+  "focus": {
+   "ring": {
+    "id": "a-row-O008",
+    "tag": "BUTTON",
+    "outline": "solid 2px rgb(23, 101, 144)",
+    "outlineOffset": "-2px",
+    "rect": [
+     31,
+     459,
+     318,
+     40
+    ]
+   },
+   "selected": {
+    "id": "a-row-O002",
+    "cls": "a-name",
+    "outline": "none 3px rgb(24, 76, 105)",
+    "borderLeft": "0px none rgb(24, 76, 105)",
+    "background": "rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "beforeContent": "none",
+    "beforeBorder": "0px none rgb(24, 76, 105)",
+    "rect": [
+     31,
+     1249,
+     262,
+     1270
+    ],
+    "belowFoldPx": 426
+   },
+   "innerH": 844
+  },
+  "detailfold": {
+   "eventNode": [
+    {
+     "text": "外部事件节点",
+     "top": 773,
+     "bottom": 793,
+     "belowFoldPx": 0
+    },
+    {
+     "text": "// Design A presentation",
+     "top": 0,
+     "bottom": 0,
+     "belowFoldPx": 0
+    }
+   ],
+   "blocks": [
+    {
+     "head": "参赛主体资格",
+     "top": 461,
+     "bottom": 554,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部截止候选",
+     "top": 461,
+     "bottom": 554,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "日期口径",
+     "top": 554,
+     "bottom": 631,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "官方 / 登记来源",
+     "top": 631,
+     "bottom": 708,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "本轮复核摘述",
+     "top": 708,
+     "bottom": 765,
+     "belowFoldPx": 0
+    },
+    {
+     "head": "外部事件节点",
+     "top": 765,
+     "bottom": 877,
+     "belowFoldPx": 33
+    },
+    {
+     "head": "公布奖励 / 原始口径",
+     "top": 1043,
+     "bottom": 1135,
+     "belowFoldPx": 291
+    },
+    {
+     "head": "市场状态",
+     "top": 1135,
+     "bottom": 1201,
+     "belowFoldPx": 357
+    },
+    {
+     "head": "实际项目 / 团队 / 成本 /",
+     "top": 1201,
+     "bottom": 1266,
+     "belowFoldPx": 422
+    }
+   ],
+   "innerH": 844,
+   "hasEventText": true
+  }
+ }
+}

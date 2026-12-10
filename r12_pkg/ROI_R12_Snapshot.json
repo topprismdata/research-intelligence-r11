@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-05",
+  "old_count": 15,
+  "new_count": 9,
+  "candidate_count": 24,
+  "r12_leads": 16,
+  "not_admitted": 7,
+  "source_count": 35,
+  "surveyed_sources": 11,
+  "eligibility_unknown": 24,
+  "geography_known": 3,
+  "geography_unknown": 21,
+  "nominal_cash_subset": {
+    "USD": 185000,
+    "CNY": 50000
+  },
+  "cash_subset_ids": [
+    "O016",
+    "O017",
+    "O018",
+    "O021"
+  ],
+  "cash_subset_scope": "仅R12新增已明确现金奖池的四项；含已过阶段与未来节点；不代表当前可争取奖金。原币，不含条件资金/限制性计划/首奖/未知。",
+  "priority_counts": {
+    "重点": 2,
+    "储备": 1,
+    "观察": 13,
+    "快速筛查": 5,
+    "待核验": 3
+  }
+}

@@ -1,0 +1,90 @@
+{
+ "total_mutations": 11,
+ "all_caught": true,
+ "archived_sha256": "4f141d16586f114416c0c60689cb98bcc5494b870f96e1b97d5ac49c548acbe5",
+ "results": [
+  {
+   "mutation": "wrong_bucket_one_row",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "A13"
+  },
+  {
+   "mutation": "claim_row_deleted",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "C08"
+  },
+  {
+   "mutation": "duplicate_claim_id",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "duplicate"
+  },
+  {
+   "mutation": "bucket_count_wrong",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "declared"
+  },
+  {
+   "mutation": "phantom_bucket_member",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "Z99"
+  },
+  {
+   "mutation": "claim_in_two_buckets",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "more than one bucket"
+  },
+  {
+   "mutation": "seat_count_sum_wrong",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "sum to"
+  },
+  {
+   "mutation": "seat_gap_wrong",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "but the ledger says"
+  },
+  {
+   "mutation": "seat_min_above_mean",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "K_MIN"
+  },
+  {
+   "mutation": "seat_row_removed",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "3 seat rows"
+  },
+  {
+   "mutation": "empty_bucket_cell",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "no bucket column"
+  },
+  {
+   "mutation": "CONTROL (archived ledger unchanged)",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 0
+  }
+ ]
+}

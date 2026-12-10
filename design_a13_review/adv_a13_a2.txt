@@ -1,0 +1,16 @@
+CANDIDATE K
+D1: 9.0 - The home view leads with a one-line HOLD truthfulness banner, a compact 4-stat strip, then the ranked queue table with a live 记录预览 panel, so the verification queue is the immediate focal task with little decorative dilution.
+D2: 8.5 - CJK/Latin mixing renders cleanly with consistent column alignment and readable truncation, but the 1440 detail view splits 关键证据与资格 into a 2×2 sub-grid so the reading path jumps between columns, and titles wrap awkwardly ("GenAI for Good · Cities Edition Phase 1" over three lines at 1024, a leading "·" orphaned at line start in the list).
+D3: 8.5 - Evidence fields, the 核验阻断 HOLD panel, and the "不能认定可参赛或可执行" callout give a defensible evidence→blocking chain, and the empty state ("没有符合筛选条件的记录" + explanation + 清除筛选 + "尚未选中候选") is clean and recoverable; the boundary footnote "资格待确认不表示符合资格" is present in list/empty views but sits below the fold on dense screens.
+D4: 8.6 - One coherent navy/teal/orange system, consistent components, no placeholder text; small blemishes are the "打开本地记录查询" button visually attaching to the 市场状态 field instead of the panel's end, and clipped row edges.
+D5: 8.8 - Selected row shows a light-blue fill plus left blue bar and the focused row shows a clearly visible blue focus ring on the title link; mobile cards retain the 外部截止候选 / 资格·来源 field labels so values stay interpretable at 390px, with only mildly cramped filter labels.
+K_MEAN: 8.68
+K_MIN: 8.5
+CANDIDATE M
+D1: 9.0 - Same clear hierarchy: HOLD banner, single stat row, then the queue table with a right-hand 记录预览 panel; M's denser rows (inline 查看证据 link) fit one more candidate above the fold, so the task stays dominant.
+D2: 8.4 - Typography and header alignment are clean and rows are tighter than K's, but the 390px cards drop the 外部截止候选 / 资格·来源 labels so "2026-12-13" and "资格待确认" appear as unlabelled values, and the 重置 button is orphaned on its own row at both 1024 and 390.
+D3: 8.4 - The detail view stacks evidence in one unambiguous column and the blocking panel leads with "不能认定可参赛或可执行 / 下一步核验建议（不是分流）" before prize and status, giving the clearest evidence→blocking order; deductions are that no qualification-boundary footnote is visible in the list view (a row is clipped at the fold) and the empty state says "资格 UNKNOWN" while every badge reads "资格待确认" — inconsistent terminology for the truthfulness boundary.
+D4: 8.4 - Visually coherent and finished, but "未在 R12 重新查证" leaks an internal version tag into user-facing evidence copy, and the bottom row bleeds past the viewport with no boundary note anchoring the list.
+D5: 8.4 - Selected-row fill plus left bar and a visible focus ring on the row title are both clear, and the mobile detail leads with the 当前阻断 callout; offsets are the unlabelled mobile card fields, the orphaned 重置 button, and a clipped row at the 1024/390 bottom with no scroll cue.
+M_MEAN: 8.52
+M_MIN: 8.4

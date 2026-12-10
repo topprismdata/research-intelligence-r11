@@ -1,0 +1,32 @@
+{
+ "E_V1_col_end_rule": {
+  "total": 82,
+  "pass": 82,
+  "fail_ids": [],
+  "sha256": "20d4ce33f61d6272112e9f8a14981f30867958ccc2b7a0ac18f24854b3b07da5"
+ },
+ "E_V2_main_card": {
+  "total": 82,
+  "pass": 82,
+  "fail_ids": [],
+  "sha256": "6566c77ebe7e826c1f7029630e0feeb616e44b9ed1ba7a7c363b2da91b84ace2"
+ },
+ "E_V3_same_tint": {
+  "total": 82,
+  "pass": 82,
+  "fail_ids": [],
+  "sha256": "5d0e5acebd3d25a51e7570aef21fc6b2e692ccd0da5bb6293523969f6ed519a4"
+ },
+ "E_V4_leftover_to_page": {
+  "total": 82,
+  "pass": 82,
+  "fail_ids": [],
+  "sha256": "ac13b7a87a1b84399caab3f65139c2f87311934f9990fc8a9b39277a904b5655"
+ },
+ "E_V5_stretched_card": {
+  "total": 82,
+  "pass": 82,
+  "fail_ids": [],
+  "sha256": "056c50578fbd09448382185bcdf536e6adc508c33d1d23b662bfa21e5ca89660"
+ }
+}

@@ -1,0 +1,76 @@
+
+   # --- A17 criterion: item #20, the detail main column's leftover whitespace ---
+   # The owner chose "两栏宽度再平衡" for #20. This criterion pins the result:
+   #   * the MAIN column's leftover whitespace (card height minus content minus
+   #     vertical padding) must be <= 100px at 1440 and 1024;
+   #   * nothing may overflow the card;
+   #   * the reading order must stay column-wise with exactly 6 items split 3/3
+   #     (the frozen CHROME_detail_reading_order_columnwise already pins the
+   #     order; this one additionally pins the item count and the no-overflow
+   #     property, so a future "stretch" hack cannot pass it).
+   # The threshold is set from the measured baseline: A16's main-column leftover
+   # is 124px, A7's is 54px, and the rebalanced A17 measures 87px (@1440) /
+   # 71px (@1024). 100px therefore sits below the unfilled A16 and above the
+   # rebalanced value, and A7 (54px) still satisfies it.
+   DETAIL_SLACK_JS = """()=>{
+  const grid=document.querySelector('.a-detail-grid');
+  if(!grid)return null;
+  const surfaces=[...grid.children].filter(c=>c.classList.contains('a-surface'));
+  const main=surfaces[0], rail=surfaces[1];
+  if(!main||!rail)return null;
+  const extent=(card)=>{
+    const c=card.querySelector('.a-detail-content');
+    if(!c)return null;
+    const rects=[];
+    const walk=(el)=>{for(const k of el.children){
+      const st=getComputedStyle(k);
+      if(st.display==='contents'){walk(k);continue;}
+      const r=k.getBoundingClientRect();
+      if(r.height>0&&r.width>0)rects.push(r);}};
+    walk(c);
+    if(!rects.length)return null;
+    const top=Math.min(...rects.map(r=>r.top));
+    const bot=Math.max(...rects.map(r=>r.bottom));
+    const cs=getComputedStyle(c);
+    const pt=parseFloat(cs.paddingTop)||0, pb=parseFloat(cs.paddingBottom)||0;
+    const cr=card.getBoundingClientRect();
+    return {contentH:Math.round(bot-top),cardH:Math.round(cr.height),
+      slack:Math.round(cr.height-(bot-top)-pt-pb),
+      overflow:Math.round(bot-cr.bottom),
+      padTop:pt,padBot:pb};
+  };
+  const m=extent(main), r=extent(rail);
+  if(!m||!r)return null;
+  // grid items of the main .a-detail-content, in column-major reading order
+  const dc=main.querySelector('.a-detail-content');
+  const dcr=dc.getBoundingClientRect();
+  const mid=dcr.x+dcr.width/2;
+  const items=[];
+  const walk2=(el)=>{for(const k of el.children){
+    const st=getComputedStyle(k);
+    if(st.display==='contents'){walk2(k);continue;}
+    const rr=k.getBoundingClientRect();
+    if(rr.height>0&&rr.width>0)items.push({x:Math.round(rr.x),y:Math.round(rr.y)});}};
+  walk2(dc);
+  const xs=[...new Set(items.map(i=>i.x))].sort((a,b)=>a-b);
+  const cols=items.map(i=>xs.indexOf(i.x));
+  const colCounts=xs.map(x=>cols.filter(c=>c===xs.indexOf(x)).length);
+  const ordered=cols.every((c,i)=>i===0||cols[i-1]<=c);
+  const hOverflow=document.documentElement.scrollWidth-document.documentElement.clientWidth;
+  return {main:m,rail:r,itemCount:items.length,colCounts,ordered,
+    innerCols:getComputedStyle(dc).gridTemplateColumns,
+    hOverflow};
+   }"""
+   def chrome_detail_main_slack_case():
+    start();enter_list();p.locator('#a-row-O002').click();p.wait_for_timeout(200);p.locator('.a-preview .a-primary').click();p.wait_for_timeout(300)
+    geo=p.evaluate(DETAIL_SLACK_JS)
+    ok=(bool(geo)
+        and geo['main']['slack']<=100
+        and geo['main']['overflow']<=0
+        and geo['rail']['overflow']<=0
+        and geo['itemCount']==6
+        and geo['colCounts']==[3,3]
+        and geo['ordered']
+        and geo['hOverflow']<=0)
+    return {'pass':ok,'geometry':geo,'rule':'item #20: main-column leftover whitespace <= 100px, nothing overflows its card, the 6 detail items stay column-wise 3/3'}
+   if width>=901: record('CHROME_detail_main_column_slack',chrome_detail_main_slack_case)

@@ -1,0 +1,66 @@
+--- A7.html::Design-A-adapter-script
++++ A8.html::Design-A-adapter-script
+@@ -29,7 +29,56 @@
+ function A_visible(e){if(!e||!e.isConnected)return false;let r=e.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,t=document.elementFromPoint(x,y);return r.width>0&&r.height>0&&x>=0&&x<innerWidth&&y>=0&&y<innerHeight&&(t===e||e.contains(t))}
+ function A_focus(e){if(!e)return false;e.focus({preventScroll:true});if(!A_visible(e))e.scrollIntoView({block:'nearest',inline:'nearest'});return document.activeElement===e&&A_visible(e)}
+ function A_focusHeading(){let e=document.querySelector('#a-title,#body h1,#body h2');if(e){e.setAttribute('tabindex','-1');A_focus(e)}else A_focus(document.querySelector('#nav .active'))}
+-function A_back(){A_baseGo('opportunities');document.getElementById('body').scrollTop=A_listScroll;let w=document.getElementById('a-table-wrap');if(w)w.scrollTop=A_tableScroll;let e=document.getElementById(A_returnFocus||'a-row-'+A_selected);if(!A_focus(e))A_focusHeading()}
++function A_focusBoxVisible(e,wrap){
++  if(!e||!e.isConnected)return false;
++  const r=e.getBoundingClientRect();
++  const inset=2; // focus ring is inset in A8; the whole ring must remain visible.
++  if(r.width<=0||r.height<=0||r.left+inset<0||r.right-inset>innerWidth||r.top+inset<0||r.bottom-inset>innerHeight)return false;
++  if(wrap){
++    const w=wrap.getBoundingClientRect();
++    if(r.left+inset<w.left||r.right-inset>w.right||r.bottom-inset>w.bottom)return false;
++    const head=wrap.querySelector('thead');
++    const stickyBottom=head?head.getBoundingClientRect().bottom:w.top;
++    if(r.top+inset<stickyBottom)return false;
++  }
++  const x=Math.min(innerWidth-1,Math.max(0,r.left+r.width/2));
++  const y=Math.min(innerHeight-1,Math.max(0,r.top+r.height/2));
++  const hit=document.elementFromPoint(x,y);
++  return hit===e||e.contains(hit);
++}
++function A_markReturnFocus(e){document.querySelectorAll('.a8-return-focus').forEach(x=>x.classList.remove('a8-return-focus'));if(e)e.classList.add('a8-return-focus')}
++function A_firstVisibleRow(wrap){
++  if(!wrap)return null;
++  const rows=[...wrap.querySelectorAll('tbody tr .a-name')];
++  return rows.find(e=>A_focusBoxVisible(e,wrap))||null;
++}
++function A_focusRestoredRow(row,wrap){
++  if(!row||!A_focusBoxVisible(row,wrap))return false;
++  row.focus({preventScroll:true});
++  const ok=document.activeElement===row&&A_focusBoxVisible(row,wrap);if(ok)A_markReturnFocus(row);return ok;
++}
++function A_focusHeadingNoScroll(){
++  const e=document.querySelector('#a-title,#body h1,#body h2')||document.querySelector('#nav .active');
++  if(!e)return false;
++  if(e.matches('h1,h2'))e.setAttribute('tabindex','-1');
++  e.focus({preventScroll:true});
++  const ok=document.activeElement===e&&A_focusBoxVisible(e,null);if(ok)A_markReturnFocus(e);return ok;
++}
++function A_back(){
++  A_baseGo('opportunities');
++  const body=document.getElementById('body');
++  const wrap=document.getElementById('a-table-wrap');
++  if(body)body.scrollTop=A_listScroll;
++  if(wrap)wrap.scrollTop=A_tableScroll;
++  // After restoring scroll, focus only: never invoke scrollIntoView here.
++  const row=document.getElementById(A_returnFocus||'a-row-'+A_selected);
++  if(A_focusRestoredRow(row,wrap))return;
++  const search=document.getElementById('a-search');
++  const previewAction=document.querySelector('.a-preview .a-primary');
++  const fallback=(search&&A_focusBoxVisible(search,null)?search:null)||A_firstVisibleRow(wrap)||(previewAction&&A_focusBoxVisible(previewAction,null)?previewAction:null)||document.getElementById('a-title');
++  if(fallback){fallback.focus({preventScroll:true});if(document.activeElement===fallback&&A_focusBoxVisible(fallback,wrap&&fallback.classList.contains('a-name')?wrap:null)){A_markReturnFocus(fallback);return;}}
++  A_focusHeadingNoScroll();
++}
+ let A_agentReturn=null;
+ function A_agentLock(on){let panel=document.querySelector('.agent');for(let e of document.querySelectorAll('#app>nav,#app>main'))e.inert=on;panel.setAttribute('role',on?'dialog':'complementary');panel.setAttribute('aria-label','本地记录查询');if(on)panel.setAttribute('aria-modal','true');else panel.removeAttribute('aria-modal');document.querySelector('[aria-label="展开或收起 Agent"]').setAttribute('aria-expanded',String(on))}
+ function A_openAgent(){A_agentReturn=document.activeElement;agentClosed=false;document.getElementById('app').classList.remove('closed');renderAgent();A_agentLock(true);A_focus(document.querySelector('.agenttop button'))}
+@@ -46,3 +95,5 @@
+ send=function(){if(!A_active())return A_baseSend();let q=document.getElementById('prompt').value.trim();if(q)A_query(q)};
+ document.addEventListener('keydown',e=>{if(agentClosed||!A_active())return;if(e.key==='Escape'){e.preventDefault();A_closeAgent();return}if(e.key==='Tab'){let a=[...document.querySelectorAll('.agent button,.agent textarea,.agent a[href],.agent input,.agent select')].filter(x=>!x.disabled&&x.getClientRects().length);if(!a.length)return;let i=a.indexOf(document.activeElement);if(i<0||(!e.shiftKey&&i===a.length-1)||(e.shiftKey&&i===0)){e.preventDefault();A_focus(e.shiftKey?a.at(-1):a[0])}}});
+ render();
++
++const A8_style=document.createElement('style');A8_style.id='roi-a8-adapter';A8_style.textContent='\n/* A8: return-focus safety and natural dual-column geometry. */\n.design-a .a-main{align-items:start;border-bottom:0;box-shadow:inset 1px 0 var(--a-rule),inset -1px 0 var(--a-rule)}\n.design-a .a-main>.a-surface{align-self:start;min-width:0;border-bottom:1px solid var(--a-rule)}\n.design-a .a-main>.a-surface:nth-child(2){border-left:1px solid var(--a-rule)}\n.design-a .a-page:has(.a-empty) .a-main{grid-template-columns:minmax(0,1fr);box-shadow:inset 1px 0 var(--a-rule),inset -1px 0 var(--a-rule)}\n.design-a .a-page:has(.a-empty) .a-main>#a-preview{display:none}\n.design-a .a-page .a-table .a-name:focus-visible{outline:2px solid #176590;outline-offset:-2px;border-radius:2px;box-shadow:inset 0 0 0 1px rgba(23,101,144,.16)}\n.design-a .a-page .a-table .a-name{scroll-margin:0}\n.design-a .a8-return-focus{outline:2px solid #176590!important;outline-offset:-2px!important;box-shadow:inset 0 0 0 1px rgba(23,101,144,.16)!important}\n@media(max-width:900px){.design-a .a-main{box-shadow:inset 1px 0 var(--a-rule),inset -1px 0 var(--a-rule)}.design-a .a-main>.a-surface:nth-child(2){border-left:0;border-top:1px solid var(--a-rule)}}\n';document.head.appendChild(A8_style);

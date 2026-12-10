@@ -1,0 +1,116 @@
+{
+  "K": {
+    "selects": [
+      {
+        "name": "a-priority",
+        "x": 264,
+        "y": 341,
+        "w": 90,
+        "h": 36,
+        "label": "拟议优先级"
+      },
+      {
+        "name": "a-domain",
+        "x": 36,
+        "y": 403,
+        "w": 120,
+        "h": 36,
+        "label": "领域"
+      },
+      {
+        "name": "a-sort",
+        "x": 164,
+        "y": 403,
+        "w": 77,
+        "h": 36,
+        "label": "排序"
+      }
+    ],
+    "selectRows": [
+      341,
+      403
+    ],
+    "rowGroups": [
+      [
+        "a-priority@x264w90"
+      ],
+      [
+        "a-domain@x36w120",
+        "a-sort@x164w77"
+      ]
+    ],
+    "filterBox": {
+      "x": 24,
+      "w": 342
+    },
+    "gaps": [
+      {
+        "pair": [
+          null,
+          null
+        ],
+        "gap": 8
+      }
+    ],
+    "overflow": []
+  },
+  "M": {
+    "selects": [
+      {
+        "name": "a-priority",
+        "x": 24,
+        "y": 398,
+        "w": 90,
+        "h": 36,
+        "label": ""
+      },
+      {
+        "name": "a-domain",
+        "x": 122,
+        "y": 398,
+        "w": 120,
+        "h": 36,
+        "label": ""
+      },
+      {
+        "name": "a-sort",
+        "x": 250,
+        "y": 398,
+        "w": 77,
+        "h": 36,
+        "label": ""
+      }
+    ],
+    "selectRows": [
+      398
+    ],
+    "rowGroups": [
+      [
+        "a-priority@x24w90",
+        "a-domain@x122w120",
+        "a-sort@x250w77"
+      ]
+    ],
+    "filterBox": {
+      "x": 12,
+      "w": 366
+    },
+    "gaps": [
+      {
+        "pair": [
+          null,
+          null
+        ],
+        "gap": 8
+      },
+      {
+        "pair": [
+          null,
+          null
+        ],
+        "gap": 8
+      }
+    ],
+    "overflow": []
+  }
+}

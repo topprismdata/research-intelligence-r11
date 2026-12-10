@@ -1,0 +1,2237 @@
+{
+ "A18_candidate": {
+  "file": "/Users/guohongbin/Downloads/Research_Intelligence_R11/design_a18_review/A18.html",
+  "sha256": "9357eb42981a6e0eeeb2cecafed305f7831278097bb425bd458158a4772d7974",
+  "viewports": {
+   "1440x900": {
+    "entry_error": null,
+    "gridBg": "rgba(0, 0, 0, 0)",
+    "gridRect": [
+     214,
+     273,
+     1416,
+     728
+    ],
+    "mainBg": null,
+    "mainRect": null,
+    "railBg": null,
+    "railRect": null,
+    "contentBg": "rgba(0, 0, 0, 0)",
+    "contentRect": [
+     214,
+     319,
+     952,
+     647
+    ],
+    "gridBorderBottom": "0px",
+    "mainBorderBottom": null,
+    "bodyBg": "rgb(243, 245, 247)",
+    "textCount": 34,
+    "belowAA": 0,
+    "minRatio": 5.54,
+    "minRatioPasses": true,
+    "worst": [
+     {
+      "sel": "span.a-label",
+      "text": "原台账 · O002",
+      "fg": [
+       83,
+       102,
+       117
+      ],
+      "bg": [
+       245,
+       247,
+       248
+      ],
+      "bgSrc": "div.body",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 5.54,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "https://codeforces.com/blog/entry/",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       245,
+       247,
+       248
+      ],
+      "bgSrc": "div.body",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "ratio": 5.89,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "节点来源 ↗",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       245,
+       247,
+       248
+      ],
+      "bgSrc": "div.body",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "ratio": 5.89,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "未取得指定主体的资格裁决",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       245,
+       247,
+       248
+      ],
+      "bgSrc": "div.body",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.1,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "10:59:00UTC（Z）",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       245,
+       247,
+       248
+      ],
+      "bgSrc": "div.body",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.1,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "原始值：2026-12-22T10:59:00Z",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       245,
+       247,
+       248
+      ],
+      "bgSrc": "div.body",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.1,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "官方索引摘要 · 台账核验日期 2026-12-04",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       245,
+       247,
+       248
+      ],
+      "bgSrc": "div.body",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.1,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "第一名现金奖励 · 不代表可争取额",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "p.a-sub",
+      "text": "非 LLM · 不请求外部工具 · 无授权入口",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "dt",
+      "text": "参赛主体资格",
+      "fg": [
+       69,
+       91,
+       106
+      ],
+      "bg": [
+       245,
+       247,
+       248
+      ],
+      "bgSrc": "div.body",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "ratio": 6.61,
+      "need": 4.5,
+      "passes": true
+     }
+    ],
+    "bgHistogram": {
+     "245,247,248 @ div.body": 20,
+     "248,250,251 @ section.a-surface": 10,
+     "250,244,232 @ div.a-callout": 3,
+     "255,255,255 @ button.a-button": 1
+    },
+    "fgHistogram": {
+     "32,52,66": 11,
+     "83,102,117": 1,
+     "69,91,106": 8,
+     "117,73,19": 2,
+     "75,96,111": 6,
+     "40,101,138": 2,
+     "112,72,16": 3,
+     "35,95,128": 1
+    }
+   },
+   "1024x768": {
+    "entry_error": null,
+    "gridBg": "rgba(0, 0, 0, 0)",
+    "gridRect": [
+     92,
+     273,
+     1000,
+     748
+    ],
+    "mainBg": null,
+    "mainRect": null,
+    "railBg": null,
+    "railRect": null,
+    "contentBg": "rgba(0, 0, 0, 0)",
+    "contentRect": [
+     92,
+     319,
+     649,
+     667
+    ],
+    "gridBorderBottom": "0px",
+    "mainBorderBottom": null,
+    "bodyBg": "rgb(243, 245, 247)",
+    "textCount": 34,
+    "belowAA": 0,
+    "minRatio": 5.54,
+    "minRatioPasses": true,
+    "worst": [
+     {
+      "sel": "span.a-label",
+      "text": "原台账 · O002",
+      "fg": [
+       83,
+       102,
+       117
+      ],
+      "bg": [
+       245,
+       247,
+       248
+      ],
+      "bgSrc": "div.body",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 5.54,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "https://codeforces.com/blog/entry/",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       245,
+       247,
+       248
+      ],
+      "bgSrc": "div.body",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "ratio": 5.89,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "节点来源 ↗",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       245,
+       247,
+       248
+      ],
+      "bgSrc": "div.body",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "ratio": 5.89,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "未取得指定主体的资格裁决",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       245,
+       247,
+       248
+      ],
+      "bgSrc": "div.body",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.1,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "10:59:00UTC（Z）",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       245,
+       247,
+       248
+      ],
+      "bgSrc": "div.body",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.1,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "原始值：2026-12-22T10:59:00Z",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       245,
+       247,
+       248
+      ],
+      "bgSrc": "div.body",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.1,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "官方索引摘要 · 台账核验日期 2026-12-04",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       245,
+       247,
+       248
+      ],
+      "bgSrc": "div.body",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.1,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "第一名现金奖励 · 不代表可争取额",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "p.a-sub",
+      "text": "非 LLM · 不请求外部工具 · 无授权入口",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "dt",
+      "text": "参赛主体资格",
+      "fg": [
+       69,
+       91,
+       106
+      ],
+      "bg": [
+       245,
+       247,
+       248
+      ],
+      "bgSrc": "div.body",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "ratio": 6.61,
+      "need": 4.5,
+      "passes": true
+     }
+    ],
+    "bgHistogram": {
+     "245,247,248 @ div.body": 20,
+     "248,250,251 @ section.a-surface": 10,
+     "250,244,232 @ div.a-callout": 3,
+     "255,255,255 @ button.a-button": 1
+    },
+    "fgHistogram": {
+     "32,52,66": 11,
+     "83,102,117": 1,
+     "69,91,106": 8,
+     "117,73,19": 2,
+     "75,96,111": 6,
+     "40,101,138": 2,
+     "112,72,16": 3,
+     "35,95,128": 1
+    }
+   },
+   "390x844": {
+    "entry_error": null,
+    "gridBg": "rgb(255, 255, 255)",
+    "gridRect": [
+     24,
+     324,
+     366,
+     1332
+    ],
+    "mainBg": null,
+    "mainRect": null,
+    "railBg": null,
+    "railRect": null,
+    "contentBg": "rgba(0, 0, 0, 0)",
+    "contentRect": [
+     24,
+     370,
+     366,
+     887
+    ],
+    "gridBorderBottom": "1px",
+    "mainBorderBottom": null,
+    "bodyBg": "rgb(243, 245, 247)",
+    "textCount": 36,
+    "belowAA": 0,
+    "minRatio": 5.96,
+    "minRatioPasses": true,
+    "worst": [
+     {
+      "sel": "span.a-label",
+      "text": "原台账 · O002",
+      "fg": [
+       83,
+       102,
+       117
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 5.96,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "第一名现金奖励 · 不代表可争取额",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "p.a-sub",
+      "text": "非 LLM · 不请求外部工具 · 无授权入口",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "https://codeforces.com/blog/entry/",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "ratio": 6.33,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "节点来源 ↗",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "ratio": 6.33,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "未取得指定主体的资格裁决",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "10:59:00UTC（Z）",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "原始值：2026-12-22T10:59:00Z",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "官方索引摘要 · 台账核验日期 2026-12-04",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "dt",
+      "text": "公布奖励 / 原始口径",
+      "fg": [
+       69,
+       91,
+       106
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "ratio": 6.78,
+      "need": 4.5,
+      "passes": true
+     }
+    ],
+    "bgHistogram": {
+     "255,255,255 @ div.a-detail-grid": 20,
+     "250,244,232 @ div.a-mobile-detail.a-callout": 2,
+     "248,250,251 @ section.a-surface": 10,
+     "250,244,232 @ div.a-callout": 3,
+     "255,255,255 @ button.a-button": 1
+    },
+    "fgHistogram": {
+     "32,52,66": 11,
+     "83,102,117": 1,
+     "69,91,106": 8,
+     "117,73,19": 2,
+     "75,96,111": 6,
+     "112,72,16": 5,
+     "40,101,138": 2,
+     "35,95,128": 1
+    }
+   }
+  }
+ },
+ "A16_parent": {
+  "file": "/Users/guohongbin/Downloads/Research_Intelligence_R11/design_a18_review/A16_parent.html",
+  "sha256": "894e4e6e6fc2a131dad9dafb940110ac359fed58836492c5e61c544c4b3f88f9",
+  "viewports": {
+   "1440x900": {
+    "entry_error": null,
+    "gridBg": "rgb(255, 255, 255)",
+    "gridRect": [
+     214,
+     273,
+     1416,
+     728
+    ],
+    "mainBg": null,
+    "mainRect": null,
+    "railBg": null,
+    "railRect": null,
+    "contentBg": "rgba(0, 0, 0, 0)",
+    "contentRect": [
+     214,
+     319,
+     952,
+     647
+    ],
+    "gridBorderBottom": "1px",
+    "mainBorderBottom": null,
+    "bodyBg": "rgb(243, 245, 247)",
+    "textCount": 34,
+    "belowAA": 0,
+    "minRatio": 5.96,
+    "minRatioPasses": true,
+    "worst": [
+     {
+      "sel": "span.a-label",
+      "text": "原台账 · O002",
+      "fg": [
+       83,
+       102,
+       117
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 5.96,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "第一名现金奖励 · 不代表可争取额",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "p.a-sub",
+      "text": "非 LLM · 不请求外部工具 · 无授权入口",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "https://codeforces.com/blog/entry/",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "ratio": 6.33,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "节点来源 ↗",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "ratio": 6.33,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "未取得指定主体的资格裁决",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "10:59:00UTC（Z）",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "原始值：2026-12-22T10:59:00Z",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "官方索引摘要 · 台账核验日期 2026-12-04",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "dt",
+      "text": "公布奖励 / 原始口径",
+      "fg": [
+       69,
+       91,
+       106
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "ratio": 6.78,
+      "need": 4.5,
+      "passes": true
+     }
+    ],
+    "bgHistogram": {
+     "255,255,255 @ div.a-detail-grid": 20,
+     "248,250,251 @ section.a-surface": 10,
+     "250,244,232 @ div.a-callout": 3,
+     "255,255,255 @ button.a-button": 1
+    },
+    "fgHistogram": {
+     "32,52,66": 11,
+     "83,102,117": 1,
+     "69,91,106": 8,
+     "117,73,19": 2,
+     "75,96,111": 6,
+     "40,101,138": 2,
+     "112,72,16": 3,
+     "35,95,128": 1
+    }
+   },
+   "1024x768": {
+    "entry_error": null,
+    "gridBg": "rgb(255, 255, 255)",
+    "gridRect": [
+     92,
+     273,
+     1000,
+     748
+    ],
+    "mainBg": null,
+    "mainRect": null,
+    "railBg": null,
+    "railRect": null,
+    "contentBg": "rgba(0, 0, 0, 0)",
+    "contentRect": [
+     92,
+     319,
+     649,
+     667
+    ],
+    "gridBorderBottom": "1px",
+    "mainBorderBottom": null,
+    "bodyBg": "rgb(243, 245, 247)",
+    "textCount": 34,
+    "belowAA": 0,
+    "minRatio": 5.96,
+    "minRatioPasses": true,
+    "worst": [
+     {
+      "sel": "span.a-label",
+      "text": "原台账 · O002",
+      "fg": [
+       83,
+       102,
+       117
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 5.96,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "第一名现金奖励 · 不代表可争取额",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "p.a-sub",
+      "text": "非 LLM · 不请求外部工具 · 无授权入口",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "https://codeforces.com/blog/entry/",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "ratio": 6.33,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "节点来源 ↗",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "ratio": 6.33,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "未取得指定主体的资格裁决",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "10:59:00UTC（Z）",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "原始值：2026-12-22T10:59:00Z",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "官方索引摘要 · 台账核验日期 2026-12-04",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "dt",
+      "text": "公布奖励 / 原始口径",
+      "fg": [
+       69,
+       91,
+       106
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "ratio": 6.78,
+      "need": 4.5,
+      "passes": true
+     }
+    ],
+    "bgHistogram": {
+     "255,255,255 @ div.a-detail-grid": 20,
+     "248,250,251 @ section.a-surface": 10,
+     "250,244,232 @ div.a-callout": 3,
+     "255,255,255 @ button.a-button": 1
+    },
+    "fgHistogram": {
+     "32,52,66": 11,
+     "83,102,117": 1,
+     "69,91,106": 8,
+     "117,73,19": 2,
+     "75,96,111": 6,
+     "40,101,138": 2,
+     "112,72,16": 3,
+     "35,95,128": 1
+    }
+   },
+   "390x844": {
+    "entry_error": null,
+    "gridBg": "rgb(255, 255, 255)",
+    "gridRect": [
+     24,
+     324,
+     366,
+     1332
+    ],
+    "mainBg": null,
+    "mainRect": null,
+    "railBg": null,
+    "railRect": null,
+    "contentBg": "rgba(0, 0, 0, 0)",
+    "contentRect": [
+     24,
+     370,
+     366,
+     887
+    ],
+    "gridBorderBottom": "1px",
+    "mainBorderBottom": null,
+    "bodyBg": "rgb(243, 245, 247)",
+    "textCount": 36,
+    "belowAA": 0,
+    "minRatio": 5.96,
+    "minRatioPasses": true,
+    "worst": [
+     {
+      "sel": "span.a-label",
+      "text": "原台账 · O002",
+      "fg": [
+       83,
+       102,
+       117
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 5.96,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "第一名现金奖励 · 不代表可争取额",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "p.a-sub",
+      "text": "非 LLM · 不请求外部工具 · 无授权入口",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "https://codeforces.com/blog/entry/",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "ratio": 6.33,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "节点来源 ↗",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "ratio": 6.33,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "未取得指定主体的资格裁决",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "10:59:00UTC（Z）",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "原始值：2026-12-22T10:59:00Z",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "官方索引摘要 · 台账核验日期 2026-12-04",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "dt",
+      "text": "公布奖励 / 原始口径",
+      "fg": [
+       69,
+       91,
+       106
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "ratio": 6.78,
+      "need": 4.5,
+      "passes": true
+     }
+    ],
+    "bgHistogram": {
+     "255,255,255 @ div.a-detail-grid": 20,
+     "250,244,232 @ div.a-mobile-detail.a-callout": 2,
+     "248,250,251 @ section.a-surface": 10,
+     "250,244,232 @ div.a-callout": 3,
+     "255,255,255 @ button.a-button": 1
+    },
+    "fgHistogram": {
+     "32,52,66": 11,
+     "83,102,117": 1,
+     "69,91,106": 8,
+     "117,73,19": 2,
+     "75,96,111": 6,
+     "112,72,16": 5,
+     "40,101,138": 2,
+     "35,95,128": 1
+    }
+   }
+  }
+ },
+ "A7_reference": {
+  "file": "/Users/guohongbin/Downloads/Research_Intelligence_R11/design_a18_review/A7_baseline.html",
+  "sha256": "b73d2de55ace80114911cd886562cf15f28c1565b45aa342b6966dce7918a101",
+  "viewports": {
+   "1440x900": {
+    "entry_error": null,
+    "gridBg": "rgb(255, 255, 255)",
+    "gridRect": [
+     216,
+     303,
+     1414,
+     832
+    ],
+    "mainBg": null,
+    "mainRect": null,
+    "railBg": null,
+    "railRect": null,
+    "contentBg": "rgba(0, 0, 0, 0)",
+    "contentRect": [
+     216,
+     359,
+     951,
+     831
+    ],
+    "gridBorderBottom": "1px",
+    "mainBorderBottom": null,
+    "bodyBg": "rgb(243, 245, 247)",
+    "textCount": 34,
+    "belowAA": 0,
+    "minRatio": 5.96,
+    "minRatioPasses": true,
+    "worst": [
+     {
+      "sel": "span.a-label",
+      "text": "原台账 · O002",
+      "fg": [
+       83,
+       102,
+       117
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 5.96,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "第一名现金奖励 · 不代表可争取额",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "p.a-sub",
+      "text": "非 LLM · 不请求外部工具 · 无授权入口",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "https://codeforces.com/blog/entry/",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "ratio": 6.33,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "节点来源 ↗",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "ratio": 6.33,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "未取得指定主体的资格裁决",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "10:59:00UTC（Z）",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "原始值：2026-12-22T10:59:00Z",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "官方索引摘要 · 台账 checked_on 2026-12-04",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "dt",
+      "text": "公布奖励 / 原始口径",
+      "fg": [
+       69,
+       91,
+       106
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "ratio": 6.78,
+      "need": 4.5,
+      "passes": true
+     }
+    ],
+    "bgHistogram": {
+     "255,255,255 @ div.a-detail-grid": 20,
+     "248,250,251 @ section.a-surface": 10,
+     "250,244,232 @ div.a-callout": 3,
+     "255,255,255 @ button.a-button": 1
+    },
+    "fgHistogram": {
+     "32,52,66": 11,
+     "83,102,117": 1,
+     "69,91,106": 8,
+     "117,73,19": 2,
+     "75,96,111": 6,
+     "40,101,138": 2,
+     "112,72,16": 3,
+     "35,95,128": 1
+    }
+   },
+   "1024x768": {
+    "entry_error": null,
+    "gridBg": "rgb(255, 255, 255)",
+    "gridRect": [
+     94,
+     303,
+     998,
+     832
+    ],
+    "mainBg": null,
+    "mainRect": null,
+    "railBg": null,
+    "railRect": null,
+    "contentBg": "rgba(0, 0, 0, 0)",
+    "contentRect": [
+     94,
+     359,
+     649,
+     831
+    ],
+    "gridBorderBottom": "1px",
+    "mainBorderBottom": null,
+    "bodyBg": "rgb(243, 245, 247)",
+    "textCount": 34,
+    "belowAA": 0,
+    "minRatio": 5.96,
+    "minRatioPasses": true,
+    "worst": [
+     {
+      "sel": "span.a-label",
+      "text": "原台账 · O002",
+      "fg": [
+       83,
+       102,
+       117
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 5.96,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "第一名现金奖励 · 不代表可争取额",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "p.a-sub",
+      "text": "非 LLM · 不请求外部工具 · 无授权入口",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "https://codeforces.com/blog/entry/",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "ratio": 6.33,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "节点来源 ↗",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "ratio": 6.33,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "未取得指定主体的资格裁决",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "10:59:00UTC（Z）",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "原始值：2026-12-22T10:59:00Z",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "官方索引摘要 · 台账 checked_on 2026-12-04",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "dt",
+      "text": "公布奖励 / 原始口径",
+      "fg": [
+       69,
+       91,
+       106
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "ratio": 6.78,
+      "need": 4.5,
+      "passes": true
+     }
+    ],
+    "bgHistogram": {
+     "255,255,255 @ div.a-detail-grid": 20,
+     "248,250,251 @ section.a-surface": 10,
+     "250,244,232 @ div.a-callout": 3,
+     "255,255,255 @ button.a-button": 1
+    },
+    "fgHistogram": {
+     "32,52,66": 11,
+     "83,102,117": 1,
+     "69,91,106": 8,
+     "117,73,19": 2,
+     "75,96,111": 6,
+     "40,101,138": 2,
+     "112,72,16": 3,
+     "35,95,128": 1
+    }
+   },
+   "390x844": {
+    "entry_error": null,
+    "gridBg": "rgb(255, 255, 255)",
+    "gridRect": [
+     12,
+     321,
+     378,
+     1289
+    ],
+    "mainBg": null,
+    "mainRect": null,
+    "railBg": null,
+    "railRect": null,
+    "contentBg": "rgba(0, 0, 0, 0)",
+    "contentRect": [
+     12,
+     365,
+     378,
+     863
+    ],
+    "gridBorderBottom": "1px",
+    "mainBorderBottom": null,
+    "bodyBg": "rgb(243, 245, 247)",
+    "textCount": 36,
+    "belowAA": 0,
+    "minRatio": 5.96,
+    "minRatioPasses": true,
+    "worst": [
+     {
+      "sel": "span.a-label",
+      "text": "原台账 · O002",
+      "fg": [
+       83,
+       102,
+       117
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 5.96,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "第一名现金奖励 · 不代表可争取额",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "p.a-sub",
+      "text": "非 LLM · 不请求外部工具 · 无授权入口",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.26,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "https://codeforces.com/blog/entry/",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "ratio": 6.33,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "a",
+      "text": "节点来源 ↗",
+      "fg": [
+       40,
+       101,
+       138
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "ratio": 6.33,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "未取得指定主体的资格裁决",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "10:59:00UTC（Z）",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "原始值：2026-12-22T10:59:00Z",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "div.a-sub",
+      "text": "官方索引摘要 · 台账 checked_on 2026-12-04",
+      "fg": [
+       75,
+       96,
+       111
+      ],
+      "bg": [
+       255,
+       255,
+       255
+      ],
+      "bgSrc": "div.a-detail-grid",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "ratio": 6.56,
+      "need": 4.5,
+      "passes": true
+     },
+     {
+      "sel": "dt",
+      "text": "公布奖励 / 原始口径",
+      "fg": [
+       69,
+       91,
+       106
+      ],
+      "bg": [
+       248,
+       250,
+       251
+      ],
+      "bgSrc": "section.a-surface",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "ratio": 6.78,
+      "need": 4.5,
+      "passes": true
+     }
+    ],
+    "bgHistogram": {
+     "255,255,255 @ div.a-detail-grid": 20,
+     "250,244,232 @ div.a-mobile-detail.a-callout": 2,
+     "248,250,251 @ section.a-surface": 10,
+     "250,244,232 @ div.a-callout": 3,
+     "255,255,255 @ button.a-button": 1
+    },
+    "fgHistogram": {
+     "32,52,66": 11,
+     "83,102,117": 1,
+     "69,91,106": 8,
+     "117,73,19": 2,
+     "75,96,111": 6,
+     "112,72,16": 5,
+     "40,101,138": 2,
+     "35,95,128": 1
+    }
+   }
+  }
+ }
+}

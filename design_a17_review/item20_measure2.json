@@ -1,0 +1,110 @@
+{
+  "K_1440": {
+    "panelH": 453,
+    "mainCol": {
+      "top": 333,
+      "bottom": 631,
+      "h": 298,
+      "items": 3
+    },
+    "railCol": {
+      "top": 333,
+      "bottom": 631,
+      "h": 298,
+      "items": 3
+    },
+    "mainSlack": 155,
+    "railSlack": 74,
+    "railPanelH": 453,
+    "railContentBottom": 711,
+    "outerCols": "737.578px 464.422px",
+    "innerCols": "342.781px 342.797px",
+    "mainClasses": [
+      "a-block",
+      "a-block",
+      "a-block"
+    ]
+  },
+  "K_1024": {
+    "panelH": 473,
+    "mainCol": {
+      "top": 333,
+      "bottom": 651,
+      "h": 318,
+      "items": 3
+    },
+    "railCol": {
+      "top": 333,
+      "bottom": 651,
+      "h": 318,
+      "items": 3
+    },
+    "mainSlack": 155,
+    "railSlack": 74,
+    "railPanelH": 473,
+    "railContentBottom": 731,
+    "outerCols": "557.172px 350.828px",
+    "innerCols": "252.578px 252.594px",
+    "mainClasses": [
+      "a-block",
+      "a-block",
+      "a-block"
+    ]
+  },
+  "M_1440": {
+    "panelH": 526,
+    "mainCol": {
+      "top": 373,
+      "bottom": 815,
+      "h": 442,
+      "items": 5
+    },
+    "railCol": {
+      "top": null,
+      "bottom": null,
+      "h": 0,
+      "items": 0
+    },
+    "mainSlack": 84,
+    "railSlack": 148,
+    "railPanelH": 526,
+    "railContentBottom": 752,
+    "outerCols": "735.125px 462.875px",
+    "innerCols": "none",
+    "mainClasses": [
+      "a-facts",
+      "a-block",
+      "a-block",
+      "a-block",
+      "a-block"
+    ]
+  },
+  "M_1024": {
+    "panelH": 526,
+    "mainCol": {
+      "top": 373,
+      "bottom": 815,
+      "h": 442,
+      "items": 5
+    },
+    "railCol": {
+      "top": null,
+      "bottom": null,
+      "h": 0,
+      "items": 0
+    },
+    "mainSlack": 84,
+    "railSlack": 127,
+    "railPanelH": 526,
+    "railContentBottom": 772,
+    "outerCols": "554.719px 349.281px",
+    "innerCols": "none",
+    "mainClasses": [
+      "a-facts",
+      "a-block",
+      "a-block",
+      "a-block",
+      "a-block"
+    ]
+  }
+}

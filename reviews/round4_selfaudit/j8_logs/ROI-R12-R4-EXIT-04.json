@@ -1,0 +1,46 @@
+{
+  "test_id": "ROI-R12-R4-EXIT-04",
+  "time": "2026-12-05T02:32:49.172053+00:00",
+  "setup": "direct JS synthetic source-state injection; not preceding UI path",
+  "selector": "button role / exact name: 模拟 DEMO-EXPIRED",
+  "source": "DEMO-SELECTED",
+  "target": "DEMO-EXPIRED",
+  "node_exit": 0,
+  "node_stderr": "",
+  "before": {
+    "state": "DEMO-SELECTED",
+    "events": []
+  },
+  "selector_count": 1,
+  "onclick": "lcStep('DEMO-LC1','DEMO-SELECTED','DEMO-EXPIRED')",
+  "after_click": {
+    "state": "DEMO-EXPIRED",
+    "events": [
+      {
+        "id": "LC-E1",
+        "from": "DEMO-SELECTED",
+        "to": "DEMO-EXPIRED",
+        "detail": "教学分支 DEMO-EXPIRED；非 D07 权威迁移，无真实副作用",
+        "mode": "SIMULATED",
+        "object_id": "DEMO-LC1"
+      }
+    ],
+    "terminal_text": true
+  },
+  "after_next": {
+    "state": "DEMO-EXPIRED",
+    "events": [
+      {
+        "id": "LC-E1",
+        "from": "DEMO-SELECTED",
+        "to": "DEMO-EXPIRED",
+        "detail": "教学分支 DEMO-EXPIRED；非 D07 权威迁移，无真实副作用",
+        "mode": "SIMULATED",
+        "object_id": "DEMO-LC1"
+      }
+    ]
+  },
+  "page_errors": [],
+  "console": [],
+  "exit_status": 0
+}

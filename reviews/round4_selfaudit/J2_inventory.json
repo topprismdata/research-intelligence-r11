@@ -1,0 +1,389 @@
+[
+  {
+    "round": 2,
+    "path": "MANIFEST.sha256",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "78f94d07b19bb346a71c44bdde2a17f3dd9d71c3763dbc1577a0b3aff729dd4e",
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "new/rebuilt manifest or audit artifact; disclosed in report"
+  },
+  {
+    "round": 2,
+    "path": "ROI_R12_package/ROI_R12_Browser_Checks.json",
+    "change": "MODIFIED",
+    "old_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "new_sha256": "dfb0da1c26ebc72deb19bf3ee6eb1f24770d44bf73d1eb491a801ad5b351b829",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 2,
+    "path": "ROI_R12_package/ROI_R12_Calendar_Preview.png",
+    "change": "REMOVED",
+    "old_sha256": "f1645a000a7c9250e7dc066da02354e7f94937985111c93c7f9835a1abc655fd",
+    "new_sha256": null,
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "declared screenshot move; exact bytes=True"
+  },
+  {
+    "round": 2,
+    "path": "ROI_R12_package/ROI_R12_Change_and_Acceptance.md",
+    "change": "MODIFIED",
+    "old_sha256": "349cce666b37bf73193b29d8cbd8608f1bb9749d548296d6c934deee12e031a1",
+    "new_sha256": "dda9441d926371ac36e2f1c4545f426e9fa2c05dacf72f32b8f4b7bb02bf2281",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 2,
+    "path": "ROI_R12_package/ROI_R12_Changes_Preview.png",
+    "change": "REMOVED",
+    "old_sha256": "256753b464ac6815d513342123094f196987e68d12964c675ad214ffaeca1da1",
+    "new_sha256": null,
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "declared screenshot move; exact bytes=True"
+  },
+  {
+    "round": 2,
+    "path": "ROI_R12_package/ROI_R12_MANIFEST.sha256",
+    "change": "MODIFIED",
+    "old_sha256": "7a9a940a70416125240656036162ca1075e7bf3a68c6be58673242435be8125a",
+    "new_sha256": "2f17b2ea6beaa88394a58e1ea4872a96584259e257967981a5d79fa98d0d3b9d",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 2,
+    "path": "ROI_R12_package/ROI_R12_Map_Preview.png",
+    "change": "REMOVED",
+    "old_sha256": "3492a57f3dc7f15850c11348c45016bb8bdefae98fd90f1b94b641600e6bc104",
+    "new_sha256": null,
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "declared screenshot move; exact bytes=True"
+  },
+  {
+    "round": 2,
+    "path": "ROI_R12_package/ROI_R12_Market_Evidence.json",
+    "change": "MODIFIED",
+    "old_sha256": "175c879402b35317100f1ff1a00ef122fea60bb62fdfc7fe6be1d25171b476e1",
+    "new_sha256": "f5e42ab95ca62b854e96ffeb529785eda3b9f4fd55e0b278701cb419b8a974b3",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 2,
+    "path": "ROI_R12_package/ROI_R12_Opportunity_Preview.png",
+    "change": "REMOVED",
+    "old_sha256": "6cce35a2b08056ea4c7f31314bb9fb3ee93ed57b546d2c9835e99f9ba4ce36c9",
+    "new_sha256": null,
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "declared screenshot move; exact bytes=True"
+  },
+  {
+    "round": 2,
+    "path": "ROI_R12_package/ROI_R12_Opportunity_Registry.json",
+    "change": "MODIFIED",
+    "old_sha256": "f02472fce565d034d33172f3d3b6a371a7309306ad3f7c7ef809dc7582cff1a6",
+    "new_sha256": "74febaa0b5fe9ecd7c6751088d8fce0eeff14e4dd3417dc14ee8cf87ef809fb7",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 2,
+    "path": "ROI_R12_package/ROI_R12_Overview_Preview.png",
+    "change": "REMOVED",
+    "old_sha256": "011295f42d3a6633a88e3855d86cd5cb5bdb273c7e668903455fcfa7b7bf4b88",
+    "new_sha256": null,
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "declared screenshot move; exact bytes=True"
+  },
+  {
+    "round": 2,
+    "path": "ROI_R12_package/ROI_R12_Snapshot.json",
+    "change": "MODIFIED",
+    "old_sha256": "47728887774adf1d699ce826245e2db9718e05f9d1e2d088c64991197e2d47f7",
+    "new_sha256": "90705a257dc97b33d7cb85b2bc0381b1c5416ce98894d161f923fd85eb380410",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 2,
+    "path": "ROI_R12_package/Research_Intelligence_R12_Prototype.html",
+    "change": "MODIFIED",
+    "old_sha256": "51a5e59382b4c2dbed381669a8111670699761b1fc9e0bd16b07aa3169545678",
+    "new_sha256": "d23386071feaa5479d00a787e0fc75fe5d28124f4e4660872180697bfd7a202a",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 2,
+    "path": "ROI_design_docs/ROI_R10_Browser_Checks.json",
+    "change": "MODIFIED",
+    "old_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "new_sha256": "53092170d8848dc99598a94a9eddee106e4dd50e19b74f02338c5fe6ab91323b",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 2,
+    "path": "ROI_design_docs/ROI_R10_Change_and_Acceptance.md",
+    "change": "MODIFIED",
+    "old_sha256": "2a825f9cbe26bd0f4e1f15a36d57f7b9a44d0d7aabe8869f8febd8d9f3cd6262",
+    "new_sha256": "a1aec950ab6d330e6bf8cf563d44ddc8b2488bbfff5cac3bce6d6e90a6f983c5",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 2,
+    "path": "ROI_design_docs/Research_Intelligence_R10_Prototype.html",
+    "change": "MODIFIED",
+    "old_sha256": "43ce974d9422e9a2f63b7e3b41287a7b9543e9885e52bbe36f4fdb95a8ad9ab3",
+    "new_sha256": "66122dffc623e2570bfe8bab0afd5110a2a0eb1902c7c5b4cbfba619de1a1557",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 2,
+    "path": "review/historical_R12_previews/ROI_R12_Calendar_Preview.png",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "f1645a000a7c9250e7dc066da02354e7f94937985111c93c7f9835a1abc655fd",
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "declared screenshot move; exact bytes=True"
+  },
+  {
+    "round": 2,
+    "path": "review/historical_R12_previews/ROI_R12_Changes_Preview.png",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "256753b464ac6815d513342123094f196987e68d12964c675ad214ffaeca1da1",
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "declared screenshot move; exact bytes=True"
+  },
+  {
+    "round": 2,
+    "path": "review/historical_R12_previews/ROI_R12_Map_Preview.png",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "3492a57f3dc7f15850c11348c45016bb8bdefae98fd90f1b94b641600e6bc104",
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "declared screenshot move; exact bytes=True"
+  },
+  {
+    "round": 2,
+    "path": "review/historical_R12_previews/ROI_R12_Opportunity_Preview.png",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "6cce35a2b08056ea4c7f31314bb9fb3ee93ed57b546d2c9835e99f9ba4ce36c9",
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "declared screenshot move; exact bytes=True"
+  },
+  {
+    "round": 2,
+    "path": "review/historical_R12_previews/ROI_R12_Overview_Preview.png",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "011295f42d3a6633a88e3855d86cd5cb5bdb273c7e668903455fcfa7b7bf4b88",
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "declared screenshot move; exact bytes=True"
+  },
+  {
+    "round": 2,
+    "path": "review/round2_exact_changes.diff",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "1b3bd961d792a38a29ecf650d42c3519e11cf227718d4aa735aa90381d165a57",
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "new/rebuilt manifest or audit artifact; disclosed in report"
+  },
+  {
+    "round": 2,
+    "path": "review/round2_local_checks.json",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "3901299c95fcc969f671ee09ce138d36a3ff779bd8b259acb770b84897f5bce4",
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "new/rebuilt manifest or audit artifact; disclosed in report"
+  },
+  {
+    "round": 2,
+    "path": "review/round2_rectification_report.md",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "7f2d7597b1fe7ad5b35e83a0e975dccf7394217c6e84b5aa3fba189dff018d50",
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "new/rebuilt manifest or audit artifact; disclosed in report"
+  },
+  {
+    "round": 3,
+    "path": "MANIFEST.sha256",
+    "change": "MODIFIED",
+    "old_sha256": "78f94d07b19bb346a71c44bdde2a17f3dd9d71c3763dbc1577a0b3aff729dd4e",
+    "new_sha256": "731e2c53f2631d8b702c2032a848f43283ff74b8b0486ab0242e46226d8d4762",
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "new/rebuilt manifest or audit artifact; disclosed in report"
+  },
+  {
+    "round": 3,
+    "path": "ROI_R11_package/ROI_R11_Browser_Checks.json",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "2fa37da41f8d07691098805e857b26cbbdb63c56abe316fd2ea760a1b0d8e717",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 3,
+    "path": "ROI_R11_package/ROI_R11_Change_and_Acceptance.md",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "2987e7ab13f9d5773ec0096f45f3e4ae5256c549f32cd949539cf04cc0a667ea",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 3,
+    "path": "ROI_R11_package/ROI_R11_Knowledge_Seed.json",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "0dcca8406f8fbf447b16835620aff2f2a964ad46df22720ccedfc0964ffa33aa",
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "restored from supplied R11, byte equal=True"
+  },
+  {
+    "round": 3,
+    "path": "ROI_R11_package/ROI_R11_MANIFEST.sha256",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "826582c7c041f0c4d1851eb85894aa6fe1371b8a02f5f0d5b4a0e0b3f2553f55",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 3,
+    "path": "ROI_R11_package/Research_Intelligence_R11_Prototype.html",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "ed84e92cf4fb3d41626618bc302d211b48f405daa23e865e9c4d4b3934b3eaa6",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 3,
+    "path": "ROI_R12_package/ROI_R12_Change_and_Acceptance.md",
+    "change": "MODIFIED",
+    "old_sha256": "dda9441d926371ac36e2f1c4545f426e9fa2c05dacf72f32b8f4b7bb02bf2281",
+    "new_sha256": "fe58a353ecefb9d333ce26509b089d65989019072c3e1c37a70ec35b413ef6a9",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 3,
+    "path": "ROI_R12_package/ROI_R12_MANIFEST.sha256",
+    "change": "MODIFIED",
+    "old_sha256": "2f17b2ea6beaa88394a58e1ea4872a96584259e257967981a5d79fa98d0d3b9d",
+    "new_sha256": "cc723aff18703e6208d24253c3fc7c66149fd64ba417e6dbe38cc36d985f6093",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 3,
+    "path": "ROI_R12_package/Research_Intelligence_R12_Prototype.html",
+    "change": "MODIFIED",
+    "old_sha256": "d23386071feaa5479d00a787e0fc75fe5d28124f4e4660872180697bfd7a202a",
+    "new_sha256": "3b2857dea18cb1ff549d92d9c4ce5f046b5f611ea41f1de57198aa5882141ac4",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 3,
+    "path": "ROI_design_docs/ROI_Product_Information_Architecture_v0.1.md",
+    "change": "MODIFIED",
+    "old_sha256": "00387aab9f427c1dedd4faaf3f440d2d242d76a1f492a8185b2ac954069c139e",
+    "new_sha256": "329f3733c29213a37d4661df42a453b2f96456d9efa65e77ff702a9b2ff8e203",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 3,
+    "path": "ROI_design_docs/ROI_R09_Product_Review.md",
+    "change": "MODIFIED",
+    "old_sha256": "5f5525641bbc1d7ec88000eb8a32cfa675ff0071319045c2a8bc4d2ebfc5c50c",
+    "new_sha256": "849c8c338fcb5af101a78b4722408226867a961fb78e143506813baec5f95a32",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 3,
+    "path": "ROI_design_docs/ROI_R10_Browser_Checks.json",
+    "change": "REMOVED",
+    "old_sha256": "53092170d8848dc99598a94a9eddee106e4dd50e19b74f02338c5fe6ab91323b",
+    "new_sha256": null,
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 3,
+    "path": "ROI_design_docs/ROI_R10_Change_and_Acceptance.md",
+    "change": "MODIFIED",
+    "old_sha256": "a1aec950ab6d330e6bf8cf563d44ddc8b2488bbfff5cac3bce6d6e90a6f983c5",
+    "new_sha256": "32336e6e1e1e4e9e325bed11a2363aad29bbaf49fc5a027fc52d712b17fc3427",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 3,
+    "path": "ROI_design_docs/ROI_Web_Agent_Integration_Design_v0.1.md",
+    "change": "MODIFIED",
+    "old_sha256": "78a9d00007cea26fff5e877f8dc9870aa257c5ae27deb01c06956bfa2f6a0552",
+    "new_sha256": "2f8e205d08b7fb3b9375197ec34c02230d31ccbe5d7f0eb86ed4a56a6531b265",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 3,
+    "path": "review/ROI_R10_Browser_Checks.json",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "57cb341d5a9684d66ba91166474846bc9f168e630972ed866b114fc8c8864850",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 3,
+    "path": "review/original_R11_Review_Package.zip",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "61eb082ab17f1bc1c97bfc03b10c371bd1f185d1c0d2f471578d3d78d21772a9",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 3,
+    "path": "review/round3_exact_changes.diff",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "7c7a6acd72c02e849e8f9c664494465754b642574097b48aa2e87b059cea6164",
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "new/rebuilt manifest or audit artifact; disclosed in report"
+  },
+  {
+    "round": 3,
+    "path": "review/round3_local_checks.json",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "98a80739f3ffa68b7603e429b1807753d6ddc8822bbd38859a7be51a0cc88111",
+    "diff_status": "DIFF_TRACKED",
+    "explanation": ""
+  },
+  {
+    "round": 3,
+    "path": "review/round3_rectification_report.md",
+    "change": "ADDED",
+    "old_sha256": null,
+    "new_sha256": "35cc5970c22f72d20af586adc53982d854628aa5fa7c2dd9968cc74c0fa073d9",
+    "diff_status": "NOT_IN_DIFF",
+    "explanation": "new/rebuilt manifest or audit artifact; disclosed in report"
+  }
+]

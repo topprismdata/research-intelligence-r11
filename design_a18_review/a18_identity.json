@@ -1,0 +1,38 @@
+{
+ "@1440": {
+  "A18_vs_V4_archived": 0,
+  "A18_vs_A16": 327056,
+  "V4_archived_vs_A16": 327056,
+  "bbox_A18_vs_V4": null,
+  "bbox_A18_vs_A16": [
+   214,
+   275,
+   951,
+   727
+  ]
+ },
+ "@1024": {
+  "A18_vs_V4_archived": 0,
+  "A18_vs_A16": 256798,
+  "V4_archived_vs_A16": 256798,
+  "bbox_A18_vs_V4": null,
+  "bbox_A18_vs_A16": [
+   92,
+   275,
+   648,
+   747
+  ]
+ },
+ "@390": {
+  "A18_vs_V4_archived": 146609,
+  "A18_vs_A16": 0,
+  "V4_archived_vs_A16": 146609,
+  "bbox_A18_vs_V4": [
+   24,
+   326,
+   365,
+   843
+  ],
+  "bbox_A18_vs_A16": null
+ }
+}

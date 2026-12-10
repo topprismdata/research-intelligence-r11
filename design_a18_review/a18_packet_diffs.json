@@ -1,0 +1,168 @@
+{
+ "views": {
+  "1_home_1440": {
+   "A18_vs_A7": {
+    "diff_px": 505324,
+    "bbox": [
+     202,
+     10,
+     1415,
+     899
+    ],
+    "rows_touched": 829,
+    "row_span": [
+     10,
+     899
+    ]
+   },
+   "A18_vs_A16": {
+    "diff_px": 0
+   }
+  },
+  "2_list_selected_1440": {
+   "A18_vs_A7": {
+    "diff_px": 530095,
+    "bbox": [
+     202,
+     10,
+     1415,
+     899
+    ],
+    "rows_touched": 854,
+    "row_span": [
+     10,
+     899
+    ]
+   },
+   "A18_vs_A16": {
+    "diff_px": 0
+   }
+  },
+  "3_list_empty_1440": {
+   "A18_vs_A7": {
+    "diff_px": 202702,
+    "bbox": [
+     202,
+     10,
+     1415,
+     646
+    ],
+    "rows_touched": 585,
+    "row_span": [
+     10,
+     646
+    ]
+   },
+   "A18_vs_A16": {
+    "diff_px": 0
+   }
+  },
+  "4_detail_1440": {
+   "A18_vs_A7": {
+    "diff_px": 604456,
+    "bbox": [
+     202,
+     10,
+     1415,
+     858
+    ],
+    "rows_touched": 793,
+    "row_span": [
+     10,
+     858
+    ]
+   },
+   "A18_vs_A16": {
+    "diff_px": 327056,
+    "bbox": [
+     214,
+     275,
+     951,
+     727
+    ],
+    "rows_touched": 452,
+    "row_span": [
+     275,
+     727
+    ]
+   }
+  },
+  "5_list_390": {
+   "A18_vs_A7": {
+    "diff_px": 117914,
+    "bbox": [
+     0,
+     44,
+     389,
+     843
+    ],
+    "rows_touched": 787,
+    "row_span": [
+     44,
+     843
+    ]
+   },
+   "A18_vs_A16": {
+    "diff_px": 0
+   }
+  },
+  "6_detail_390": {
+   "A18_vs_A7": {
+    "diff_px": 108875,
+    "bbox": [
+     0,
+     44,
+     389,
+     843
+    ],
+    "rows_touched": 778,
+    "row_span": [
+     44,
+     843
+    ]
+   },
+   "A18_vs_A16": {
+    "diff_px": 0
+   }
+  },
+  "7_focus_1440": {
+   "A18_vs_A7": {
+    "diff_px": 529548,
+    "bbox": [
+     202,
+     10,
+     1415,
+     899
+    ],
+    "rows_touched": 854,
+    "row_span": [
+     10,
+     899
+    ]
+   },
+   "A18_vs_A16": {
+    "diff_px": 0
+   }
+  },
+  "8_list_1024": {
+   "A18_vs_A7": {
+    "diff_px": 311288,
+    "bbox": [
+     80,
+     10,
+     999,
+     767
+    ],
+    "rows_touched": 722,
+    "row_span": [
+     10,
+     767
+    ]
+   },
+   "A18_vs_A16": {
+    "diff_px": 0
+   }
+  }
+ },
+ "A16_packet_available": true
+}

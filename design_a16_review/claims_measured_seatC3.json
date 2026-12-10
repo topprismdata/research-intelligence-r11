@@ -1,0 +1,98 @@
+{
+  "K_1440": {
+    "firstRowCells": [
+      {
+        "label": "候选机会",
+        "txt": "Dis-Chem Product Data Enrichment Challenge O008 · Zindi · 快速"
+      },
+      {
+        "label": "外部截止候选",
+        "txt": "2026-12-13 精确时间未确认 原始时区未确认"
+      },
+      {
+        "label": "资格 / 来源",
+        "txt": "资格待确认 官方金额摘要；日期二级来源"
+      },
+      {
+        "label": "下一步核验",
+        "txt": "外部API规则有澄清，待核验"
+      }
+    ],
+    "rowCount": 25,
+    "rowsWithNextLabel": 24,
+    "rowsWithNextValue": 24,
+    "clamped": 0
+  },
+  "K_390": {
+    "firstRowCells": [
+      {
+        "label": "候选机会",
+        "txt": "Dis-Chem Product Data Enrichment Challenge O008 · Zindi · 快速"
+      },
+      {
+        "label": "外部截止候选",
+        "txt": "2026-12-13 精确时间未确认 原始时区未确认"
+      },
+      {
+        "label": "资格 / 来源",
+        "txt": "资格待确认 官方金额摘要；日期二级来源"
+      },
+      {
+        "label": "下一步核验",
+        "txt": "外部API规则有澄清，待核验"
+      }
+    ],
+    "rowCount": 25,
+    "rowsWithNextLabel": 24,
+    "rowsWithNextValue": 24,
+    "clamped": 0
+  },
+  "M_1440": {
+    "firstRowCells": [
+      {
+        "label": null,
+        "txt": "Dis-Chem Product Data Enrichment Challenge O008 · Zindi · 快速"
+      },
+      {
+        "label": null,
+        "txt": "2026-12-13 精确时间未确认 原始时区未确认"
+      },
+      {
+        "label": null,
+        "txt": "资格待确认 官方金额摘要；日期二级来源"
+      },
+      {
+        "label": null,
+        "txt": "外部API规则有澄清，待核验"
+      }
+    ],
+    "rowCount": 25,
+    "rowsWithNextLabel": 0,
+    "rowsWithNextValue": 16,
+    "clamped": 0
+  },
+  "M_390": {
+    "firstRowCells": [
+      {
+        "label": null,
+        "txt": "Dis-Chem Product Data Enrichment Challenge O008 · Zindi · 快速"
+      },
+      {
+        "label": null,
+        "txt": "2026-12-13 精确时间未确认 原始时区未确认"
+      },
+      {
+        "label": null,
+        "txt": "资格待确认 官方金额摘要；日期二级来源"
+      },
+      {
+        "label": null,
+        "txt": "外部API规则有澄清，待核验"
+      }
+    ],
+    "rowCount": 25,
+    "rowsWithNextLabel": 0,
+    "rowsWithNextValue": 16,
+    "clamped": 0
+  }
+}

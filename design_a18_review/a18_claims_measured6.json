@@ -1,0 +1,596 @@
+{
+ "K_A18@1440": {
+  "data": {
+   "slashElems": [
+    {
+     "text": "24 / 24",
+     "tag": "SPAN",
+     "cls": "a-count",
+     "hostText": "24 / 24",
+     "parentText": "候选台账 24 / 24"
+    }
+   ],
+   "filterControls": [
+    {
+     "tag": "INPUT",
+     "txt": "名称、ID、领域",
+     "w": 176,
+     "left": 230,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "w": 176,
+     "left": 418,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n运筹优化\n多Age",
+     "w": 176,
+     "left": 607,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "按日期\n按名称",
+     "w": 176,
+     "left": 795,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "BUTTON",
+     "txt": "重置",
+     "w": 52,
+     "left": 983,
+     "fs": "13px",
+     "pad": "12px/12px"
+    }
+   ],
+   "sortSelect": {
+    "clientW": 174,
+    "scrollW": 174,
+    "overflowReported": false,
+    "renderedTextWidth": 39,
+    "innerWidth": 156,
+    "chevronReserve": 117,
+    "textFits": true,
+    "optionText": "按日期",
+    "font": "13px -apple-system, \"system-ui\", \"PingFang SC\", \"Noto Sans CJK SC\", \"Microsoft YaHei\", sans-serif"
+   }
+  }
+ },
+ "K_A18@1024": {
+  "data": {
+   "slashElems": [
+    {
+     "text": "24 / 24",
+     "tag": "SPAN",
+     "cls": "a-count",
+     "hostText": "24 / 24",
+     "parentText": "候选台账 24 / 24"
+    }
+   ],
+   "filterControls": [
+    {
+     "tag": "INPUT",
+     "txt": "名称、ID、领域",
+     "w": 566,
+     "left": 108,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "w": 159,
+     "left": 108,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n运筹优化\n多Age",
+     "w": 159,
+     "left": 279,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "按日期\n按名称",
+     "w": 159,
+     "left": 451,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "BUTTON",
+     "txt": "重置",
+     "w": 52,
+     "left": 622,
+     "fs": "13px",
+     "pad": "12px/12px"
+    }
+   ],
+   "sortSelect": {
+    "clientW": 157,
+    "scrollW": 157,
+    "overflowReported": false,
+    "renderedTextWidth": 39,
+    "innerWidth": 139,
+    "chevronReserve": 100,
+    "textFits": true,
+    "optionText": "按日期",
+    "font": "13px -apple-system, \"system-ui\", \"PingFang SC\", \"Noto Sans CJK SC\", \"Microsoft YaHei\", sans-serif"
+   }
+  }
+ },
+ "K_A18@390": {
+  "data": {
+   "slashElems": [
+    {
+     "text": "24 / 24",
+     "tag": "SPAN",
+     "cls": "a-count",
+     "hostText": "24 / 24",
+     "parentText": "候选台账 24 / 24"
+    }
+   ],
+   "filterControls": [
+    {
+     "tag": "INPUT",
+     "txt": "名称、ID、领域",
+     "w": 220,
+     "left": 36,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "w": 90,
+     "left": 264,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n运筹优化\n多Age",
+     "w": 120,
+     "left": 36,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "按日期\n按名称",
+     "w": 77,
+     "left": 164,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "BUTTON",
+     "txt": "重置",
+     "w": 52,
+     "left": 249,
+     "fs": "13px",
+     "pad": "12px/12px"
+    }
+   ],
+   "sortSelect": {
+    "clientW": 75,
+    "scrollW": 75,
+    "overflowReported": false,
+    "renderedTextWidth": 39,
+    "innerWidth": 57,
+    "chevronReserve": 18,
+    "textFits": true,
+    "optionText": "按日期",
+    "font": "13px -apple-system, \"system-ui\", \"PingFang SC\", \"Noto Sans CJK SC\", \"Microsoft YaHei\", sans-serif"
+   }
+  }
+ },
+ "M_A7@1440": {
+  "data": {
+   "slashElems": [
+    {
+     "text": "24 / 24",
+     "tag": "SPAN",
+     "cls": "a-count",
+     "hostText": "24 / 24",
+     "parentText": "候选台账 24 / 24"
+    }
+   ],
+   "filterControls": [
+    {
+     "tag": "INPUT",
+     "txt": "名称、ID、领域",
+     "w": 386,
+     "left": 234,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "w": 90,
+     "left": 628,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n运筹优化\n多Age",
+     "w": 160,
+     "left": 726,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "按日期\n按名称",
+     "w": 77,
+     "left": 894,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "BUTTON",
+     "txt": "重置",
+     "w": 52,
+     "left": 979,
+     "fs": "13px",
+     "pad": "12px/12px"
+    }
+   ],
+   "sortSelect": {
+    "clientW": 75,
+    "scrollW": 75,
+    "overflowReported": false,
+    "renderedTextWidth": 39,
+    "innerWidth": 57,
+    "chevronReserve": 18,
+    "textFits": true,
+    "optionText": "按日期",
+    "font": "13px -apple-system, \"system-ui\", \"PingFang SC\", \"Noto Sans CJK SC\", \"Microsoft YaHei\", sans-serif"
+   }
+  }
+ },
+ "M_A7@1024": {
+  "data": {
+   "slashElems": [
+    {
+     "text": "24 / 24",
+     "tag": "SPAN",
+     "cls": "a-count",
+     "hostText": "24 / 24",
+     "parentText": "候选台账 24 / 24"
+    }
+   ],
+   "filterControls": [
+    {
+     "tag": "INPUT",
+     "txt": "名称、ID、领域",
+     "w": 207,
+     "left": 112,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "w": 90,
+     "left": 327,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n运筹优化\n多Age",
+     "w": 160,
+     "left": 425,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "按日期\n按名称",
+     "w": 77,
+     "left": 593,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "BUTTON",
+     "txt": "重置",
+     "w": 52,
+     "left": 112,
+     "fs": "13px",
+     "pad": "12px/12px"
+    }
+   ],
+   "sortSelect": {
+    "clientW": 75,
+    "scrollW": 75,
+    "overflowReported": false,
+    "renderedTextWidth": 39,
+    "innerWidth": 57,
+    "chevronReserve": 18,
+    "textFits": true,
+    "optionText": "按日期",
+    "font": "13px -apple-system, \"system-ui\", \"PingFang SC\", \"Noto Sans CJK SC\", \"Microsoft YaHei\", sans-serif"
+   }
+  }
+ },
+ "M_A7@390": {
+  "data": {
+   "slashElems": [
+    {
+     "text": "24 / 24",
+     "tag": "SPAN",
+     "cls": "a-count",
+     "hostText": "24 / 24",
+     "parentText": "候选台账 24 / 24"
+    }
+   ],
+   "filterControls": [
+    {
+     "tag": "INPUT",
+     "txt": "名称、ID、领域",
+     "w": 342,
+     "left": 24,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "w": 90,
+     "left": 24,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n运筹优化\n多Age",
+     "w": 120,
+     "left": 122,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "按日期\n按名称",
+     "w": 77,
+     "left": 250,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "BUTTON",
+     "txt": "重置",
+     "w": 52,
+     "left": 24,
+     "fs": "13px",
+     "pad": "12px/12px"
+    }
+   ],
+   "sortSelect": {
+    "clientW": 75,
+    "scrollW": 75,
+    "overflowReported": false,
+    "renderedTextWidth": 39,
+    "innerWidth": 57,
+    "chevronReserve": 18,
+    "textFits": true,
+    "optionText": "按日期",
+    "font": "13px -apple-system, \"system-ui\", \"PingFang SC\", \"Noto Sans CJK SC\", \"Microsoft YaHei\", sans-serif"
+   }
+  }
+ },
+ "P_A16@1440": {
+  "data": {
+   "slashElems": [
+    {
+     "text": "24 / 24",
+     "tag": "SPAN",
+     "cls": "a-count",
+     "hostText": "24 / 24",
+     "parentText": "候选台账 24 / 24"
+    }
+   ],
+   "filterControls": [
+    {
+     "tag": "INPUT",
+     "txt": "名称、ID、领域",
+     "w": 176,
+     "left": 230,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "w": 176,
+     "left": 418,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n运筹优化\n多Age",
+     "w": 176,
+     "left": 607,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "按日期\n按名称",
+     "w": 176,
+     "left": 795,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "BUTTON",
+     "txt": "重置",
+     "w": 52,
+     "left": 983,
+     "fs": "13px",
+     "pad": "12px/12px"
+    }
+   ],
+   "sortSelect": {
+    "clientW": 174,
+    "scrollW": 174,
+    "overflowReported": false,
+    "renderedTextWidth": 39,
+    "innerWidth": 156,
+    "chevronReserve": 117,
+    "textFits": true,
+    "optionText": "按日期",
+    "font": "13px -apple-system, \"system-ui\", \"PingFang SC\", \"Noto Sans CJK SC\", \"Microsoft YaHei\", sans-serif"
+   }
+  }
+ },
+ "P_A16@1024": {
+  "data": {
+   "slashElems": [
+    {
+     "text": "24 / 24",
+     "tag": "SPAN",
+     "cls": "a-count",
+     "hostText": "24 / 24",
+     "parentText": "候选台账 24 / 24"
+    }
+   ],
+   "filterControls": [
+    {
+     "tag": "INPUT",
+     "txt": "名称、ID、领域",
+     "w": 566,
+     "left": 108,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "w": 159,
+     "left": 108,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n运筹优化\n多Age",
+     "w": 159,
+     "left": 279,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "按日期\n按名称",
+     "w": 159,
+     "left": 451,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "BUTTON",
+     "txt": "重置",
+     "w": 52,
+     "left": 622,
+     "fs": "13px",
+     "pad": "12px/12px"
+    }
+   ],
+   "sortSelect": {
+    "clientW": 157,
+    "scrollW": 157,
+    "overflowReported": false,
+    "renderedTextWidth": 39,
+    "innerWidth": 139,
+    "chevronReserve": 100,
+    "textFits": true,
+    "optionText": "按日期",
+    "font": "13px -apple-system, \"system-ui\", \"PingFang SC\", \"Noto Sans CJK SC\", \"Microsoft YaHei\", sans-serif"
+   }
+  }
+ },
+ "P_A16@390": {
+  "data": {
+   "slashElems": [
+    {
+     "text": "24 / 24",
+     "tag": "SPAN",
+     "cls": "a-count",
+     "hostText": "24 / 24",
+     "parentText": "候选台账 24 / 24"
+    }
+   ],
+   "filterControls": [
+    {
+     "tag": "INPUT",
+     "txt": "名称、ID、领域",
+     "w": 220,
+     "left": 36,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "w": 90,
+     "left": 264,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "全部\n运筹优化\n多Age",
+     "w": 120,
+     "left": 36,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "SELECT",
+     "txt": "按日期\n按名称",
+     "w": 77,
+     "left": 164,
+     "fs": "13px",
+     "pad": "10px/10px"
+    },
+    {
+     "tag": "BUTTON",
+     "txt": "重置",
+     "w": 52,
+     "left": 249,
+     "fs": "13px",
+     "pad": "12px/12px"
+    }
+   ],
+   "sortSelect": {
+    "clientW": 75,
+    "scrollW": 75,
+    "overflowReported": false,
+    "renderedTextWidth": 39,
+    "innerWidth": 57,
+    "chevronReserve": 18,
+    "textFits": true,
+    "optionText": "按日期",
+    "font": "13px -apple-system, \"system-ui\", \"PingFang SC\", \"Noto Sans CJK SC\", \"Microsoft YaHei\", sans-serif"
+   }
+  }
+ }
+}

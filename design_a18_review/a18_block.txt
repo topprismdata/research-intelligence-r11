@@ -1,0 +1,117 @@
+
+   # ================= A18 criteria (added 2026-12-09) ====================
+   # Round: the owner selected E form **V4** (残留并入页面底色) on 2026-12-09.
+   # V4 = the detail grid stops painting a white card and its own bottom rule;
+   # the main column stops stretching and closes with a hairline rule at its own
+   # content bottom; the rail closes with a rule as well.
+   #
+   # The RULER is the one the E round used (design_a17_review/E_options/
+   # measure_e_v2.py): contentBottom = the bottom of the last visible
+   # descendant of the main column's .a-detail-content; the leftover band is
+   # gridRect.bottom - contentBottom. Same formula, same anchors.
+   #
+   # DISCRIMINATING criteria (RED_A16 must fail exactly these, GREEN_A18 must
+   # pass them) - they carry this round's change:
+   #   A18_detail_leftover_reads_as_page  the leftover under the main column
+   #                                        is painted as the PAGE, not as a
+   #                                        white card slab (pixel evidence).
+   #   A18_detail_main_column_no_slack    the main column is not stretched
+   #                                        past its content (no slack band).
+   # INVARIANT criteria (must hold in RED and GREEN alike) - they guard the
+   # scope decision and the panel's own edge:
+   #   A18_detail_panel_bottom_edge_present  the panel still paints a bottom
+   #                                        edge (grid rule OR rail rule).
+   #   A18_mobile_detail_keeps_card_frame   at 390 the grid keeps its white
+   #                                        card and its bottom rule - i.e.
+   #                                        the desktop-only override did not
+   #                                        leak into the mobile layout.
+   from PIL import Image as _PILImage
+   import numpy as _np
+   import io as _io
+   RULE_RGB = (216, 225, 229)
+   def _a18_detail_geometry():
+    """Geometry of the detail grid, measured in the live DOM."""
+    start();enter_list()
+    p.locator('#a-row-O002').click();p.wait_for_timeout(200)
+    p.locator('.a-preview .a-primary').click();p.wait_for_timeout(400)
+    p.evaluate("()=>{const b=document.getElementById('body');if(b)b.scrollTop=0;}")
+    return p.evaluate("""()=>{
+      const grid=document.querySelector('.a-detail-grid');
+      const sur=[...grid.children].filter(c=>c.classList.contains('a-surface'));
+      const main=sur[0],rail=sur[1];
+      const dc=main.querySelector('.a-detail-content');
+      const rects=[];const wk=(el)=>{for(const k of el.children){const st=getComputedStyle(k);
+        if(st.display==='contents'){wk(k);continue;}
+        const r=k.getBoundingClientRect();if(r.height>0&&r.width>0)rects.push(r);}};wk(dc);
+      const contentBottom=Math.max(...rects.map(r=>r.bottom));
+      const mr=main.getBoundingClientRect(),rr=rail.getBoundingClientRect(),gr=grid.getBoundingClientRect();
+      const gcs=getComputedStyle(grid),mcs=getComputedStyle(main),rcs=getComputedStyle(rail);
+      return {contentBottom:Math.round(contentBottom),
+        mainRect:[Math.round(mr.left),Math.round(mr.top),Math.round(mr.right),Math.round(mr.bottom)],
+        railRect:[Math.round(rr.left),Math.round(rr.top),Math.round(rr.right),Math.round(rr.bottom)],
+        gridRect:[Math.round(gr.left),Math.round(gr.top),Math.round(gr.right),Math.round(gr.bottom)],
+        gridBg:gcs.backgroundColor,gridBorderBottom:gcs.borderBottomWidth,
+        gridBorderTop:gcs.borderTopWidth,
+        mainBg:mcs.backgroundColor,mainBorderBottom:mcs.borderBottomWidth,
+        mainAlignSelf:mcs.alignSelf,
+        railBg:rcs.backgroundColor,railBorderBottom:rcs.borderBottomWidth,
+        railBorderLeft:rcs.borderLeftWidth};}""")
+   def _a18_sample_pixels(geo):
+    """Painted-pixel evidence for the leftover band (viewport screenshot)."""
+    buf=p.screenshot(full_page=False)
+    im=_np.asarray(_PILImage.open(_io.BytesIO(buf)).convert('RGB'))
+    gx0,gy0,gx1,gy1=geo['gridRect']
+    contentBottom=geo['contentBottom']
+    band=gy1-contentBottom
+    bandMid=contentBottom+max(6,band//2)
+    mainMidX=(geo['mainRect'][0]+geo['mainRect'][2])//2
+    gutterX=gx0-6
+    page_rgb=[int(v) for v in im[bandMid,gutterX]]
+    leftover_rgb=[int(v) for v in im[bandMid,mainMidX]]
+    # a horizontal rule of the rule colour on the panel's bottom row
+    bottomRow=im[gy1-1]
+    rule_mask=_np.all(_np.abs(bottomRow.astype(int)-_np.array(RULE_RGB))<=6,axis=1)
+    rule_runs=[];st=None
+    for x in range(len(rule_mask)):
+     if rule_mask[x] and st is None: st=x
+     elif not rule_mask[x] and st is not None:
+      if x-st>=3: rule_runs.append([st,x-1])
+      st=None
+    if st is not None and len(rule_mask)-st>=3: rule_runs.append([st,len(rule_mask)-1])
+    return {'page_rgb':page_rgb,'leftover_rgb':leftover_rgb,
+      'delta':max(abs(a-b) for a,b in zip(page_rgb,leftover_rgb)),
+      'band':band,'bandMid':bandMid,'mainMidX':mainMidX,'gutterX':gutterX,
+      'bottom_row_rule_runs':rule_runs,
+      'bottom_row_rule_px':int(rule_mask.sum()),
+      'sample_shape':list(im.shape)}
+   def _a18_leftover_case():
+    geo=_a18_detail_geometry()
+    px=_a18_sample_pixels(geo)
+    white=(255,255,255)
+    is_white=max(abs(a-b) for a,b in zip(px['leftover_rgb'],white))<=3
+    ok=(px['delta']<=3) and (not is_white)
+    return {'pass':ok,'geometry':geo,'pixels':px,
+      'rule':'the leftover band under the detail main column must be painted as the page background, not as a white card slab'}
+   if width>=901: record('A18_detail_leftover_reads_as_page',_a18_leftover_case)
+   def _a18_slack_case():
+    geo=_a18_detail_geometry()
+    slack=geo['mainRect'][3]-geo['contentBottom']
+    ok=(slack<=32) and geo['mainAlignSelf']=='start'
+    return {'pass':ok,'slack_px':slack,'geometry':geo,
+      'rule':'the detail main column must not be stretched past its last content line (no slack band inside the column)'}
+   if width>=901: record('A18_detail_main_column_no_slack',_a18_slack_case)
+   def _a18_panel_edge_case():
+    geo=_a18_detail_geometry()
+    px=_a18_sample_pixels(geo)
+    dom_edge=(geo['gridBorderBottom']=='1px') or (geo['railBorderBottom']=='1px')
+    px_edge=px['bottom_row_rule_px']>=100
+    return {'pass':bool(dom_edge and px_edge),'dom_edge':dom_edge,'pixel_edge':px_edge,
+      'geometry':geo,'pixels':px,
+      'rule':'the detail panel must still paint a bottom edge (grid rule or rail rule), confirmed in the pixels'}
+   if width>=901: record('A18_detail_panel_bottom_edge_present',_a18_panel_edge_case)
+   def _a18_mobile_card_case():
+    geo=_a18_detail_geometry()
+    ok=(geo['gridBg']=='rgb(255, 255, 255)') and (geo['gridBorderBottom']=='1px')
+    return {'pass':ok,'geometry':geo,
+      'rule':'at 390 the detail grid keeps its white card background and its bottom rule - the desktop-only override must not reach the mobile layout'}
+   if width==390: record('A18_mobile_detail_keeps_card_frame',_a18_mobile_card_case)

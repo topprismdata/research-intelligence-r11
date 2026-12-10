@@ -1,0 +1,1005 @@
+{
+ "K_A18@1440": {
+  "table_wrap_state": {
+   "wrapScrollTop": 0,
+   "wrapScrollH": 1814,
+   "wrapClientH": 460,
+   "totalRows": 24,
+   "visibleRowCount": 6,
+   "firstVisibleId": null,
+   "firstVisibleName": "Dis-Chem Product Data Enri",
+   "visibleIds": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "visibleNames": [
+    "Dis-Chem Product Data Enri",
+    "Starlight Arena",
+    "GenAI for Good · Cities Ed",
+    "Underwater Vessel Noise Ch",
+    "Huawei ICPC Online Challen",
+    "FrontierOR Challenge"
+   ],
+   "summaryCounts": [],
+   "previewLastLine": {
+    "text": "只读核验 · 无业务状态写入",
+    "bottom": 748,
+    "top": 732
+   },
+   "innerH": 900
+  },
+  "filter_controls": {
+   "barRect": [
+    116,
+    185
+   ],
+   "controls": [
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "← 今日经营",
+     "top": 149,
+     "left": 1323,
+     "w": 93
+    }
+   ]
+  },
+  "raw_tokens_all": {
+   "hits": [],
+   "sample": []
+  },
+  "document_overflow": {
+   "docScrollH": 900,
+   "docClientH": 900,
+   "innerH": 900,
+   "docOverflowPx": 0,
+   "bodyScrollH": 800,
+   "bodyClientH": 800,
+   "bodyOverflowPx": 0,
+   "footerText": "候选数据 · 截至 2026-12-05",
+   "footerTop": 865,
+   "footerBottom": 881,
+   "footerInViewport": true
+  },
+  "sort_select_detail": {
+   "found": true,
+   "clientW": 174,
+   "scrollW": 174,
+   "overflow": "clip",
+   "textOverflow": "clip",
+   "appearance": "auto",
+   "rect": [
+    795,
+    314,
+    176,
+    36
+   ],
+   "options": [
+    "按日期",
+    "按名称"
+   ],
+   "selectedText": "按日期"
+  },
+  "detail_panel_emptiness": {
+   "gridTop": 273,
+   "gridBottom": 728,
+   "contentBottom": 631,
+   "mainBottom": 648,
+   "railBottom": 728,
+   "emptyBelowMainLine": 97,
+   "panelHeight": 456,
+   "mainColumnHeight": 373,
+   "contentHeight": 358,
+   "emptyFraction": 0.53
+  }
+ },
+ "K_A18@1024": {
+  "table_wrap_state": {
+   "wrapScrollTop": 205,
+   "wrapScrollH": 2545,
+   "wrapClientH": 360,
+   "totalRows": 24,
+   "visibleRowCount": 5,
+   "firstVisibleId": null,
+   "firstVisibleName": "Starlight Arena",
+   "visibleIds": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "visibleNames": [
+    "Starlight Arena",
+    "GenAI for Good · Cities Ed",
+    "Underwater Vessel Noise Ch",
+    "Huawei ICPC Online Challen",
+    "FrontierOR Challenge"
+   ],
+   "summaryCounts": [],
+   "previewLastLine": {
+    "text": "只读核验 · 无业务状态写入",
+    "bottom": 775,
+    "top": 758
+   },
+   "innerH": 768
+  },
+  "filter_controls": {
+   "barRect": [
+    116,
+    185
+   ],
+   "controls": [
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "← 今日经营",
+     "top": 149,
+     "left": 907,
+     "w": 93
+    }
+   ]
+  },
+  "raw_tokens_all": {
+   "hits": [],
+   "sample": []
+  },
+  "document_overflow": {
+   "docScrollH": 768,
+   "docClientH": 768,
+   "innerH": 768,
+   "docOverflowPx": 0,
+   "bodyScrollH": 751,
+   "bodyClientH": 668,
+   "bodyOverflowPx": 83,
+   "footerText": "候选数据 · 截至 2026-12-05",
+   "footerTop": 821,
+   "footerBottom": 837,
+   "footerInViewport": false
+  },
+  "sort_select_detail": {
+   "found": true,
+   "clientW": 157,
+   "scrollW": 157,
+   "overflow": "clip",
+   "textOverflow": "clip",
+   "appearance": "auto",
+   "rect": [
+    451,
+    371,
+    159,
+    36
+   ],
+   "options": [
+    "按日期",
+    "按名称"
+   ],
+   "selectedText": "按日期"
+  },
+  "detail_panel_emptiness": {
+   "gridTop": 273,
+   "gridBottom": 748,
+   "contentBottom": 651,
+   "mainBottom": 668,
+   "railBottom": 748,
+   "emptyBelowMainLine": 97,
+   "panelHeight": 476,
+   "mainColumnHeight": 394,
+   "contentHeight": 379,
+   "emptyFraction": 0.477
+  }
+ },
+ "K_A18@390": {
+  "table_wrap_state": {
+   "wrapScrollTop": 0,
+   "wrapScrollH": 4445,
+   "wrapClientH": 4445,
+   "totalRows": 24,
+   "visibleRowCount": 24,
+   "firstVisibleId": null,
+   "firstVisibleName": "Dis-Chem Product Data Enri",
+   "visibleIds": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "visibleNames": [
+    "Dis-Chem Product Data Enri",
+    "Starlight Arena",
+    "GenAI for Good · Cities Ed",
+    "Underwater Vessel Noise Ch",
+    "Huawei ICPC Online Challen",
+    "FrontierOR Challenge",
+    "Vesuvius Progress Prizes",
+    "知乎知学堂 · 复杂表格识别与内容理解",
+    "OMNI TOKYO 2027",
+    "Fall 2026 FutureEval Bot T",
+    "NFL Big Data Bowl 2027",
+    "TelcoRetrieve Challenge",
+    "Google Quantum AI · Verifi",
+    "Flick AI Film Festival",
+    "Squares in Squares",
+    "Santa 2026 - The Elf Calcu",
+    "Twilio Voice AI Hackathon",
+    "AI Agents for RAN Challeng",
+    "WSDM Cup 2027 - Agentic Se",
+    "WSDM Cup 2027 - Writing Ag",
+    "AMD Global Physical AI Beh",
+    "国际工程智能大赛 · CAD2BIM",
+    "MACHINE AGE · Global AI Bu",
+    "NIH–NASA QuSAFE Challenge"
+   ],
+   "summaryCounts": [],
+   "previewLastLine": {
+    "text": "只读核验 · 无业务状态写入",
+    "bottom": 5411,
+    "top": 5394
+   },
+   "innerH": 844
+  },
+  "filter_controls": {
+   "barRect": [
+    127,
+    194
+   ],
+   "controls": [
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "← 今日经营",
+     "top": 162,
+     "left": 284,
+     "w": 82
+    }
+   ]
+  },
+  "raw_tokens_all": {
+   "hits": [],
+   "sample": []
+  },
+  "document_overflow": {
+   "docScrollH": 844,
+   "docClientH": 844,
+   "innerH": 844,
+   "docOverflowPx": 0,
+   "bodyScrollH": 5353,
+   "bodyClientH": 733,
+   "bodyOverflowPx": 4620,
+   "footerText": "候选数据 · 截至 2026-12-05",
+   "footerTop": 5435,
+   "footerBottom": 5450,
+   "footerInViewport": false
+  },
+  "sort_select_detail": {
+   "found": true,
+   "clientW": 75,
+   "scrollW": 75,
+   "overflow": "clip",
+   "textOverflow": "clip",
+   "appearance": "auto",
+   "rect": [
+    164,
+    403,
+    77,
+    36
+   ],
+   "options": [
+    "按日期",
+    "按名称"
+   ],
+   "selectedText": "按日期"
+  },
+  "detail_panel_emptiness": {
+   "gridTop": 324,
+   "gridBottom": 1332,
+   "contentBottom": 877,
+   "mainBottom": 887,
+   "railBottom": 1331,
+   "emptyBelowMainLine": 456,
+   "panelHeight": 1008,
+   "mainColumnHeight": 561,
+   "contentHeight": 553,
+   "emptyFraction": 0.666
+  }
+ },
+ "M_A7@1440": {
+  "table_wrap_state": {
+   "wrapScrollTop": 0,
+   "wrapScrollH": 1811,
+   "wrapClientH": 530,
+   "totalRows": 24,
+   "visibleRowCount": 7,
+   "firstVisibleId": null,
+   "firstVisibleName": "Dis-Chem Product Data Enri",
+   "visibleIds": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "visibleNames": [
+    "Dis-Chem Product Data Enri",
+    "Starlight Arena",
+    "GenAI for Good · Cities Ed",
+    "Underwater Vessel Noise Ch",
+    "Huawei ICPC Online Challen",
+    "FrontierOR Challenge",
+    "Vesuvius Progress Prizes"
+   ],
+   "summaryCounts": [],
+   "previewLastLine": {
+    "text": "只读核验 · 无业务状态写入",
+    "bottom": 779,
+    "top": 762
+   },
+   "innerH": 900
+  },
+  "filter_controls": {
+   "barRect": [
+    122,
+    200
+   ],
+   "controls": [
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "← 今日经营",
+     "top": 164,
+     "left": 1321,
+     "w": 93
+    }
+   ]
+  },
+  "raw_tokens_all": {
+   "hits": [
+    "UNKNOWN",
+    "未在R12"
+   ],
+   "sample": [
+    "资格 UNKNOWN 不表示符合资格。奖励保留原币种及原口径，不加总。"
+   ]
+  },
+  "document_overflow": {
+   "docScrollH": 900,
+   "docClientH": 900,
+   "innerH": 900,
+   "docOverflowPx": 0,
+   "bodyScrollH": 918,
+   "bodyClientH": 800,
+   "bodyOverflowPx": 118,
+   "footerText": "候选数据 · 截至 2026-12-05",
+   "footerTop": 984,
+   "footerBottom": 1000,
+   "footerInViewport": false
+  },
+  "sort_select_detail": {
+   "found": true,
+   "clientW": 75,
+   "scrollW": 75,
+   "overflow": "clip",
+   "textOverflow": "clip",
+   "appearance": "auto",
+   "rect": [
+    894,
+    355,
+    77,
+    36
+   ],
+   "options": [
+    "按日期",
+    "按名称"
+   ],
+   "selectedText": "按日期"
+  },
+  "detail_panel_emptiness": {
+   "gridTop": 303,
+   "gridBottom": 832,
+   "contentBottom": 815,
+   "mainBottom": 831,
+   "railBottom": 831,
+   "emptyBelowMainLine": 17,
+   "panelHeight": 529,
+   "mainColumnHeight": 526,
+   "contentHeight": 512,
+   "emptyFraction": 0.075
+  }
+ },
+ "M_A7@1024": {
+  "table_wrap_state": {
+   "wrapScrollTop": 0,
+   "wrapScrollH": 2246,
+   "wrapClientH": 530,
+   "totalRows": 24,
+   "visibleRowCount": 6,
+   "firstVisibleId": null,
+   "firstVisibleName": "Dis-Chem Product Data Enri",
+   "visibleIds": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "visibleNames": [
+    "Dis-Chem Product Data Enri",
+    "Starlight Arena",
+    "GenAI for Good · Cities Ed",
+    "Underwater Vessel Noise Ch",
+    "Huawei ICPC Online Challen",
+    "FrontierOR Challenge"
+   ],
+   "summaryCounts": [],
+   "previewLastLine": {
+    "text": "只读核验 · 无业务状态写入",
+    "bottom": 806,
+    "top": 789
+   },
+   "innerH": 768
+  },
+  "filter_controls": {
+   "barRect": [
+    122,
+    200
+   ],
+   "controls": [
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "← 今日经营",
+     "top": 164,
+     "left": 905,
+     "w": 93
+    }
+   ]
+  },
+  "raw_tokens_all": {
+   "hits": [
+    "UNKNOWN",
+    "未在R12"
+   ],
+   "sample": [
+    "资格 UNKNOWN 不表示符合资格。奖励保留原币种及原口径，不加总。"
+   ]
+  },
+  "document_overflow": {
+   "docScrollH": 768,
+   "docClientH": 768,
+   "innerH": 768,
+   "docOverflowPx": 0,
+   "bodyScrollH": 962,
+   "bodyClientH": 668,
+   "bodyOverflowPx": 294,
+   "footerText": "候选数据 · 截至 2026-12-05",
+   "footerTop": 1028,
+   "footerBottom": 1044,
+   "footerInViewport": false
+  },
+  "sort_select_detail": {
+   "found": true,
+   "clientW": 75,
+   "scrollW": 75,
+   "overflow": "clip",
+   "textOverflow": "clip",
+   "appearance": "auto",
+   "rect": [
+    593,
+    355,
+    77,
+    36
+   ],
+   "options": [
+    "按日期",
+    "按名称"
+   ],
+   "selectedText": "按日期"
+  },
+  "detail_panel_emptiness": {
+   "gridTop": 303,
+   "gridBottom": 832,
+   "contentBottom": 815,
+   "mainBottom": 831,
+   "railBottom": 831,
+   "emptyBelowMainLine": 17,
+   "panelHeight": 529,
+   "mainColumnHeight": 526,
+   "contentHeight": 512,
+   "emptyFraction": 0.075
+  }
+ },
+ "M_A7@390": {
+  "table_wrap_state": {
+   "wrapScrollTop": 0,
+   "wrapScrollH": 3556,
+   "wrapClientH": 3556,
+   "totalRows": 24,
+   "visibleRowCount": 24,
+   "firstVisibleId": null,
+   "firstVisibleName": "Dis-Chem Product Data Enri",
+   "visibleIds": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "visibleNames": [
+    "Dis-Chem Product Data Enri",
+    "Starlight Arena",
+    "GenAI for Good · Cities Ed",
+    "Underwater Vessel Noise Ch",
+    "Huawei ICPC Online Challen",
+    "FrontierOR Challenge",
+    "Vesuvius Progress Prizes",
+    "知乎知学堂 · 复杂表格识别与内容理解",
+    "OMNI TOKYO 2027",
+    "Fall 2026 FutureEval Bot T",
+    "NFL Big Data Bowl 2027",
+    "TelcoRetrieve Challenge",
+    "Google Quantum AI · Verifi",
+    "Flick AI Film Festival",
+    "Squares in Squares",
+    "Santa 2026 - The Elf Calcu",
+    "Twilio Voice AI Hackathon",
+    "AI Agents for RAN Challeng",
+    "WSDM Cup 2027 - Agentic Se",
+    "WSDM Cup 2027 - Writing Ag",
+    "AMD Global Physical AI Beh",
+    "国际工程智能大赛 · CAD2BIM",
+    "MACHINE AGE · Global AI Bu",
+    "NIH–NASA QuSAFE Challenge"
+   ],
+   "summaryCounts": [],
+   "previewLastLine": {
+    "text": "只读核验 · 无业务状态写入",
+    "bottom": 4591,
+    "top": 4574
+   },
+   "innerH": 844
+  },
+  "filter_controls": {
+   "barRect": [
+    120,
+    185
+   ],
+   "controls": [
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "← 今日经营",
+     "top": 153,
+     "left": 296,
+     "w": 82
+    }
+   ]
+  },
+  "raw_tokens_all": {
+   "hits": [
+    "UNKNOWN",
+    "未在R12"
+   ],
+   "sample": [
+    "资格 UNKNOWN 不表示符合资格。奖励保留原币种及原口径，不加总。"
+   ]
+  },
+  "document_overflow": {
+   "docScrollH": 844,
+   "docClientH": 844,
+   "innerH": 844,
+   "docOverflowPx": 0,
+   "bodyScrollH": 4541,
+   "bodyClientH": 736,
+   "bodyOverflowPx": 3805,
+   "footerText": "候选数据 · 截至 2026-12-05",
+   "footerTop": 4619,
+   "footerBottom": 4635,
+   "footerInViewport": false
+  },
+  "sort_select_detail": {
+   "found": true,
+   "clientW": 75,
+   "scrollW": 75,
+   "overflow": "clip",
+   "textOverflow": "clip",
+   "appearance": "auto",
+   "rect": [
+    250,
+    398,
+    77,
+    36
+   ],
+   "options": [
+    "按日期",
+    "按名称"
+   ],
+   "selectedText": "按日期"
+  },
+  "detail_panel_emptiness": {
+   "gridTop": 321,
+   "gridBottom": 1289,
+   "contentBottom": 853,
+   "mainBottom": 863,
+   "railBottom": 1288,
+   "emptyBelowMainLine": 436,
+   "panelHeight": 968,
+   "mainColumnHeight": 541,
+   "contentHeight": 533,
+   "emptyFraction": 0.673
+  }
+ },
+ "P_A16@1440": {
+  "table_wrap_state": {
+   "wrapScrollTop": 0,
+   "wrapScrollH": 1814,
+   "wrapClientH": 460,
+   "totalRows": 24,
+   "visibleRowCount": 6,
+   "firstVisibleId": null,
+   "firstVisibleName": "Dis-Chem Product Data Enri",
+   "visibleIds": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "visibleNames": [
+    "Dis-Chem Product Data Enri",
+    "Starlight Arena",
+    "GenAI for Good · Cities Ed",
+    "Underwater Vessel Noise Ch",
+    "Huawei ICPC Online Challen",
+    "FrontierOR Challenge"
+   ],
+   "summaryCounts": [],
+   "previewLastLine": {
+    "text": "只读核验 · 无业务状态写入",
+    "bottom": 748,
+    "top": 732
+   },
+   "innerH": 900
+  },
+  "filter_controls": {
+   "barRect": [
+    116,
+    185
+   ],
+   "controls": [
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "← 今日经营",
+     "top": 149,
+     "left": 1323,
+     "w": 93
+    }
+   ]
+  },
+  "raw_tokens_all": {
+   "hits": [],
+   "sample": []
+  },
+  "document_overflow": {
+   "docScrollH": 900,
+   "docClientH": 900,
+   "innerH": 900,
+   "docOverflowPx": 0,
+   "bodyScrollH": 800,
+   "bodyClientH": 800,
+   "bodyOverflowPx": 0,
+   "footerText": "候选数据 · 截至 2026-12-05",
+   "footerTop": 865,
+   "footerBottom": 881,
+   "footerInViewport": true
+  },
+  "sort_select_detail": {
+   "found": true,
+   "clientW": 174,
+   "scrollW": 174,
+   "overflow": "clip",
+   "textOverflow": "clip",
+   "appearance": "auto",
+   "rect": [
+    795,
+    314,
+    176,
+    36
+   ],
+   "options": [
+    "按日期",
+    "按名称"
+   ],
+   "selectedText": "按日期"
+  },
+  "detail_panel_emptiness": {
+   "gridTop": 273,
+   "gridBottom": 728,
+   "contentBottom": 631,
+   "mainBottom": 727,
+   "railBottom": 727,
+   "emptyBelowMainLine": 97,
+   "panelHeight": 456,
+   "mainColumnHeight": 453,
+   "contentHeight": 358,
+   "emptyFraction": 0.53
+  }
+ },
+ "P_A16@1024": {
+  "table_wrap_state": {
+   "wrapScrollTop": 205,
+   "wrapScrollH": 2545,
+   "wrapClientH": 360,
+   "totalRows": 24,
+   "visibleRowCount": 5,
+   "firstVisibleId": null,
+   "firstVisibleName": "Starlight Arena",
+   "visibleIds": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "visibleNames": [
+    "Starlight Arena",
+    "GenAI for Good · Cities Ed",
+    "Underwater Vessel Noise Ch",
+    "Huawei ICPC Online Challen",
+    "FrontierOR Challenge"
+   ],
+   "summaryCounts": [],
+   "previewLastLine": {
+    "text": "只读核验 · 无业务状态写入",
+    "bottom": 775,
+    "top": 758
+   },
+   "innerH": 768
+  },
+  "filter_controls": {
+   "barRect": [
+    116,
+    185
+   ],
+   "controls": [
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "← 今日经营",
+     "top": 149,
+     "left": 907,
+     "w": 93
+    }
+   ]
+  },
+  "raw_tokens_all": {
+   "hits": [],
+   "sample": []
+  },
+  "document_overflow": {
+   "docScrollH": 768,
+   "docClientH": 768,
+   "innerH": 768,
+   "docOverflowPx": 0,
+   "bodyScrollH": 751,
+   "bodyClientH": 668,
+   "bodyOverflowPx": 83,
+   "footerText": "候选数据 · 截至 2026-12-05",
+   "footerTop": 821,
+   "footerBottom": 837,
+   "footerInViewport": false
+  },
+  "sort_select_detail": {
+   "found": true,
+   "clientW": 157,
+   "scrollW": 157,
+   "overflow": "clip",
+   "textOverflow": "clip",
+   "appearance": "auto",
+   "rect": [
+    451,
+    371,
+    159,
+    36
+   ],
+   "options": [
+    "按日期",
+    "按名称"
+   ],
+   "selectedText": "按日期"
+  },
+  "detail_panel_emptiness": {
+   "gridTop": 273,
+   "gridBottom": 748,
+   "contentBottom": 651,
+   "mainBottom": 747,
+   "railBottom": 747,
+   "emptyBelowMainLine": 97,
+   "panelHeight": 476,
+   "mainColumnHeight": 473,
+   "contentHeight": 379,
+   "emptyFraction": 0.477
+  }
+ },
+ "P_A16@390": {
+  "table_wrap_state": {
+   "wrapScrollTop": 0,
+   "wrapScrollH": 4445,
+   "wrapClientH": 4445,
+   "totalRows": 24,
+   "visibleRowCount": 24,
+   "firstVisibleId": null,
+   "firstVisibleName": "Dis-Chem Product Data Enri",
+   "visibleIds": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "visibleNames": [
+    "Dis-Chem Product Data Enri",
+    "Starlight Arena",
+    "GenAI for Good · Cities Ed",
+    "Underwater Vessel Noise Ch",
+    "Huawei ICPC Online Challen",
+    "FrontierOR Challenge",
+    "Vesuvius Progress Prizes",
+    "知乎知学堂 · 复杂表格识别与内容理解",
+    "OMNI TOKYO 2027",
+    "Fall 2026 FutureEval Bot T",
+    "NFL Big Data Bowl 2027",
+    "TelcoRetrieve Challenge",
+    "Google Quantum AI · Verifi",
+    "Flick AI Film Festival",
+    "Squares in Squares",
+    "Santa 2026 - The Elf Calcu",
+    "Twilio Voice AI Hackathon",
+    "AI Agents for RAN Challeng",
+    "WSDM Cup 2027 - Agentic Se",
+    "WSDM Cup 2027 - Writing Ag",
+    "AMD Global Physical AI Beh",
+    "国际工程智能大赛 · CAD2BIM",
+    "MACHINE AGE · Global AI Bu",
+    "NIH–NASA QuSAFE Challenge"
+   ],
+   "summaryCounts": [],
+   "previewLastLine": {
+    "text": "只读核验 · 无业务状态写入",
+    "bottom": 5411,
+    "top": 5394
+   },
+   "innerH": 844
+  },
+  "filter_controls": {
+   "barRect": [
+    127,
+    194
+   ],
+   "controls": [
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "← 今日经营",
+     "top": 162,
+     "left": 284,
+     "w": 82
+    }
+   ]
+  },
+  "raw_tokens_all": {
+   "hits": [],
+   "sample": []
+  },
+  "document_overflow": {
+   "docScrollH": 844,
+   "docClientH": 844,
+   "innerH": 844,
+   "docOverflowPx": 0,
+   "bodyScrollH": 5353,
+   "bodyClientH": 733,
+   "bodyOverflowPx": 4620,
+   "footerText": "候选数据 · 截至 2026-12-05",
+   "footerTop": 5435,
+   "footerBottom": 5450,
+   "footerInViewport": false
+  },
+  "sort_select_detail": {
+   "found": true,
+   "clientW": 75,
+   "scrollW": 75,
+   "overflow": "clip",
+   "textOverflow": "clip",
+   "appearance": "auto",
+   "rect": [
+    164,
+    403,
+    77,
+    36
+   ],
+   "options": [
+    "按日期",
+    "按名称"
+   ],
+   "selectedText": "按日期"
+  },
+  "detail_panel_emptiness": {
+   "gridTop": 324,
+   "gridBottom": 1332,
+   "contentBottom": 877,
+   "mainBottom": 887,
+   "railBottom": 1331,
+   "emptyBelowMainLine": 456,
+   "panelHeight": 1008,
+   "mainColumnHeight": 561,
+   "contentHeight": 553,
+   "emptyFraction": 0.666
+  }
+ }
+}

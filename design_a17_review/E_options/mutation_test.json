@@ -1,0 +1,120 @@
+{
+ "harness": "tools/mutation_test.py",
+ "gate": "design_a17_review/E_options/reconcile_records.py",
+ "positive_control": "111/111 checks OK",
+ "total_mutations": 22,
+ "caught": 22,
+ "all_caught": true,
+ "mutations": [
+  {
+   "name": "tamper_registered_file_bytes",
+   "caught": true,
+   "first_failure": "FAIL: V1_col_end_rule: pixel diff 738  [artifact=739]"
+  },
+  {
+   "name": "delete_registered_file",
+   "caught": true,
+   "first_failure": "FAIL: a17 manifest: no registered file missing from disk  [E_options/suite_E_V4_leftover_to_page.json]"
+  },
+  {
+   "name": "add_unregistered_file",
+   "caught": true,
+   "first_failure": "FAIL: a17 manifest: no unregistered file on disk  [E_options/stray_unregistered.txt]"
+  },
+  {
+   "name": "falsify_repro_pass_count",
+   "caught": true,
+   "first_failure": "FAIL: E_V1_col_end_rule: 82/82 PASS  [artifact=81/82]"
+  },
+  {
+   "name": "falsify_repro_byte_reproduced_flag",
+   "caught": true,
+   "first_failure": "FAIL: E_V1_col_end_rule: archived result bytes reproduced from the package"
+  },
+  {
+   "name": "runner_drops_variant",
+   "caught": true,
+   "first_failure": "FAIL: runner VARIANTS list covers E_V4_leftover_to_page  [list=['E_V1_col_end_rule', 'E_V2_main_card', 'E_V3_same_tint', 'E_V5_stretched_card']]"
+  },
+  {
+   "name": "manifest_bogus_entry",
+   "caught": true,
+   "first_failure": "FAIL: Review.md: every manifest count claim names a real package count  [\"93/93 OK\" names no package with that many entries]"
+  },
+  {
+   "name": "own_package_claims_other_package_count",
+   "caught": true,
+   "first_failure": "FAIL: Review.md: a count claim names the package it is about  [claims 93 but the line names [71]: > - 本包 manifest 已重建（**93 条、93/93 OK**，无未登记/无缺失/不列自身），]"
+  },
+  {
+   "name": "own_package_claims_third_package_count",
+   "caught": true,
+   "first_failure": "FAIL: Review.md: a count claim names the package it is about  [claims 61 but the line names [71, 71]: >   **A16 本包** manifest 因本条追记同步重建（**61/61 OK**，`--diff` 实测"
+  },
+  {
+   "name": "own_package_claims_other_count_in_a17_doc",
+   "caught": true,
+   "first_failure": "FAIL: REJECTED_A17.md: a count claim names the package it is about  [claims 71 but the line names [93]: 本包 manifest 重建后 **71 条、71/71 OK**，且**实测无未登记文件、无登记缺失文件、]"
+  },
+  {
+   "name": "wrong_own_package_count",
+   "caught": true,
+   "first_failure": "FAIL: Review.md: every manifest count claim names a real package count  [\"70/70 OK\" names no package with that many entries]"
+  },
+  {
+   "name": "stale_manifest_count",
+   "caught": true,
+   "first_failure": "FAIL: REJECTED_A17.md: every manifest count claim names a real package count  [\"95/95 OK\" names no package with that many entries; \"重建后 **95 条\" names no package"
+  },
+  {
+   "name": "count_assertion_removed",
+   "caught": true,
+   "first_failure": "FAIL: REJECTED_A17.md: asserts the a17 manifest count 93"
+  },
+  {
+   "name": "bogus_nested_count",
+   "caught": true,
+   "first_failure": "FAIL: Review.md: every manifest count claim names a real package count  [\"44/44 OK\" names no package with that many entries]"
+  },
+  {
+   "name": "wrong_registration_count",
+   "caught": true,
+   "first_failure": "FAIL: Review.md: every manifest count claim names a real package count  [\"登记 55 项\" names no package with that many entries]"
+  },
+  {
+   "name": "wrong_rebuilt_count",
+   "caught": true,
+   "first_failure": "FAIL: REJECTED_A17.md: every manifest count claim names a real package count  [\"44/44 OK\" names no package with that many entries; \"重建后 **44 条\" names no package"
+  },
+  {
+   "name": "wrong_original_count",
+   "caught": true,
+   "first_failure": "FAIL: REJECTED_A17.md: every manifest count claim names a real package count  [\"原始 43 条\" names no package with that many entries]"
+  },
+  {
+   "name": "wrong_gate_check_count",
+   "caught": true,
+   "first_failure": "FAIL: REJECTED_A17.md: gate check count claimed == real (111)  [claimed=91/91 real=111]"
+  },
+  {
+   "name": "wrong_mutation_count",
+   "caught": true,
+   "first_failure": "FAIL: REJECTED_A17.md: mutation count claimed == harness count (22)  [claimed=7 real=22]"
+  },
+  {
+   "name": "retraction_marker_abused_for_wrong_count",
+   "caught": true,
+   "first_failure": "FAIL: REJECTED_A17.md: every manifest count claim names a real package count  [\"97/97 OK\" names no package with that many entries]"
+  },
+  {
+   "name": "wrong_count_same_clause_as_historical_marker",
+   "caught": true,
+   "first_failure": "FAIL: REJECTED_A17.md: every manifest count claim names a real package count  [\"88/88 OK\" names no package with that many entries]"
+  },
+  {
+   "name": "wrong_count_behind_early_version_marker",
+   "caught": true,
+   "first_failure": "FAIL: Review.md: every manifest count claim names a real package count  [\"77/77 OK\" names no package with that many entries]"
+  }
+ ]
+}

@@ -1,0 +1,1533 @@
+{
+  "sha256": "b73d2de55ace80114911cd886562cf15f28c1565b45aa342b6966dce7918a101",
+  "entry": "set_content",
+  "results": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "home header Enter",
+      "pass": true,
+      "focus": {
+        "id": "a-title",
+        "tag": "H1",
+        "text": "候选列表",
+        "rect": [
+          12,
+          137.390625,
+          228.015625,
+          26.828125
+        ],
+        "visible": true,
+        "outline": "rgb(23, 95, 134) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "home preview Enter",
+      "pass": true,
+      "focus": {
+        "id": "a-title",
+        "tag": "H1",
+        "text": "候选列表",
+        "rect": [
+          12,
+          137.390625,
+          228.015625,
+          26.828125
+        ],
+        "visible": true,
+        "outline": "rgb(23, 95, 134) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "navigation Enter",
+      "pass": true,
+      "focus": {
+        "id": "a-title",
+        "tag": "H1",
+        "text": "候选列表",
+        "rect": [
+          12,
+          137.390625,
+          228.015625,
+          26.828125
+        ],
+        "visible": true,
+        "outline": "rgb(23, 95, 134) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "explicit return",
+      "pass": true,
+      "focus": {
+        "id": "a-row-O002",
+        "tag": "BUTTON",
+        "text": "Huawei ICPC Online Challenge 2",
+        "rect": [
+          24,
+          108.078125,
+          219.5625,
+          18.890625
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      },
+      "filter": "重点"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "active tab close",
+      "pass": true,
+      "focus": {
+        "id": "a-row-O002",
+        "tag": "BUTTON",
+        "text": "Huawei ICPC Online Challenge 2",
+        "rect": [
+          24,
+          108.078125,
+          219.5625,
+          18.890625
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      },
+      "filter": "重点"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "empty clear",
+      "pass": true,
+      "focus": {
+        "id": "a-search",
+        "tag": "INPUT",
+        "text": "",
+        "rect": [
+          24,
+          335.09375,
+          342,
+          37.234375
+        ],
+        "visible": true,
+        "outline": "rgb(32, 91, 129) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "agent modal focus Escape",
+      "pass": true,
+      "steps": [
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "×",
+          "rect": [
+            356.984375,
+            30.84375,
+            17.015625,
+            20.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看资格与阻断",
+          "rect": [
+            46,
+            198.015625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看日期与来源",
+          "rect": [
+            46,
+            245.15625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "prompt",
+          "tag": "TEXTAREA",
+          "text": "",
+          "rect": [
+            43,
+            716.265625,
+            335,
+            70
+          ],
+          "visible": true,
+          "outline": "rgb(16, 16, 16) auto 1px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "发送 ↗",
+          "rect": [
+            315.296875,
+            797.40625,
+            62.703125,
+            34.59375
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "×",
+          "rect": [
+            356.984375,
+            30.84375,
+            17.015625,
+            20.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看资格与阻断",
+          "rect": [
+            46,
+            198.015625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看日期与来源",
+          "rect": [
+            46,
+            245.15625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "prompt",
+          "tag": "TEXTAREA",
+          "text": "",
+          "rect": [
+            43,
+            716.265625,
+            335,
+            70
+          ],
+          "visible": true,
+          "outline": "rgb(16, 16, 16) auto 1px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "发送 ↗",
+          "rect": [
+            315.296875,
+            797.40625,
+            62.703125,
+            34.59375
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "×",
+          "rect": [
+            356.984375,
+            30.84375,
+            17.015625,
+            20.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看资格与阻断",
+          "rect": [
+            46,
+            198.015625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看日期与来源",
+          "rect": [
+            46,
+            245.15625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        }
+      ],
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "询问当前记录",
+        "rect": [
+          12,
+          225.015625,
+          117.015625,
+          32
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "Agent close button trigger restoration",
+      "pass": true,
+      "before": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "发送 ↗",
+        "rect": [
+          315.296875,
+          797.40625,
+          62.703125,
+          34.59375
+        ],
+        "visible": true,
+        "outline": "rgb(87, 154, 192) solid 2px",
+        "agent": true
+      },
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "询问当前记录",
+        "rect": [
+          12,
+          225.015625,
+          117.015625,
+          32
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "Agent Escape trigger restoration",
+      "pass": true,
+      "before": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "发送 ↗",
+        "rect": [
+          315.296875,
+          797.40625,
+          62.703125,
+          34.59375
+        ],
+        "visible": true,
+        "outline": "rgb(87, 154, 192) solid 2px",
+        "agent": true
+      },
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "询问当前记录",
+        "rect": [
+          12,
+          225.015625,
+          117.015625,
+          32
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "close absent record fallback",
+      "pass": true,
+      "focus": {
+        "id": "a-title",
+        "tag": "H1",
+        "text": "候选列表",
+        "rect": [
+          12,
+          129.390625,
+          228.015625,
+          26.828125
+        ],
+        "visible": true,
+        "outline": "rgb(23, 95, 134) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "geometry and 6 home rows",
+      "pass": true,
+      "home": {
+        "width": 390,
+        "doc": 390,
+        "body": 390,
+        "client": 390
+      },
+      "detail": {
+        "width": 390,
+        "doc": 390,
+        "body": 390,
+        "client": 390
+      },
+      "home_rows": [
+        [
+          418.828125,
+          552.3125
+        ],
+        [
+          552.3125,
+          685.796875
+        ],
+        [
+          685.796875,
+          854.875
+        ],
+        [
+          854.875,
+          1023.953125
+        ],
+        [
+          1023.953125,
+          1157.4375
+        ],
+        [
+          1157.4375,
+          1290.921875
+        ]
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "page errors",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "home header Enter",
+      "pass": true,
+      "focus": {
+        "id": "a-title",
+        "tag": "H1",
+        "text": "候选列表",
+        "rect": [
+          94,
+          141.265625,
+          247.015625,
+          36.25
+        ],
+        "visible": true,
+        "outline": "rgb(23, 95, 134) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "home preview Enter",
+      "pass": true,
+      "focus": {
+        "id": "a-title",
+        "tag": "H1",
+        "text": "候选列表",
+        "rect": [
+          94,
+          141.265625,
+          247.015625,
+          36.25
+        ],
+        "visible": true,
+        "outline": "rgb(23, 95, 134) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "navigation Enter",
+      "pass": true,
+      "focus": {
+        "id": "a-title",
+        "tag": "H1",
+        "text": "候选列表",
+        "rect": [
+          94,
+          141.265625,
+          247.015625,
+          36.25
+        ],
+        "visible": true,
+        "outline": "rgb(23, 95, 134) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "explicit return",
+      "pass": true,
+      "focus": {
+        "id": "a-row-O002",
+        "tag": "BUTTON",
+        "text": "Huawei ICPC Online Challenge 2",
+        "rect": [
+          112,
+          493.234375,
+          181.890625,
+          37.78125
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      },
+      "filter": "重点"
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "active tab close",
+      "pass": true,
+      "focus": {
+        "id": "a-row-O002",
+        "tag": "BUTTON",
+        "text": "Huawei ICPC Online Challenge 2",
+        "rect": [
+          112,
+          493.234375,
+          181.890625,
+          37.78125
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      },
+      "filter": "重点"
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "empty clear",
+      "pass": true,
+      "focus": {
+        "id": "a-search",
+        "tag": "INPUT",
+        "text": "",
+        "rect": [
+          112,
+          354.921875,
+          197,
+          37.234375
+        ],
+        "visible": true,
+        "outline": "rgb(32, 91, 129) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "agent modal focus Escape",
+      "pass": true,
+      "steps": [
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "×",
+          "rect": [
+            990.984375,
+            30.84375,
+            17.015625,
+            20.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看资格与阻断",
+          "rect": [
+            680,
+            198.015625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看日期与来源",
+          "rect": [
+            680,
+            245.15625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "prompt",
+          "tag": "TEXTAREA",
+          "text": "",
+          "rect": [
+            677,
+            640.265625,
+            335,
+            70
+          ],
+          "visible": true,
+          "outline": "rgb(16, 16, 16) auto 1px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "发送 ↗",
+          "rect": [
+            949.296875,
+            721.40625,
+            62.703125,
+            34.59375
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "×",
+          "rect": [
+            990.984375,
+            30.84375,
+            17.015625,
+            20.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看资格与阻断",
+          "rect": [
+            680,
+            198.015625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看日期与来源",
+          "rect": [
+            680,
+            245.15625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "prompt",
+          "tag": "TEXTAREA",
+          "text": "",
+          "rect": [
+            677,
+            640.265625,
+            335,
+            70
+          ],
+          "visible": true,
+          "outline": "rgb(16, 16, 16) auto 1px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "发送 ↗",
+          "rect": [
+            949.296875,
+            721.40625,
+            62.703125,
+            34.59375
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "×",
+          "rect": [
+            990.984375,
+            30.84375,
+            17.015625,
+            20.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看资格与阻断",
+          "rect": [
+            680,
+            198.015625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看日期与来源",
+          "rect": [
+            680,
+            245.15625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        }
+      ],
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "询问当前记录",
+        "rect": [
+          868.984375,
+          206.109375,
+          129.015625,
+          36
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "Agent close button trigger restoration",
+      "pass": true,
+      "before": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "发送 ↗",
+        "rect": [
+          949.296875,
+          721.40625,
+          62.703125,
+          34.59375
+        ],
+        "visible": true,
+        "outline": "rgb(87, 154, 192) solid 2px",
+        "agent": true
+      },
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "询问当前记录",
+        "rect": [
+          868.984375,
+          206.109375,
+          129.015625,
+          36
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "Agent Escape trigger restoration",
+      "pass": true,
+      "before": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "发送 ↗",
+        "rect": [
+          949.296875,
+          721.40625,
+          62.703125,
+          34.59375
+        ],
+        "visible": true,
+        "outline": "rgb(87, 154, 192) solid 2px",
+        "agent": true
+      },
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "询问当前记录",
+        "rect": [
+          868.984375,
+          206.109375,
+          129.015625,
+          36
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "close absent record fallback",
+      "pass": true,
+      "focus": {
+        "id": "a-title",
+        "tag": "H1",
+        "text": "候选列表",
+        "rect": [
+          94,
+          141.265625,
+          247.015625,
+          36.25
+        ],
+        "visible": true,
+        "outline": "rgb(23, 95, 134) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "geometry and 6 home rows",
+      "pass": true,
+      "home": {
+        "width": 1024,
+        "doc": 1024,
+        "body": 956,
+        "client": 956
+      },
+      "detail": {
+        "width": 1024,
+        "doc": 1024,
+        "body": 956,
+        "client": 956
+      },
+      "home_rows": [
+        [
+          396.21875,
+          470
+        ],
+        [
+          470,
+          542.09375
+        ],
+        [
+          542.09375,
+          615.875
+        ],
+        [
+          615.875,
+          689.65625
+        ],
+        [
+          689.65625,
+          763.4375
+        ],
+        [
+          763.4375,
+          846.9375
+        ]
+      ]
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "page errors",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "home header Enter",
+      "pass": true,
+      "focus": {
+        "id": "a-title",
+        "tag": "H1",
+        "text": "候选列表",
+        "rect": [
+          216,
+          141.265625,
+          247.015625,
+          36.25
+        ],
+        "visible": true,
+        "outline": "rgb(23, 95, 134) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "home preview Enter",
+      "pass": true,
+      "focus": {
+        "id": "a-title",
+        "tag": "H1",
+        "text": "候选列表",
+        "rect": [
+          216,
+          141.265625,
+          247.015625,
+          36.25
+        ],
+        "visible": true,
+        "outline": "rgb(23, 95, 134) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "navigation Enter",
+      "pass": true,
+      "focus": {
+        "id": "a-title",
+        "tag": "H1",
+        "text": "候选列表",
+        "rect": [
+          216,
+          141.265625,
+          247.015625,
+          36.25
+        ],
+        "visible": true,
+        "outline": "rgb(23, 95, 134) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "explicit return",
+      "pass": true,
+      "focus": {
+        "id": "a-row-O002",
+        "tag": "BUTTON",
+        "text": "Huawei ICPC Online Challenge 2",
+        "rect": [
+          234,
+          447.234375,
+          219.5625,
+          18.890625
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      },
+      "filter": "重点"
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "active tab close",
+      "pass": true,
+      "focus": {
+        "id": "a-row-O002",
+        "tag": "BUTTON",
+        "text": "Huawei ICPC Online Challenge 2",
+        "rect": [
+          234,
+          447.234375,
+          219.5625,
+          18.890625
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      },
+      "filter": "重点"
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "empty clear",
+      "pass": true,
+      "focus": {
+        "id": "a-search",
+        "tag": "INPUT",
+        "text": "",
+        "rect": [
+          234,
+          354.921875,
+          375.984375,
+          37.234375
+        ],
+        "visible": true,
+        "outline": "rgb(32, 91, 129) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "agent modal focus Escape",
+      "pass": true,
+      "steps": [
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "×",
+          "rect": [
+            1406.984375,
+            30.84375,
+            17.015625,
+            20.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看资格与阻断",
+          "rect": [
+            1096,
+            198.015625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看日期与来源",
+          "rect": [
+            1096,
+            245.15625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "prompt",
+          "tag": "TEXTAREA",
+          "text": "",
+          "rect": [
+            1093,
+            772.265625,
+            335,
+            70
+          ],
+          "visible": true,
+          "outline": "rgb(16, 16, 16) auto 1px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "发送 ↗",
+          "rect": [
+            1365.296875,
+            853.40625,
+            62.703125,
+            34.59375
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "×",
+          "rect": [
+            1406.984375,
+            30.84375,
+            17.015625,
+            20.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看资格与阻断",
+          "rect": [
+            1096,
+            198.015625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看日期与来源",
+          "rect": [
+            1096,
+            245.15625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "prompt",
+          "tag": "TEXTAREA",
+          "text": "",
+          "rect": [
+            1093,
+            772.265625,
+            335,
+            70
+          ],
+          "visible": true,
+          "outline": "rgb(16, 16, 16) auto 1px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "发送 ↗",
+          "rect": [
+            1365.296875,
+            853.40625,
+            62.703125,
+            34.59375
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "×",
+          "rect": [
+            1406.984375,
+            30.84375,
+            17.015625,
+            20.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看资格与阻断",
+          "rect": [
+            1096,
+            198.015625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看日期与来源",
+          "rect": [
+            1096,
+            245.15625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        }
+      ],
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "询问当前记录",
+        "rect": [
+          1284.984375,
+          206.109375,
+          129.015625,
+          36
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "Agent close button trigger restoration",
+      "pass": true,
+      "before": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "发送 ↗",
+        "rect": [
+          1365.296875,
+          853.40625,
+          62.703125,
+          34.59375
+        ],
+        "visible": true,
+        "outline": "rgb(87, 154, 192) solid 2px",
+        "agent": true
+      },
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "询问当前记录",
+        "rect": [
+          1284.984375,
+          206.109375,
+          129.015625,
+          36
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "Agent Escape trigger restoration",
+      "pass": true,
+      "before": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "发送 ↗",
+        "rect": [
+          1365.296875,
+          853.40625,
+          62.703125,
+          34.59375
+        ],
+        "visible": true,
+        "outline": "rgb(87, 154, 192) solid 2px",
+        "agent": true
+      },
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "询问当前记录",
+        "rect": [
+          1284.984375,
+          206.109375,
+          129.015625,
+          36
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "close absent record fallback",
+      "pass": true,
+      "focus": {
+        "id": "a-title",
+        "tag": "H1",
+        "text": "候选列表",
+        "rect": [
+          216,
+          141.265625,
+          247.015625,
+          36.25
+        ],
+        "visible": true,
+        "outline": "rgb(23, 95, 134) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "nonzero scroll explicit return",
+      "pass": true,
+      "table_scroll": [
+        1276,
+        1276
+      ],
+      "body_scroll": [
+        0,
+        0
+      ],
+      "focus": {
+        "id": "a-row-O007",
+        "tag": "BUTTON",
+        "text": "AMD Global Physical AI Behavioral Safety Challenge",
+        "rect": [
+          234,
+          651.234375,
+          235.75,
+          37.78125
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "nonzero scroll active close",
+      "pass": true,
+      "table_scroll": [
+        1276,
+        1276
+      ],
+      "body_scroll": [
+        0,
+        0
+      ],
+      "focus": {
+        "id": "a-row-O007",
+        "tag": "BUTTON",
+        "text": "AMD Global Physical AI Behavioral Safety Challenge",
+        "rect": [
+          234,
+          651.234375,
+          235.75,
+          37.78125
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "geometry and 6 home rows",
+      "pass": true,
+      "home": {
+        "width": 1440,
+        "doc": 1440,
+        "body": 1250,
+        "client": 1250
+      },
+      "detail": {
+        "width": 1440,
+        "doc": 1440,
+        "body": 1250,
+        "client": 1250
+      },
+      "home_rows": [
+        [
+          396.21875,
+          467
+        ],
+        [
+          467,
+          535
+        ],
+        [
+          535,
+          605.78125
+        ],
+        [
+          605.78125,
+          676.5625
+        ],
+        [
+          676.5625,
+          744.5625
+        ],
+        [
+          744.5625,
+          812.5625
+        ]
+      ]
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "page errors",
+      "pass": true,
+      "errors": []
+    }
+  ]
+}

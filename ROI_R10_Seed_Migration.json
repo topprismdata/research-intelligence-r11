@@ -1,0 +1,366 @@
+{
+  "classification": "DERIVED_FROM_HISTORICAL_SEED_NOT_VERIFIED",
+  "source_sha256": "7b886c604cf1b972b848c7e06ca95f1de7d236de9b3d472cb048db57d1bc1585",
+  "records": [
+    {
+      "opportunity_id": "O001",
+      "source_url": "https://frontieror-challenge.com/",
+      "source_checked_on": "2026-12-04",
+      "evidence_level": "官方索引摘要",
+      "external_milestone": {
+        "id": "MIG-O001-M1",
+        "type": "注册及组队截止",
+        "original": "2026-12-27T23:59:00-05:00",
+        "precision": "date_time_with_offset",
+        "status": "HISTORICAL_CANDIDATE"
+      },
+      "reward_claim": {
+        "id": "MIG-O001-R1",
+        "amount": 21000,
+        "currency": "USD",
+        "scope_original": "主赛道前六名奖金合计",
+        "scheme_identity": "UNRESOLVED",
+        "aggregation_allowed": false
+      },
+      "eligibility": "UNKNOWN",
+      "organizer_country": null,
+      "event_location_original": null
+    },
+    {
+      "opportunity_id": "O002",
+      "source_url": "https://codeforces.com/blog/entry/159049",
+      "source_checked_on": "2026-12-04",
+      "evidence_level": "官方索引摘要",
+      "external_milestone": {
+        "id": "MIG-O002-M1",
+        "type": "公告所列结束时间（需核对阶段）",
+        "original": "2026-12-22T10:59:00Z",
+        "precision": "date_time_with_offset",
+        "status": "HISTORICAL_CANDIDATE"
+      },
+      "reward_claim": {
+        "id": "MIG-O002-R1",
+        "amount": 12000,
+        "currency": "EUR",
+        "scope_original": "第一名现金奖励",
+        "scheme_identity": "UNRESOLVED",
+        "aggregation_allowed": false
+      },
+      "eligibility": "UNKNOWN",
+      "organizer_country": null,
+      "event_location_original": null
+    },
+    {
+      "opportunity_id": "O003",
+      "source_url": "https://scrollprize.org/prizes",
+      "source_checked_on": "2026-12-04",
+      "evidence_level": "官方摘要与旧正文",
+      "external_milestone": {
+        "id": "MIG-O003-M1",
+        "type": "月度提交截止（摘要，正文缓存日期较旧）",
+        "original": "2026-12-31T23:59:00-08:00",
+        "precision": "date_time_with_offset",
+        "status": "HISTORICAL_CANDIDATE"
+      },
+      "reward_claim": {
+        "id": "MIG-O003-R1",
+        "amount": 20000,
+        "currency": "USD",
+        "scope_original": "每月最佳贡献奖",
+        "scheme_identity": "UNRESOLVED",
+        "aggregation_allowed": false
+      },
+      "eligibility": "UNKNOWN",
+      "organizer_country": null,
+      "event_location_original": null
+    },
+    {
+      "opportunity_id": "O004",
+      "source_url": "https://zindi.world/competitions/ai-agents-for-ran-challenge",
+      "source_checked_on": "2026-12-04",
+      "evidence_level": "官方索引摘要",
+      "external_milestone": {
+        "id": "MIG-O004-M1",
+        "type": "提交选择截止，时区待确认",
+        "original": "2027-02-05",
+        "precision": "date_or_unresolved",
+        "status": "HISTORICAL_CANDIDATE"
+      },
+      "reward_claim": {
+        "id": "MIG-O004-R1",
+        "amount": 30000,
+        "currency": "EUR",
+        "scope_original": "公布总奖池",
+        "scheme_identity": "UNRESOLVED",
+        "aggregation_allowed": false
+      },
+      "eligibility": "UNKNOWN",
+      "organizer_country": null,
+      "event_location_original": null
+    },
+    {
+      "opportunity_id": "O005",
+      "source_url": "https://www.open-telco.ai/telcoretrieve-challenge/",
+      "source_checked_on": "2026-12-04",
+      "evidence_level": "主办方摘要",
+      "external_milestone": {
+        "id": "MIG-O005-M1",
+        "type": "最终答案提交日期，时区待确认",
+        "original": "2027-01-13",
+        "precision": "date_or_unresolved",
+        "status": "HISTORICAL_CANDIDATE"
+      },
+      "reward_claim": {
+        "id": "MIG-O005-R1",
+        "amount": 25000,
+        "currency": "EUR",
+        "scope_original": "奖励总额，含现金和非现金权益",
+        "scheme_identity": "UNRESOLVED",
+        "aggregation_allowed": false
+      },
+      "eligibility": "UNKNOWN",
+      "organizer_country": null,
+      "event_location_original": null
+    },
+    {
+      "opportunity_id": "O006",
+      "source_url": "https://www.kaggle.com/competitions/santa-2026",
+      "source_checked_on": "2026-12-04",
+      "evidence_level": "官方目录确认名称；金额和日期二级来源",
+      "external_milestone": {
+        "id": "MIG-O006-M1",
+        "type": "报名截止（历史/二级来源，UTC待核验）",
+        "original": "2027-01-21",
+        "precision": "date_or_unresolved",
+        "status": "HISTORICAL_CANDIDATE"
+      },
+      "reward_claim": {
+        "id": "MIG-O006-R1",
+        "amount": 50000,
+        "currency": "USD",
+        "scope_original": "历史记录所列总奖池待核验",
+        "scheme_identity": "UNRESOLVED",
+        "aggregation_allowed": false
+      },
+      "eligibility": "UNKNOWN",
+      "organizer_country": null,
+      "event_location_original": null
+    },
+    {
+      "opportunity_id": "O007",
+      "source_url": "https://www.amd.com/en/blogs/2026/introducing-the-amd-global-physical-ai-behavioral-safety-challen.html",
+      "source_checked_on": "2026-12-04",
+      "evidence_level": "主办方及平台摘要",
+      "external_milestone": {
+        "id": "MIG-O007-M1",
+        "type": "第一阶段提交截止",
+        "original": "2027-02-14",
+        "precision": "date_or_unresolved",
+        "status": "HISTORICAL_CANDIDATE"
+      },
+      "reward_claim": {
+        "id": "MIG-O007-R1",
+        "amount": 10000,
+        "currency": "USD",
+        "scope_original": "公布总奖池",
+        "scheme_identity": "UNRESOLVED",
+        "aggregation_allowed": false
+      },
+      "eligibility": "UNKNOWN",
+      "organizer_country": null,
+      "event_location_original": null
+    },
+    {
+      "opportunity_id": "O008",
+      "source_url": "https://zindi.world/competitions/dischem-product-data-entichment-challenge",
+      "source_checked_on": "2026-12-04",
+      "evidence_level": "官方金额摘要；日期二级来源",
+      "external_milestone": {
+        "id": "MIG-O008-M1",
+        "type": "阶段提交日期（二级来源）",
+        "original": "2026-12-13",
+        "precision": "date_or_unresolved",
+        "status": "HISTORICAL_CANDIDATE"
+      },
+      "reward_claim": {
+        "id": "MIG-O008-R1",
+        "amount": 5000,
+        "currency": "USD",
+        "scope_original": "公布总奖池",
+        "scheme_identity": "UNRESOLVED",
+        "aggregation_allowed": false
+      },
+      "eligibility": "UNKNOWN",
+      "organizer_country": null,
+      "event_location_original": null
+    },
+    {
+      "opportunity_id": "O009",
+      "source_url": "https://www.kaggle.com/competitions/squares-in-squares/overview",
+      "source_checked_on": "2026-12-04",
+      "evidence_level": "官方索引摘要",
+      "external_milestone": {
+        "id": "MIG-O009-M1",
+        "type": "阶段奖节点，非最终截止",
+        "original": "2027-01-17",
+        "precision": "date_or_unresolved",
+        "status": "HISTORICAL_CANDIDATE"
+      },
+      "reward_claim": {
+        "id": "MIG-O009-R1",
+        "amount": 50000,
+        "currency": "USD",
+        "scope_original": "赛事总奖池，包含阶段奖励",
+        "scheme_identity": "UNRESOLVED",
+        "aggregation_allowed": false
+      },
+      "eligibility": "UNKNOWN",
+      "organizer_country": null,
+      "event_location_original": null
+    },
+    {
+      "opportunity_id": "O010",
+      "source_url": "https://compete.parsewave.ai/starlight-arena/rules",
+      "source_checked_on": "2026-12-04",
+      "evidence_level": "官方金额摘要；日期冲突",
+      "external_milestone": {
+        "id": "MIG-O010-M1",
+        "type": "外部公告日期，与其他渠道存在差异",
+        "original": "2026-12-13",
+        "precision": "date_or_unresolved",
+        "status": "HISTORICAL_CANDIDATE"
+      },
+      "reward_claim": {
+        "id": "MIG-O010-R1",
+        "amount": 50000,
+        "currency": "USD",
+        "scope_original": "公布总奖池",
+        "scheme_identity": "UNRESOLVED",
+        "aggregation_allowed": false
+      },
+      "eligibility": "UNKNOWN",
+      "organizer_country": null,
+      "event_location_original": null
+    },
+    {
+      "opportunity_id": "O011",
+      "source_url": "https://www.omnitokyo.com/news/2026-10-24-omni-tokyo-2027-website.html",
+      "source_checked_on": "2026-12-04",
+      "evidence_level": "主办方日期；报名平台金额",
+      "external_milestone": {
+        "id": "MIG-O011-M1",
+        "type": "主办方更新后的提交截止",
+        "original": "2027-01-01T16:59:59+09:00",
+        "precision": "date_time_with_offset",
+        "status": "HISTORICAL_CANDIDATE"
+      },
+      "reward_claim": {
+        "id": "MIG-O011-R1",
+        "amount": 500000,
+        "currency": "JPY",
+        "scope_original": "现金奖池下限",
+        "scheme_identity": "UNRESOLVED",
+        "aggregation_allowed": false
+      },
+      "eligibility": "UNKNOWN",
+      "organizer_country": null,
+      "event_location_original": "Tokyo, Japan"
+    },
+    {
+      "opportunity_id": "O012",
+      "source_url": "https://aifc.news/contest/flick-ai-film-festival-2027",
+      "source_checked_on": "2026-12-04",
+      "evidence_level": "二级来源",
+      "external_milestone": {
+        "id": "MIG-O012-M1",
+        "type": "疑似延长后截止，非官方正文确认",
+        "original": "2027-01-15",
+        "precision": "date_or_unresolved",
+        "status": "HISTORICAL_CANDIDATE"
+      },
+      "reward_claim": {
+        "id": "MIG-O012-R1",
+        "amount": 25000,
+        "currency": "USD",
+        "scope_original": "二级来源所列奖池下限待核验",
+        "scheme_identity": "UNRESOLVED",
+        "aggregation_allowed": false
+      },
+      "eligibility": "UNKNOWN",
+      "organizer_country": null,
+      "event_location_original": null
+    },
+    {
+      "opportunity_id": "O013",
+      "source_url": "https://wsdm2027-cup.github.io/agenticsearch/",
+      "source_checked_on": "2026-12-04",
+      "evidence_level": "赛事官方索引摘要",
+      "external_milestone": {
+        "id": "MIG-O013-M1",
+        "type": "最终提交截止",
+        "original": "2027-02-05",
+        "precision": "date_or_unresolved",
+        "status": "HISTORICAL_CANDIDATE"
+      },
+      "reward_claim": {
+        "id": "MIG-O013-R1",
+        "amount": null,
+        "currency": null,
+        "scope_original": "单赛道奖金待拆分；两赛道合计20000 USD",
+        "scheme_identity": "UNRESOLVED",
+        "aggregation_allowed": false
+      },
+      "eligibility": "UNKNOWN",
+      "organizer_country": null,
+      "event_location_original": null
+    },
+    {
+      "opportunity_id": "O014",
+      "source_url": "https://wsdmcup2027.github.io/",
+      "source_checked_on": "2026-12-04",
+      "evidence_level": "赛事官方索引摘要",
+      "external_milestone": {
+        "id": "MIG-O014-M1",
+        "type": "赛事日期节点，具体事件待核验",
+        "original": "2027-02-05",
+        "precision": "date_or_unresolved",
+        "status": "HISTORICAL_CANDIDATE"
+      },
+      "reward_claim": {
+        "id": "MIG-O014-R1",
+        "amount": null,
+        "currency": null,
+        "scope_original": "单赛道奖金待拆分；两赛道合计20000 USD",
+        "scheme_identity": "UNRESOLVED",
+        "aggregation_allowed": false
+      },
+      "eligibility": "UNKNOWN",
+      "organizer_country": null,
+      "event_location_original": "Hong Kong, China"
+    },
+    {
+      "opportunity_id": "O015",
+      "source_url": "https://www.metaculus.com/tournament/fall-futureeval-2026/",
+      "source_checked_on": "2026-12-04",
+      "evidence_level": "官方金额摘要；日期二级来源",
+      "external_milestone": {
+        "id": "MIG-O015-M1",
+        "type": "赛季截止（二级来源）",
+        "original": "2027-01-06",
+        "precision": "date_or_unresolved",
+        "status": "HISTORICAL_CANDIDATE"
+      },
+      "reward_claim": {
+        "id": "MIG-O015-R1",
+        "amount": 50000,
+        "currency": "USD",
+        "scope_original": "赛季总奖池",
+        "scheme_identity": "UNRESOLVED",
+        "aggregation_allowed": false
+      },
+      "eligibility": "UNKNOWN",
+      "organizer_country": null,
+      "event_location_original": null
+    }
+  ]
+}

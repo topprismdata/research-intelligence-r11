@@ -1,0 +1,60 @@
+   # ---------------------------------------------------------------- A19 判据
+   # 一次遍历产出三条 DISCRIMINATING 判据（F1 路由崩溃 / F2 对比度 / F3 标题层级）
+   # + 两条 INVARIANT 判据（本轮范围守卫：RED 与 GREEN 都必须通过）。
+   #
+   # 对比度尺 MEASURE_FN 由 gen_check_a19.py 在生成时**从冻结包的门禁源码抽取**注入，
+   # 保证「尺子只写一次、候选与参考共用」；本文件留占位符，生成后必须自证已注入。
+   MEASURE_FN = r"""__MEASURE_FN__"""
+
+   def _a19_sweep():
+    """扫全部 titleMap 路由 × real/demo 两模式，一次产出三条判据的证据。"""
+    routes=p.evaluate("()=>Object.keys(titleMap)")
+    crashes=[];viol=0;jumps=[];checked=0
+    for mode in ('real','demo'):
+     p.evaluate("(m)=>{try{mode=m}catch(e){}}",mode)
+     for r in routes:
+      try:
+       p.evaluate("(x)=>{go(x);render()}",r)
+      except Exception as e:
+       crashes.append({'route':r,'mode':mode,'err':str(e).split('\n')[0][:160]});continue
+      m=p.evaluate(MEASURE_FN,True)
+      checked+=m.get('contrastChecked') or 0
+      viol+=m.get('contrastViolationsAll') or 0
+      for j in (m.get('headingJumps') or []):
+       jumps.append({'route':r,'mode':mode,'jump':j})
+    return {'routes':len(routes),'crashes':crashes,'viol':viol,'jumps':jumps,'checked':checked}
+
+   SWEEP=_a19_sweep()
+   record('A19_route_no_crash',lambda:{'pass':not SWEEP['crashes'],'violations':len(SWEEP['crashes']),
+     'routes':SWEEP['routes'],'sample':SWEEP['crashes'][:3],
+     'rule':'every titleMap route renders without throwing, in both real and demo mode (F1: renderAgent must not read .title of an undefined record)'})
+   record('A19_contrast_aa',lambda:{'pass':SWEEP['viol']==0,'violations':SWEEP['viol'],
+     'checked':SWEEP['checked'],'routes':SWEEP['routes'],
+     'rule':'every visible text element meets WCAG 2.1 AA against its effective background (4.5 normal / 3.0 large) - same ruler as the file:// gate'})
+   record('A19_no_heading_jump',lambda:{'pass':not SWEEP['jumps'],'jumps':len(SWEEP['jumps']),
+     'routes':SWEEP['routes'],'sample':SWEEP['jumps'][:5],
+     'rule':'visible heading levels never skip a level (h1 -> h3 is a defect)'})
+
+   def _a19_pipeline_cards_case():
+    """INVARIANT：F3 只换标签，不得动卡片数量与标题内容。RED 与 GREEN 都必须通过。"""
+    p.evaluate("(m)=>{try{mode=m}catch(e){}}",'real')
+    p.evaluate("()=>{go('pipeline');render()}")
+    info=p.evaluate("()=>{const cs=[...document.querySelectorAll('.cards .card')];"
+     "return {n:cs.length,"
+     "titles:cs.map(c=>{const t=c.querySelector('h1,h2,h3,h4');return t?(t.innerText||'').trim().slice(0,20):''}),"
+     "rows:cs.map(c=>c.querySelectorAll('.date-row').length)};}")
+    ok=(info['n']==5 and all(info['titles']) and len(set(info['titles']))==5)
+    return {'pass':bool(ok),**info,
+      'rule':'pipeline keeps 5 cards, each with one non-empty unique title (F3 changes the tag, never the content)'}
+   if width>=901: record('A19_invariant_pipeline_cards',_a19_pipeline_cards_case)
+
+   def _a19_footer_present_case():
+    """INVARIANT：F2 只改色值，不得动页脚的存在与文本。RED 与 GREEN 都必须通过。"""
+    geo=p.evaluate("()=>{const f=document.querySelector('.footer');if(!f)return null;"
+     "const cs=getComputedStyle(f);"
+     "return {present:true,text:(f.textContent||'').replace(/\\s+/g,'').length,"
+     "fontSize:cs.fontSize,display:cs.display};}")
+    ok=bool(geo) and (geo.get('text') or 0)>0
+    return {'pass':ok,'footer':geo,
+      'rule':'the footer still exists and carries text (F2 changes only its colour, never its presence or content)'}
+   record('A19_invariant_footer_present',_a19_footer_present_case)

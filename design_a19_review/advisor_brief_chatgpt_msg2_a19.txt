@@ -1,0 +1,12 @@
+=== PART 2 OF 2 — candidate M (8 images attached below this message) ===
+  attachment 1 = M_1_home_1440.png
+  attachment 2 = M_2_list_selected_1440.png
+  attachment 3 = M_3_list_empty_1440.png
+  attachment 4 = M_4_detail_1440.png
+  attachment 5 = M_5_list_390.png
+  attachment 6 = M_6_detail_390.png
+  attachment 7 = M_7_focus_1440.png
+  attachment 8 = M_8_list_1024.png
+
+You now have all 16 images: candidate K from my previous message, candidate M from this one.
+Now produce the final verdict. Follow the OUTPUT STRICTLY format given in my previous message exactly, for BOTH candidates K and M. Output ONLY that block — no preamble, no commentary, no markdown fences.

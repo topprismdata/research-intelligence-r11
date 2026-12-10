@@ -1,0 +1,78 @@
+{
+ "A18_sha256": "9357eb42981a6e0eeeb2cecafed305f7831278097bb425bd458158a4772d7974",
+ "A19_sha256": "faa33f9166905c844d75cc800aa1aaf7362b3fe19852cb6937efed9a757f5f2a",
+ "threshold": 0,
+ "views": [
+  {
+   "view": "K_1_home_1440.png",
+   "viewport": "1440",
+   "diff_px": 1405,
+   "pct": 0.1084
+  },
+  {
+   "view": "K_2_list_selected_1440.png",
+   "viewport": "1440",
+   "diff_px": 1397,
+   "pct": 0.1078
+  },
+  {
+   "view": "K_3_list_empty_1440.png",
+   "viewport": "1440",
+   "diff_px": 1397,
+   "pct": 0.1078
+  },
+  {
+   "view": "K_4_detail_1440.png",
+   "viewport": "1440",
+   "diff_px": 1405,
+   "pct": 0.1084
+  },
+  {
+   "view": "K_5_list_390.png",
+   "viewport": "390",
+   "diff_px": 0,
+   "pct": 0.0
+  },
+  {
+   "view": "K_6_detail_390.png",
+   "viewport": "390",
+   "diff_px": 0,
+   "pct": 0.0
+  },
+  {
+   "view": "K_7_focus_1440.png",
+   "viewport": "1440",
+   "diff_px": 1397,
+   "pct": 0.1078
+  },
+  {
+   "view": "K_8_list_1024.png",
+   "viewport": "1024",
+   "diff_px": 0,
+   "pct": 0.0
+  }
+ ],
+ "legs": {
+  "leg1_unscoped_viewports_identical": true,
+  "leg1_detail": {
+   "unscoped_viewports": [
+    "390",
+    "1024"
+   ],
+   "total_px": 0
+  },
+  "leg2_scoped_viewport_differs": true,
+  "leg2_detail": {
+   "scoped_viewports": [
+    "1440"
+   ],
+   "total_px": 7001
+  },
+  "leg3_byte_scope_inverse_reproduces_A18": true,
+  "per_viewport_totals": {
+   "1440": 7001,
+   "390": 0,
+   "1024": 0
+  }
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "total_mutations": 19,
+ "all_caught": true,
+ "results": [
+  {
+   "mutation": "review_wrong_a18_sha",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "A18 sha256"
+  },
+  {
+   "mutation": "review_wrong_phase_count",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "GREEN_A18"
+  },
+  {
+   "mutation": "review_wrong_red_count",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "RED_A16"
+  },
+  {
+   "mutation": "review_wrong_control_count",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "A7_CONTROL"
+  },
+  {
+   "mutation": "review_wrong_view4_diff",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "view-4 diff"
+  },
+  {
+   "mutation": "review_wrong_identity_count",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "146 609"
+  },
+  {
+   "mutation": "review_wrong_subclaim_total",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "sub-claims"
+  },
+  {
+   "mutation": "review_wrong_mutation_count",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "mutation-test result"
+  },
+  {
+   "mutation": "review_wrong_seat_mean",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "K mean"
+  },
+  {
+   "mutation": "review_wrong_band",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "band/slack"
+  },
+  {
+   "mutation": "ledger_wrong_seat_mean",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "K_MEAN"
+  },
+  {
+   "mutation": "ledger_wrong_bucket_count",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "declared"
+  },
+  {
+   "mutation": "ledger_wrong_seat_count",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "prose"
+  },
+  {
+   "mutation": "packet_png_deleted",
+   "kind": "artifact",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "packet manifest"
+  },
+  {
+   "mutation": "packet_manifest_digest_corrupted",
+   "kind": "artifact",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "does not match its manifest digest"
+  },
+  {
+   "mutation": "phase_results_fail_ids",
+   "kind": "artifact",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "passing records"
+  },
+  {
+   "mutation": "phase_results_status_swap",
+   "kind": "artifact",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "per-record status digest"
+  },
+  {
+   "mutation": "parent_html_altered",
+   "kind": "artifact",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "not byte-identical to the repository original"
+  },
+  {
+   "mutation": "reference_html_altered",
+   "kind": "artifact",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 1,
+   "expected_substring": "not byte-identical to the repository original"
+  },
+  {
+   "mutation": "CONTROL (archived records unchanged)",
+   "caught": true,
+   "error_mentions_the_broken_thing": true,
+   "exit_code": 0
+  }
+ ]
+}

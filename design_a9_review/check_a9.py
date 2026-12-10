@@ -1,0 +1,133 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import json,hashlib,sys,traceback
+ROOT=Path('/tmp/roi-a9-x')
+# Three phases: A7 = behaviour control (RED for P2/P3), A8 = the candidate that
+# carried the two frame defects (RED for the new frame criteria), A9 = GREEN.
+files={'A7_CONTROL':ROOT/'A7_baseline.html','RED_A8':ROOT/'A8.html','GREEN_A9':ROOT/'A9.html'}
+results={}
+with sync_playwright() as pw:
+ b=pw.chromium.launch(executable_path='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')
+ for phase,src in files.items():
+  phaseout=ROOT/phase;phaseout.mkdir(exist_ok=True)
+  phase_results=[]
+  for width,height in [(1440,900),(1024,768),(390,844)]:
+   c=b.new_context(viewport={'width':width,'height':height},device_scale_factor=1)
+   p=c.new_page();p.set_default_timeout(6000);errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
+   p.route('http**',lambda r:r.abort());p.add_init_script("window.__scrollIntoViewCalls=0;const __orig=Element.prototype.scrollIntoView;Element.prototype.scrollIntoView=function(...a){window.__scrollIntoViewCalls++;return __orig.apply(this,a)};")
+   def start():
+    p.goto('about:blank');p.set_content(src.read_text(),wait_until='load')
+   def record(name,fn):
+    try:
+     detail=fn();ok=bool(detail.pop('pass'));phase_results.append({'viewport':[width,height],'test_id':name,'status':'PASS_REPORTED' if ok else 'FAIL_REPORTED','actual':detail});print(phase,name,'PASS' if ok else 'FAIL',detail)
+    except Exception as e:
+     phase_results.append({'viewport':[width,height],'test_id':name,'status':'FAIL_REPORTED','actual':{'error':repr(e)}});print(phase,name,'ERROR',repr(e))
+   def focus_info():
+    return p.evaluate('''()=>{let e=document.activeElement,r=e.getBoundingClientRect(),cs=getComputedStyle(e);let x=Math.max(0,Math.min(innerWidth-1,r.left+r.width/2)),y=Math.max(0,Math.min(innerHeight-1,r.top+r.height/2)),hit=document.elementFromPoint(x,y);let wrap=e.closest('#a-table-wrap'),w=wrap?.getBoundingClientRect(),head=wrap?.querySelector('thead')?.getBoundingClientRect();return {id:e.id,tag:e.tagName,txt:(e.innerText||e.value||'').slice(0,80),rect:[r.x,r.y,r.width,r.height],visible:r.width>0&&r.height>0&&r.left>=0&&r.right<=innerWidth&&r.top>=0&&r.bottom<=innerHeight&&(hit===e||e.contains(hit)),outline:cs.outline,outlineWidth:cs.outlineWidth,outlineOffset:cs.outlineOffset,wrap:w?[w.top,w.bottom]:null,thead:head?[head.top,head.bottom]:null,scroll:[document.querySelector('#body')?.scrollTop,wrap?.scrollTop]}}''')
+   def enter_list():
+    p.locator('.a-topline button').first.focus();p.keyboard.press('Enter');return p.locator('#a-title').inner_text()
+   # baseline screenshots and key screens on A8 only
+   if width==1440:
+    start();p.screenshot(path=str(phaseout/'home_1440x900.png'))
+   # P2: select O002, then scroll the list away while preview remains, open from preview, return.
+   def p2_scroll_case(body_y,table_y,close=False):
+    start();enter_list();p.locator('#a-row-O002').click();
+    p.locator('#body').evaluate('(e,v)=>e.scrollTop=v',body_y)
+    p.locator('#a-table-wrap').evaluate('(e,v)=>e.scrollTop=v',table_y)
+    before=p.evaluate('''()=>[document.querySelector('#body').scrollTop,document.querySelector('#a-table-wrap').scrollTop]''')
+    if width==1440 and body_y==118 and table_y==930:p.screenshot(path=str(phaseout/'list_scrolled_1440x900.png'))
+    p.locator('.a-preview .a-primary').click()
+    saved=p.evaluate('A_listScroll')
+    p.evaluate('window.__scrollIntoViewCalls=0')
+    if close:p.locator('[aria-label="关闭 O002"]').click()
+    else:p.locator('#a-back').click()
+    after=p.evaluate('''()=>[document.querySelector('#body').scrollTop,document.querySelector('#a-table-wrap')?.scrollTop??null]''')
+    calls=p.evaluate('window.__scrollIntoViewCalls')
+    f=focus_info()
+    same=all(abs((saved if i==0 else before[i])-(after[i] or 0))<=2 for i in range(2)) and calls==0
+    acceptable=f['visible'] and (f['id']=='a-row-O002' or f['id']=='a-search' or f['id']=='a-title' or f['tag']=='BUTTON')
+    if width==1440 and body_y==118 and table_y==930:p.screenshot(path=str(phaseout/'return_focus_1440x900.png'))
+    return {'pass':same and acceptable,'before':before,'saved_body':saved,'after':after,'scrollIntoView_calls_after_return':calls,'focus':f}
+   if width==1440:
+    record('P2_body118_table930_return',lambda:p2_scroll_case(118,930))
+    record('P2_body0_table0_return',lambda:p2_scroll_case(0,0))
+    record('P2_close_active_preserve_scroll',lambda:p2_scroll_case(118,930,True))
+   if width==390:
+    def mobile_scroll_case():
+     start();enter_list();p.locator('#a-row-O002').click();p.locator('#body').evaluate('(e)=>e.scrollTop=2400');
+     # Preview action is the visible list workflow; its click may auto-scroll before A_detail saves the list position.
+     p.locator('.a-preview .a-primary').click();saved=p.evaluate('A_listScroll');p.evaluate('window.__scrollIntoViewCalls=0');p.locator('#a-back').click();after=p.locator('#body').evaluate('(e)=>e.scrollTop');calls=p.evaluate('window.__scrollIntoViewCalls');f=focus_info();
+     return {'pass':abs(saved-after)<=2 and calls==0 and f['visible'] and ((f['id']=='a-search') or (f['id'].startswith('a-row-')) or (f['tag']=='BUTTON' and '打开完整证据' in f['txt'])) and f['outlineWidth']=='2px','saved_body':saved,'after':after,'scrollIntoView_calls_after_return':calls,'focus':f}
+    record('P2_mobile_body_scroll_return_no_second_scroll',mobile_scroll_case)
+   # P3 sticky header: select O002, scroll to put it behind sticky head, then return; must not focus occluded row.
+   if width==1440:
+    def sticky_case():
+     start();enter_list();p.locator('#a-row-O002').click();
+     # Scroll until O002's focusable name is partly behind sticky thead.
+     p.locator('#a-table-wrap').evaluate('''e=>{let row=document.querySelector('#a-row-O002').getBoundingClientRect();let head=e.querySelector('thead').getBoundingClientRect();e.scrollTop+=row.top-head.bottom+22}''')
+     geometry=p.evaluate("""()=>{let r=document.querySelector('#a-row-O002').getBoundingClientRect(),h=document.querySelector('#a-table-wrap thead').getBoundingClientRect();return {row:[r.top,r.bottom],thead:[h.top,h.bottom],center:r.top+r.height/2,center_occluded:(r.top+r.height/2)<h.bottom}}""")
+     before=p.locator('#a-table-wrap').evaluate('(e)=>e.scrollTop')
+     p.locator('.a-preview .a-primary').click();p.evaluate('window.__scrollIntoViewCalls=0');p.locator('#a-back').click()
+     f=focus_info();after=p.locator('#a-table-wrap').evaluate('(e)=>e.scrollTop');calls=p.evaluate('window.__scrollIntoViewCalls')
+     return {'pass':abs(before-after)<=2 and calls==0 and f['visible'] and f['id']!='a-row-O002','saved_scroll':before,'restored_scroll':after,'row_thead_geometry_before_return':geometry,'scrollIntoView_calls_after_return':calls,'focus':f}
+    record('P3_sticky_header_fallback_no_scroll',sticky_case)
+    # Focus ring: select visible row and ensure 2px ring entirely inside target box.
+    def ring_case():
+     start();enter_list();p.locator('#a-row-O002').focus();p.keyboard.press('Enter');f=focus_info();
+     p.screenshot(path=str(phaseout/'focus_ring_1440x900.png'))
+     return {'pass':f['visible'] and f['outlineWidth']=='2px' and f['outlineOffset']=='-2px','focus':f}
+    record('P3_full_focus_ring_inset',ring_case)
+   # empty state: 0 results, preview must be absent, single column
+   def empty_case():
+    start();enter_list();p.locator('#a-search').fill('zzzz-no-match');
+    geo=p.locator('.a-main').evaluate('''e=>{let cs=getComputedStyle(e),r=e.getBoundingClientRect(),prev=e.querySelector('#a-preview');return {cols:cs.gridTemplateColumns,rect:[r.x,r.y,r.width,r.height],previewDisplay:prev?getComputedStyle(prev).display:'missing',children:[...e.children].map(x=>{let z=x.getBoundingClientRect();return [z.x,z.y,z.width,z.height]})}}''')
+    if width==1440:p.screenshot(path=str(phaseout/'empty_1440x900.png'))
+    clear_visible=p.locator('.a-empty button').is_visible();p.locator('.a-empty button').click();cleared=p.locator('#a-count').inner_text()=='24 / 24' and '尚未选中候选' not in p.locator('#a-preview').inner_text()
+    return {'pass':geo['previewDisplay']=='none' and len(geo['children'])==2 and geo['children'][1][2]==0 and clear_visible and cleared,'geometry':geo,'clear_button_visible':clear_visible,'clear_restores_24':cleared}
+   record('P3_empty_single_column',empty_case)
+   # FRAME criteria — the two defects this iteration targets:
+   #  1. home view: both columns must close on ONE bottom baseline, painted as
+   #     a continuous container rule. A8 painted a per-column rule at two
+   #     different heights (19px step) and the enclosed strip read as an
+   #     empty box.
+   #  2. list view: the container must not paint a frame edge that runs past
+   #     the shorter preview column's content bottom (A8's inset right edge
+   #     produced a dangling 1px stroke down to the viewport bottom).
+   #     The preview column must still close at its own content bottom.
+   def frame_home_case():
+    start()
+    geo=p.locator('.a-main').evaluate('''e=>{let s=getComputedStyle(e),r=e.getBoundingClientRect(),kids=[...e.children].map(x=>{let z=x.getBoundingClientRect(),k=getComputedStyle(x);return {id:x.id,bottom:+z.bottom.toFixed(2),bb:k.borderBottomWidth}});return {shadow:s.boxShadow,align:s.alignItems,containerBB:s.borderBottomWidth,containerBottom:+r.bottom.toFixed(2),kids}}''')
+    bottoms=[k['bottom'] for k in geo['kids']]
+    delta=round(max(bottoms)-min(bottoms),2) if bottoms else None
+    flush=delta is not None and delta<=1
+    rule=geo['containerBB']=='1px'
+    return {'pass':flush and rule,'bottom_delta':delta,'geometry':geo}
+   if width!=390: record('FRAME_home_single_bottom_baseline',frame_home_case)
+   def frame_list_case():
+    start();enter_list();p.locator('#a-row-O002').click()
+    geo=p.locator('.a-main').evaluate('''e=>{let s=getComputedStyle(e),kids=[...e.children].map(x=>{let z=x.getBoundingClientRect(),k=getComputedStyle(x);return {id:x.id,bottom:+z.bottom.toFixed(2),bb:k.borderBottomWidth,br:k.borderRightWidth,bl:k.borderLeftWidth}});return {shadow:s.boxShadow,containerBB:s.borderBottomWidth,kids}}''')
+    inset='inset' in geo['shadow']
+    prev=[k for k in geo['kids'] if k['id']=='a-preview'][0]
+    closes=prev['bb']=='1px'
+    return {'pass':(not inset) and closes,'geometry':geo}
+   if width!=390: record('FRAME_list_no_dangling_edge',frame_list_case)
+   # selected two-column natural geometry and shared border, use O002 preview
+   def selected_geometry():
+    start();enter_list();p.locator('#a-row-O002').click()
+    geo=p.locator('.a-main').evaluate('''e=>{let r=e.getBoundingClientRect(),a=e.children[0].getBoundingClientRect(),b=e.children[1].getBoundingClientRect(),s=getComputedStyle(e),aS=getComputedStyle(e.children[0]),bS=getComputedStyle(e.children[1]);return {grid:s.gridTemplateColumns,align:s.alignItems,parent:[r.x,r.y,r.width,r.height],left:[a.x,a.y,a.width,a.height],right:[b.x,b.y,b.width,b.height],leftBottom:aS.borderBottomWidth,rightBottom:bS.borderBottomWidth,rightLeft:bS.borderLeftWidth}}''')
+    if width==1440:p.screenshot(path=str(phaseout/'selected_list_1440x900.png'))
+    diff=abs((geo['left'][1]+geo['left'][3])-(geo['right'][1]+geo['right'][3]))
+    return {'pass':geo['align']=='start' and diff>0 and geo['leftBottom']=='1px' and geo['rightBottom']=='1px' and geo['rightLeft']=='1px','bottom_delta':diff,'geometry':geo}
+   if width!=390: record('selected_dual_columns_natural_close',selected_geometry)
+   else: record('mobile_single_column_no_overflow',lambda:{'pass':p.locator('.a-main').evaluate('(e)=>getComputedStyle(e).gridTemplateColumns.split(" ").length===1'),'columns':p.locator('.a-main').evaluate('(e)=>getComputedStyle(e).gridTemplateColumns')})
+   # Capture detail and mobile detail
+   if width==1440 or width==390:
+    start();enter_list();p.locator('#a-row-O002').click();p.locator('.a-preview .a-primary').click();p.screenshot(path=str(phaseout/Path(f'detail_{width}x{height}.png')))
+   # page errors and overflow
+   record('page_errors_and_horizontal_overflow',lambda:(lambda x:{'pass':not errors and x['doc']==width and x['body']==x['client'],'errors':errors,'geometry':x})(p.evaluate('''()=>({doc:document.documentElement.scrollWidth,body:document.querySelector('#body').scrollWidth,client:document.querySelector('#body').clientWidth})''')))
+   c.close()
+  results[phase]=phase_results
+ b.close()
+for phase,data in results.items():
+ (ROOT/phase/'results.json').write_text(json.dumps({'source_sha256':hashlib.sha256(files[phase].read_bytes()).hexdigest(),'browser':'Chromium '+b.version if False else 'Chromium via Playwright','entry':'page.set_content(actual HTML bytes)','results':data},ensure_ascii=False,indent=2))
+ print(phase,'PASS',sum(x['status']=='PASS_REPORTED' for x in data),'/',len(data))

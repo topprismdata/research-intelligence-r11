@@ -1,0 +1,30 @@
+[
+  {
+    "variant": "A6",
+    "sha256": "62f412abb1d7c1b3d2b1a1e5f9addb7f40d33503a60e43c11170c602d5edf563",
+    "browser": "144.0.7559.96",
+    "entry": "Playwright set_content, external http blocked",
+    "status": "PASS_REPORTED",
+    "scroll": [
+      1276,
+      1276
+    ],
+    "focus": "a-row-O002",
+    "mobile": {
+      "width": 390,
+      "doc": 390,
+      "body": 390,
+      "client": 390
+    },
+    "page_errors": [],
+    "checks": [
+      "O002 home-list-detail-return",
+      "priority filter 2/24 restored",
+      "24 records after reset",
+      "nonzero scroll restored",
+      "Agent O002 binding and close",
+      "390px no horizontal overflow"
+    ],
+    "time": "2026-12-05T04:05:57.324924+00:00"
+  }
+]

@@ -1,0 +1,16 @@
+CANDIDATE K
+D1: 8.5 - The home view puts the ranked verification queue (待核验队列) immediately under the title with only four small counts (24/24/35/2) above it, and the selected candidate 0002 is highlighted in-row with a matching right-hand preview, so the eye lands on work items rather than decoration.
+D2: 7.8 - Mixed CJK/Latin wrapping is clean throughout and table columns are aligned, but the table header "候选机会 / 拟议优先级" promises a column the body never shows as a separate field, and the filter row (equal-width 搜索候选 / 拟议优先级 / 领域 / 排序 inputs) does not line up with the unequal table columns below it.
+D3: 9.0 - On the detail page the left rail reads 参赛主体资格 → 官方来源 → 复核概述 → 事件节点 while the right rail holds 核验阻断 with an explicit "不能认定可参赛或可执行" callout, and the amber Track B · HOLD banner repeats the unverified≠eligible boundary; mobile puts 当前阻断 first, and the empty state offers "没有符合筛选条件的记录" plus a 清除筛选 recovery button.
+D4: 8.5 - One consistent navy/amber system across sidebar, tabs, badges, tables and the preview card; the evidence card, HOLD strip and footnote read as finished product, with only minor uneven whitespace in the lower half of the detail page's two-column card grid.
+D5: 8.0 - Mobile cards keep explicit field labels (外部截止候选, 资格 / 来源) so values are interpretable, the selected row carries a visible left accent bar, and the keyboard focus ring is visible around "FrontierOR Challenge" in the focus view; the 1024 layout reflows filters into two tidy rows with 重置 inline, though the card interior is fairly cramped.
+K_MEAN: 8.36
+K_MIN: 7.8
+CANDIDATE M
+D1: 8.5 - Identical structure and allocation to the queue-first model: title, minimal stat strip, HOLD banner, then the ranked table with row 0002 highlighted and a synchronized preview panel on the right, so no attention is diluted.
+D2: 8.0 - The list header row is more accurate ("候选机会" alone) and the per-row 查看证据 → links sit on a consistent line, while the filter inputs are proportioned to sit under the table's column grid; deductions come from the footnote mixing "资格 UNKNOWN" into otherwise Chinese copy and from the last row ("Vesuvius Progress Prizes") being clipped mid-cell at the viewport bottom.
+D3: 8.5 - Evidence, blocking and missing-evidence are separated into a 关键证据与资格 column and a 核验阻断 rail with the same "不能认定可参赛或可执行" wording, and the empty state is clean and recoverable with 清除筛选; the boundary language slips by saying "资格 UNKNOWN" instead of consistently naming the 待确认 state used elsewhere.
+D4: 8.5 - Visually coherent and finished, with the same palette, badge hierarchy and card system, and desktop row rhythm is even; small flaws are the 重置 button orphaned on its own line at 1024 and the bottom-clipped table row on the 1440 list.
+D5: 7.5 - Focus and selection feedback are clear (blue focus ring on "FrontierOR Challenge", shaded selected row with left accent), but the mobile list drops the 外部截止候选 / 资格 / 来源 field labels, leaving a bare "2026-12-13" and an unlabeled badge that a reader must infer from the desktop version, and the 1024 filter bar leaves 重置 stranded on a second line.
+M_MEAN: 8.20
+M_MIN: 7.5

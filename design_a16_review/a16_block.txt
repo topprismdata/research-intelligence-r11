@@ -1,0 +1,83 @@
+
+   # ================= A16 criteria (added 2026-12-07) ====================
+   # 1. #19 (the defect this round was ordered to fix): no visible line of a
+   #    candidate NAME may END with the '·' separator. Measured on the live
+   #    DOM (per-character Range rects grouped into lines), on every visible
+   #    name surface: list button text, preview panel heading, record H1.
+   # 2. the separator binding must not introduce horizontal clipping.
+   # 3. the machine console must NOT exist without a bridge (a control that
+   #    cannot run in this runtime is noise) and the business footer must
+   #    still say the execution end is not connected.
+   # 4. with a bridge token (what the bridge actually serves) the machine
+   #    console must exist, be mounted OUTSIDE #app, leave the business Agent
+   #    rail local-rule / non-LLM, and add no horizontal overflow or error.
+   NAME_SURFACES=[['list_name','#a-rows .a-name'],['preview_h2','.a-preview h2'],['detail_h1','.a-page:has(.a-detail-content) #a-title']]
+   def name_surfaces():
+    res={}
+    for label,sel in NAME_SURFACES:
+     res[label]=p.evaluate(JS_NAME_LINES,sel)
+    return res
+   def trailing_separator_case():
+    start();enter_list()
+    res=name_surfaces()
+    bad=[]
+    for label,rows in res.items():
+     for r in rows:
+      for ln in r['lines']:
+       if ln.endswith('·'):bad.append({'surface':label,'id':r['id'],'line':ln[:44]})
+    p.locator('#a-row-O016').click();p.wait_for_timeout(150)
+    p.locator('.a-preview .a-primary').click();p.wait_for_timeout(250)
+    res2=name_surfaces()
+    for label,rows in res2.items():
+     for r in rows:
+      for ln in r['lines']:
+       if ln.endswith('·'):bad.append({'surface':label+'@detail','id':r['id'],'line':ln[:44]})
+    return {'pass':not bad,'violations':bad[:8],'violation_count':len(bad),'surfaces':{k:len(v) for k,v in res.items()},'rule':'no visible line of a candidate name may end with the separator'}
+   record('CHROME_title_no_trailing_separator',trailing_separator_case)
+   def separator_clipping_case():
+    start();enter_list()
+    res=name_surfaces()
+    p.locator('#a-row-O016').click();p.wait_for_timeout(150)
+    p.locator('.a-preview .a-primary').click();p.wait_for_timeout(250)
+    res.update(name_surfaces())
+    bad=[]
+    for label,rows in res.items():
+     for r in rows:
+      if r['scrollW']>r['clientW']+1:bad.append({'surface':label,'id':r['id'],'scrollW':r['scrollW'],'clientW':r['clientW']})
+    return {'pass':not bad,'violations':bad[:8],'rule':'the separator binding must not introduce horizontal clipping'}
+   record('CHROME_name_no_separator_clipping',separator_clipping_case)
+   def machine_console_absent_case():
+    start()
+    geo=p.evaluate("""()=>{const host=document.querySelector('.omp-session-host');
+      const foot=document.querySelector('.navfoot');
+      return {host_present:!!host,launcher:document.querySelectorAll('.omp-session-launch').length,
+        footer:(foot?foot.innerText:'').replace(/\\s+/g,' ').trim(),
+        token:(typeof O_BRIDGE!=='undefined')?String(O_BRIDGE):'undefined'}}""")
+    ok=(not geo['host_present']) and geo['launcher']==0 and 'OMP 未连接' in geo['footer']
+    return {'pass':ok,'geometry':geo,'rule':'without a bridge there is no machine console and the footer still says the execution end is not connected'}
+   record('OMP_machine_console_absent_without_bridge',machine_console_absent_case)
+   def machine_console_placement_case():
+    p.goto('about:blank');p.set_content(src_token,wait_until='load');p.wait_for_timeout(150)
+    geo=p.evaluate("""()=>{const host=document.querySelector('.omp-session-host');
+      const app=document.getElementById('app');
+      const inApp=host&&app?app.contains(host):false;
+      const rail=document.querySelector('.agent');
+      const railText=rail?rail.innerText:'';
+      const design=document.querySelector('.design-a');
+      const designText=design?design.innerText:'';
+      const hostBox=host?host.getBoundingClientRect():null;
+      return {host_present:!!host,mounted_inside_app:inApp,
+        launcher:document.querySelectorAll('.omp-session-launch').length,
+        panel_hidden:(document.querySelector('.omp-session-panel')||{}).hidden,
+        rail_says_local_rule:railText.includes('本地规则'),
+        rail_says_not_llm:railText.includes('非 LLM'),
+        business_surface_tokens:['UNKNOWN','checked_on','未在R12','未在 R12'].filter(x=>designText.includes(x)),
+        doc_scrollW:document.documentElement.scrollWidth,innerW:innerWidth,
+        host_right:hostBox?Math.round(hostBox.right):null,
+        footer:(document.querySelector('.navfoot')||{innerText:''}).innerText.replace(/\\s+/g,' ').trim()}}""")
+    ok=(geo['host_present'] and not geo['mounted_inside_app'] and geo['launcher']==1
+      and geo['panel_hidden'] and geo['rail_says_local_rule'] and geo['rail_says_not_llm']
+      and not geo['business_surface_tokens'] and '执行端已连接' in geo['footer']
+      and geo['doc_scrollW']<=geo['innerW'] and not errors)
+    return {'pass':ok,'geometry':geo,'page_errors':errors,'rule':'the machine console exists only with a bridge, is mounted outside #app, and the business rail stays local-rule / non-LLM'}
+   record('OMP_machine_console_outside_business_surface',machine_console_placement_case)

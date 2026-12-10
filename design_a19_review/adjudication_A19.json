@@ -1,0 +1,2621 @@
+{
+ "K@1440": {
+  "home": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(98, 114, 125)",
+    "fontSize": "10px",
+    "top": 852,
+    "inViewport": true
+   },
+   "reset": [],
+   "mobile": {
+    "tds": 24,
+    "withLabel": 1
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 225
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 0,
+    "wrapScrollTop": null,
+    "wrapMaxH": null,
+    "firstRow": null,
+    "lastRow": null
+   }
+  },
+  "list": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(98, 114, 125)",
+    "fontSize": "10px",
+    "top": 865,
+    "inViewport": true
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 315,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 225
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 0,
+    "wrapMaxH": "460px",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  },
+  "detail": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(98, 114, 125)",
+    "fontSize": "10px",
+    "top": 865,
+    "inViewport": true
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 315,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 225
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 0,
+    "wrapMaxH": "460px",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  }
+ },
+ "K@1024": {
+  "home": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(98, 114, 125)",
+    "fontSize": "10px",
+    "top": 863,
+    "inViewport": false
+   },
+   "reset": [],
+   "mobile": {
+    "tds": 24,
+    "withLabel": 1
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 153
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 0,
+    "wrapScrollTop": null,
+    "wrapMaxH": null,
+    "firstRow": null,
+    "lastRow": null
+   }
+  },
+  "list": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(98, 114, 125)",
+    "fontSize": "10px",
+    "top": 821,
+    "inViewport": false
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 371,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 153
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 205,
+    "wrapMaxH": "360px",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  },
+  "detail": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(98, 114, 125)",
+    "fontSize": "10px",
+    "top": 821,
+    "inViewport": false
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 371,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 153
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 205,
+    "wrapMaxH": "360px",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  }
+ },
+ "K@390": {
+  "home": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(98, 114, 125)",
+    "fontSize": "10px",
+    "top": 2102,
+    "inViewport": false
+   },
+   "reset": [],
+   "mobile": {
+    "tds": 24,
+    "withLabel": 1
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 231
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 0,
+    "wrapScrollTop": null,
+    "wrapMaxH": null,
+    "firstRow": null,
+    "lastRow": null
+   }
+  },
+  "list": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(98, 114, 125)",
+    "fontSize": "10px",
+    "top": 5435,
+    "inViewport": false
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 403,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 231
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 0,
+    "wrapMaxH": "none",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  },
+  "detail": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(98, 114, 125)",
+    "fontSize": "10px",
+    "top": 5034,
+    "inViewport": false
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 403,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 231
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 0,
+    "wrapMaxH": "none",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  }
+ },
+ "M@1440": {
+  "home": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 889,
+    "inViewport": false
+   },
+   "reset": [],
+   "mobile": {
+    "tds": 24,
+    "withLabel": 1
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 221
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 0,
+    "wrapScrollTop": null,
+    "wrapMaxH": null,
+    "firstRow": null,
+    "lastRow": null
+   }
+  },
+  "list": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 984,
+    "inViewport": false
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 355,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 221
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 0,
+    "wrapMaxH": "530px",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  },
+  "detail": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 984,
+    "inViewport": false
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 355,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 221
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 0,
+    "wrapMaxH": "530px",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  }
+ },
+ "M@1024": {
+  "home": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 923,
+    "inViewport": false
+   },
+   "reset": [],
+   "mobile": {
+    "tds": 24,
+    "withLabel": 1
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 182
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 0,
+    "wrapScrollTop": null,
+    "wrapMaxH": null,
+    "firstRow": null,
+    "lastRow": null
+   }
+  },
+  "list": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 1028,
+    "inViewport": false
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 399,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 182
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 0,
+    "wrapMaxH": "530px",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  },
+  "detail": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 1028,
+    "inViewport": false
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 399,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 182
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 0,
+    "wrapMaxH": "530px",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  }
+ },
+ "M@390": {
+  "home": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 1890,
+    "inViewport": false
+   },
+   "reset": [],
+   "mobile": {
+    "tds": 24,
+    "withLabel": 1
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 221
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 0,
+    "wrapScrollTop": null,
+    "wrapMaxH": null,
+    "firstRow": null,
+    "lastRow": null
+   }
+  },
+  "list": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 4619,
+    "inViewport": false
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 442,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 221
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 0,
+    "wrapMaxH": "none",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  },
+  "detail": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 4201,
+    "inViewport": false
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 442,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 221
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 0,
+    "wrapMaxH": "none",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  }
+ },
+ "P@1440": {
+  "home": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 852,
+    "inViewport": true
+   },
+   "reset": [],
+   "mobile": {
+    "tds": 24,
+    "withLabel": 1
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 225
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 0,
+    "wrapScrollTop": null,
+    "wrapMaxH": null,
+    "firstRow": null,
+    "lastRow": null
+   }
+  },
+  "list": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 865,
+    "inViewport": true
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 315,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 225
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 0,
+    "wrapMaxH": "460px",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  },
+  "detail": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 865,
+    "inViewport": true
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 315,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 225
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 0,
+    "wrapMaxH": "460px",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  }
+ },
+ "P@1024": {
+  "home": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 863,
+    "inViewport": false
+   },
+   "reset": [],
+   "mobile": {
+    "tds": 24,
+    "withLabel": 1
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 153
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 0,
+    "wrapScrollTop": null,
+    "wrapMaxH": null,
+    "firstRow": null,
+    "lastRow": null
+   }
+  },
+  "list": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 821,
+    "inViewport": false
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 371,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 153
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 205,
+    "wrapMaxH": "360px",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  },
+  "detail": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 821,
+    "inViewport": false
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 371,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 153
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 205,
+    "wrapMaxH": "360px",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  }
+ },
+ "P@390": {
+  "home": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 2102,
+    "inViewport": false
+   },
+   "reset": [],
+   "mobile": {
+    "tds": 24,
+    "withLabel": 1
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 231
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 0,
+    "wrapScrollTop": null,
+    "wrapMaxH": null,
+    "firstRow": null,
+    "lastRow": null
+   }
+  },
+  "list": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 5435,
+    "inViewport": false
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 403,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 231
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 0,
+    "wrapMaxH": "none",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  },
+  "detail": {
+   "docOverflow": 0,
+   "bodyOverflow": 0,
+   "footer": {
+    "present": true,
+    "text": 31,
+    "color": "rgb(126, 146, 160)",
+    "fontSize": "10px",
+    "top": 5034,
+    "inViewport": false
+   },
+   "reset": [
+    {
+     "borderTopWidth": "1px",
+     "borderTopStyle": "solid",
+     "borderTopColor": "rgb(186, 203, 213)",
+     "background": "rgb(255, 255, 255)",
+     "fontWeight": "650",
+     "color": "rgb(35, 95, 128)",
+     "top": 403,
+     "width": 52
+    }
+   ],
+   "mobile": {
+    "tds": 96,
+    "withLabel": 0
+   },
+   "rawTokens": [],
+   "selected": {
+    "outlineStyle": "none",
+    "outlineWidth": "3px",
+    "borderTopWidth": "0px",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 76, 105)",
+    "w": 231
+   },
+   "separators": [],
+   "th": [
+    {
+     "text": "候选机会 / 拟议优先级",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "外部截止候选",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    },
+    {
+     "text": "资格 / 来源",
+     "fg": [
+      50,
+      77,
+      95
+     ],
+     "bg": [
+      237,
+      242,
+      244
+     ],
+     "ratio": 7.88,
+     "fontSize": "12px",
+     "fontWeight": "700"
+    }
+   ],
+   "cards": {
+    "n": 0,
+    "titleTags": [],
+    "titles": []
+   },
+   "list": {
+    "rows": 25,
+    "wrapScrollTop": 0,
+    "wrapMaxH": "none",
+    "firstRow": "",
+    "lastRow": ""
+   }
+  }
+ }
+}

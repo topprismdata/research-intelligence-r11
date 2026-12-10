@@ -1,0 +1,1548 @@
+{
+  "K_1440": {
+    "base": {
+      "containerH": 328,
+      "colBottoms": {
+        "0": 630.9375,
+        "1": 630.9375
+      },
+      "colHeightDiff": 0,
+      "slack": 16,
+      "overflow": -96,
+      "gridTemplateColumns": "342.781px 342.797px",
+      "gridTemplateRows": "82.2812px 100.578px 115.578px",
+      "cardH": 453,
+      "contentBottom": 631
+    },
+    "sweep": [
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375,
+          "1": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -96,
+        "gridTemplateColumns": "342.781px 342.797px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.35fr) minmax(285px,.85fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375,
+          "1": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -96,
+        "gridTemplateColumns": "394.203px 291.375px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.35fr) minmax(285px,.85fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -96,
+        "gridTemplateColumns": "291.359px 394.219px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.35fr) minmax(285px,.85fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 349,
+        "colBottoms": {
+          "0": 651.234375,
+          "1": 651.234375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -76,
+        "gridTemplateColumns": "445.625px 239.938px",
+        "gridTemplateRows": "102.578px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 651,
+        "outer": "minmax(0,1.35fr) minmax(285px,.85fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375,
+          "1": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -96,
+        "gridTemplateColumns": "334.594px 334.594px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.2fr) minmax(0,.8fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 349,
+        "colBottoms": {
+          "0": 651.234375,
+          "1": 651.234375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -76,
+        "gridTemplateColumns": "384.781px 284.406px",
+        "gridTemplateRows": "102.578px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 651,
+        "outer": "minmax(0,1.2fr) minmax(0,.8fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -96,
+        "gridTemplateColumns": "284.391px 384.797px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.2fr) minmax(0,.8fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 349,
+        "colBottoms": {
+          "0": 651.234375,
+          "1": 651.234375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -76,
+        "gridTemplateColumns": "434.969px 234.203px",
+        "gridTemplateRows": "102.578px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 651,
+        "outer": "minmax(0,1.2fr) minmax(0,.8fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375,
+          "1": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -96,
+        "gridTemplateColumns": "304.547px 304.547px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.1fr) minmax(0,.9fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 349,
+        "colBottoms": {
+          "0": 651.234375,
+          "1": 651.234375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -76,
+        "gridTemplateColumns": "350.219px 258.875px",
+        "gridTemplateRows": "102.578px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 651,
+        "outer": "minmax(0,1.1fr) minmax(0,.9fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -96,
+        "gridTemplateColumns": "258.859px 350.234px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.1fr) minmax(0,.9fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 366,
+        "colBottoms": {
+          "0": 668.03125,
+          "1": 668.03125
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -59,
+        "gridTemplateColumns": "395.906px 213.172px",
+        "gridTemplateRows": "119.375px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 668,
+        "outer": "minmax(0,1.1fr) minmax(0,.9fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 349,
+        "colBottoms": {
+          "0": 651.234375,
+          "1": 651.234375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -76,
+        "gridTemplateColumns": "274.5px 274.5px",
+        "gridTemplateRows": "102.578px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 651,
+        "outer": "minmax(0,1fr) minmax(0,1fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 349,
+        "colBottoms": {
+          "0": 651.234375,
+          "1": 651.234375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -76,
+        "gridTemplateColumns": "315.672px 233.328px",
+        "gridTemplateRows": "102.578px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 651,
+        "outer": "minmax(0,1fr) minmax(0,1fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -96,
+        "gridTemplateColumns": "233.312px 315.688px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 631,
+        "outer": "minmax(0,1fr) minmax(0,1fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 402,
+        "colBottoms": {
+          "0": 704.421875,
+          "1": 704.421875
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -23,
+        "gridTemplateColumns": "356.844px 192.141px",
+        "gridTemplateRows": "119.375px 100.578px 151.969px",
+        "cardH": 453,
+        "contentBottom": 704,
+        "outer": "minmax(0,1fr) minmax(0,1fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375,
+          "1": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -117,
+        "gridTemplateColumns": "424.75px 424.75px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 473,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.5fr) minmax(0,.5fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375,
+          "1": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -117,
+        "gridTemplateColumns": "488.453px 361.047px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 473,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.5fr) minmax(0,.5fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -117,
+        "gridTemplateColumns": "361.031px 488.469px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 473,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.5fr) minmax(0,.5fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375,
+          "1": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -117,
+        "gridTemplateColumns": "552.172px 297.312px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 473,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.5fr) minmax(0,.5fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375,
+          "1": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -96,
+        "gridTemplateColumns": "349.625px 349.625px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.25fr) minmax(0,.75fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375,
+          "1": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -96,
+        "gridTemplateColumns": "402.062px 297.188px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.25fr) minmax(0,.75fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -96,
+        "gridTemplateColumns": "297.172px 402.078px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.25fr) minmax(0,.75fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 349,
+        "colBottoms": {
+          "0": 651.234375,
+          "1": 651.234375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -76,
+        "gridTemplateColumns": "454.5px 244.734px",
+        "gridTemplateRows": "102.578px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 651,
+        "outer": "minmax(0,1.25fr) minmax(0,.75fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      }
+    ]
+  },
+  "K_1024": {
+    "base": {
+      "containerH": 349,
+      "colBottoms": {
+        "0": 651.234375,
+        "1": 651.234375
+      },
+      "colHeightDiff": 0,
+      "slack": 16,
+      "overflow": -96,
+      "gridTemplateColumns": "252.578px 252.594px",
+      "gridTemplateRows": "102.578px 100.578px 115.578px",
+      "cardH": 473,
+      "contentBottom": 651
+    },
+    "sweep": [
+      {
+        "containerH": 349,
+        "colBottoms": {
+          "0": 651.234375,
+          "1": 651.234375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -96,
+        "gridTemplateColumns": "252.578px 252.594px",
+        "gridTemplateRows": "102.578px 100.578px 115.578px",
+        "cardH": 473,
+        "contentBottom": 651,
+        "outer": "minmax(0,1.35fr) minmax(285px,.85fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 366,
+        "colBottoms": {
+          "0": 668.03125,
+          "1": 668.03125
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -79,
+        "gridTemplateColumns": "290.469px 214.703px",
+        "gridTemplateRows": "119.375px 100.578px 115.578px",
+        "cardH": 473,
+        "contentBottom": 668,
+        "outer": "minmax(0,1.35fr) minmax(285px,.85fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -117,
+        "gridTemplateColumns": "214.688px 290.484px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 473,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.35fr) minmax(285px,.85fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 402,
+        "colBottoms": {
+          "0": 704.421875,
+          "1": 704.421875
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -43,
+        "gridTemplateColumns": "328.359px 176.797px",
+        "gridTemplateRows": "119.375px 100.578px 151.969px",
+        "cardH": 473,
+        "contentBottom": 704,
+        "outer": "minmax(0,1.35fr) minmax(285px,.85fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 349,
+        "colBottoms": {
+          "0": 651.234375,
+          "1": 651.234375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -96,
+        "gridTemplateColumns": "246.391px 246.406px",
+        "gridTemplateRows": "102.578px 100.578px 115.578px",
+        "cardH": 473,
+        "contentBottom": 651,
+        "outer": "minmax(0,1.2fr) minmax(0,.8fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 366,
+        "colBottoms": {
+          "0": 668.03125,
+          "1": 668.03125
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -79,
+        "gridTemplateColumns": "283.344px 209.438px",
+        "gridTemplateRows": "119.375px 100.578px 115.578px",
+        "cardH": 473,
+        "contentBottom": 668,
+        "outer": "minmax(0,1.2fr) minmax(0,.8fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 349,
+        "colBottoms": {
+          "0": 651.234375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -96,
+        "gridTemplateColumns": "209.438px 283.359px",
+        "gridTemplateRows": "102.578px 100.578px 115.578px",
+        "cardH": 473,
+        "contentBottom": 651,
+        "outer": "minmax(0,1.2fr) minmax(0,.8fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 402,
+        "colBottoms": {
+          "0": 704.421875,
+          "1": 704.421875
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -43,
+        "gridTemplateColumns": "320.312px 172.469px",
+        "gridTemplateRows": "119.375px 100.578px 151.969px",
+        "cardH": 473,
+        "contentBottom": 704,
+        "outer": "minmax(0,1.2fr) minmax(0,.8fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 366,
+        "colBottoms": {
+          "0": 668.03125,
+          "1": 668.03125
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -59,
+        "gridTemplateColumns": "223.688px 223.703px",
+        "gridTemplateRows": "119.375px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 668,
+        "outer": "minmax(0,1.1fr) minmax(0,.9fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 402,
+        "colBottoms": {
+          "0": 704.421875,
+          "1": 704.421875
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -23,
+        "gridTemplateColumns": "257.234px 190.156px",
+        "gridTemplateRows": "119.375px 100.578px 151.969px",
+        "cardH": 453,
+        "contentBottom": 704,
+        "outer": "minmax(0,1.1fr) minmax(0,.9fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 349,
+        "colBottoms": {
+          "0": 651.234375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -76,
+        "gridTemplateColumns": "190.141px 257.25px",
+        "gridTemplateRows": "102.578px 100.578px 115.578px",
+        "cardH": 453,
+        "contentBottom": 651,
+        "outer": "minmax(0,1.1fr) minmax(0,.9fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 402,
+        "colBottoms": {
+          "0": 704.421875,
+          "1": 704.421875
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -23,
+        "gridTemplateColumns": "290.797px 156.578px",
+        "gridTemplateRows": "119.375px 100.578px 151.969px",
+        "cardH": 453,
+        "contentBottom": 704,
+        "outer": "minmax(0,1.1fr) minmax(0,.9fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 385,
+        "colBottoms": {
+          "0": 687.625,
+          "1": 687.625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -40,
+        "gridTemplateColumns": "201px 201px",
+        "gridTemplateRows": "119.375px 100.578px 135.172px",
+        "cardH": 453,
+        "contentBottom": 688,
+        "outer": "minmax(0,1fr) minmax(0,1fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 402,
+        "colBottoms": {
+          "0": 704.421875,
+          "1": 704.421875
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -23,
+        "gridTemplateColumns": "231.141px 170.859px",
+        "gridTemplateRows": "119.375px 100.578px 151.969px",
+        "cardH": 453,
+        "contentBottom": 704,
+        "outer": "minmax(0,1fr) minmax(0,1fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 353,
+        "colBottoms": {
+          "0": 655.03125
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -72,
+        "gridTemplateColumns": "170.844px 231.156px",
+        "gridTemplateRows": "102.578px 100.578px 119.375px",
+        "cardH": 453,
+        "contentBottom": 655,
+        "outer": "minmax(0,1fr) minmax(0,1fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 422,
+        "colBottoms": {
+          "0": 724.71875,
+          "1": 724.71875
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "261.297px 140.688px",
+        "gridTemplateRows": "139.672px 100.578px 151.969px",
+        "cardH": 466,
+        "contentBottom": 725,
+        "outer": "minmax(0,1fr) minmax(0,1fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375,
+          "1": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -154,
+        "gridTemplateColumns": "314.5px 314.5px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 510,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.5fr) minmax(0,.5fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 349,
+        "colBottoms": {
+          "0": 651.234375,
+          "1": 651.234375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -133,
+        "gridTemplateColumns": "361.672px 267.328px",
+        "gridTemplateRows": "102.578px 100.578px 115.578px",
+        "cardH": 510,
+        "contentBottom": 651,
+        "outer": "minmax(0,1.5fr) minmax(0,.5fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -154,
+        "gridTemplateColumns": "267.312px 361.688px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 510,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.5fr) minmax(0,.5fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 366,
+        "colBottoms": {
+          "0": 668.03125,
+          "1": 668.03125
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -117,
+        "gridTemplateColumns": "408.844px 220.141px",
+        "gridTemplateRows": "119.375px 100.578px 115.578px",
+        "cardH": 510,
+        "contentBottom": 668,
+        "outer": "minmax(0,1.5fr) minmax(0,.5fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 349,
+        "colBottoms": {
+          "0": 651.234375,
+          "1": 651.234375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -96,
+        "gridTemplateColumns": "257.75px 257.75px",
+        "gridTemplateRows": "102.578px 100.578px 115.578px",
+        "cardH": 473,
+        "contentBottom": 651,
+        "outer": "minmax(0,1.25fr) minmax(0,.75fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 366,
+        "colBottoms": {
+          "0": 668.03125,
+          "1": 668.03125
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -79,
+        "gridTemplateColumns": "296.406px 219.094px",
+        "gridTemplateRows": "119.375px 100.578px 115.578px",
+        "cardH": 473,
+        "contentBottom": 668,
+        "outer": "minmax(0,1.25fr) minmax(0,.75fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 328,
+        "colBottoms": {
+          "0": 630.9375
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -117,
+        "gridTemplateColumns": "219.078px 296.422px",
+        "gridTemplateRows": "82.2812px 100.578px 115.578px",
+        "cardH": 473,
+        "contentBottom": 631,
+        "outer": "minmax(0,1.25fr) minmax(0,.75fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 402,
+        "colBottoms": {
+          "0": 704.421875,
+          "1": 704.421875
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -43,
+        "gridTemplateColumns": "335.062px 180.422px",
+        "gridTemplateRows": "119.375px 100.578px 151.969px",
+        "cardH": 473,
+        "contentBottom": 704,
+        "outer": "minmax(0,1.25fr) minmax(0,.75fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      }
+    ]
+  },
+  "M_1440": {
+    "base": {
+      "containerH": 472,
+      "colBottoms": {
+        "0": 815.15625
+      },
+      "colHeightDiff": 0,
+      "slack": 16,
+      "overflow": -16,
+      "gridTemplateColumns": "none",
+      "gridTemplateRows": "none",
+      "cardH": 526,
+      "contentBottom": 815
+    },
+    "sweep": [
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1fr) minmax(0px, 1fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.35fr) minmax(285px,.85fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.15fr) minmax(0px, 0.85fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.35fr) minmax(285px,.85fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 0.85fr) minmax(0px, 1.15fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.35fr) minmax(285px,.85fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.3fr) minmax(0px, 0.7fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.35fr) minmax(285px,.85fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1fr) minmax(0px, 1fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.2fr) minmax(0,.8fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.15fr) minmax(0px, 0.85fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.2fr) minmax(0,.8fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 0.85fr) minmax(0px, 1.15fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.2fr) minmax(0,.8fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.3fr) minmax(0px, 0.7fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.2fr) minmax(0,.8fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1fr) minmax(0px, 1fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.1fr) minmax(0,.9fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.15fr) minmax(0px, 0.85fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.1fr) minmax(0,.9fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 0.85fr) minmax(0px, 1.15fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.1fr) minmax(0,.9fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.3fr) minmax(0px, 0.7fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.1fr) minmax(0,.9fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1fr) minmax(0px, 1fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1fr) minmax(0,1fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.15fr) minmax(0px, 0.85fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1fr) minmax(0,1fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 0.85fr) minmax(0px, 1.15fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1fr) minmax(0,1fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.3fr) minmax(0px, 0.7fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1fr) minmax(0,1fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1fr) minmax(0px, 1fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.5fr) minmax(0,.5fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.15fr) minmax(0px, 0.85fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.5fr) minmax(0,.5fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 0.85fr) minmax(0px, 1.15fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.5fr) minmax(0,.5fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.3fr) minmax(0px, 0.7fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.5fr) minmax(0,.5fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1fr) minmax(0px, 1fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.25fr) minmax(0,.75fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.15fr) minmax(0px, 0.85fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.25fr) minmax(0,.75fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 0.85fr) minmax(0px, 1.15fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.25fr) minmax(0,.75fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.3fr) minmax(0px, 0.7fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.25fr) minmax(0,.75fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      }
+    ]
+  },
+  "M_1024": {
+    "base": {
+      "containerH": 472,
+      "colBottoms": {
+        "0": 815.15625
+      },
+      "colHeightDiff": 0,
+      "slack": 16,
+      "overflow": -16,
+      "gridTemplateColumns": "none",
+      "gridTemplateRows": "none",
+      "cardH": 526,
+      "contentBottom": 815
+    },
+    "sweep": [
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1fr) minmax(0px, 1fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.35fr) minmax(285px,.85fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.15fr) minmax(0px, 0.85fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.35fr) minmax(285px,.85fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 0.85fr) minmax(0px, 1.15fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.35fr) minmax(285px,.85fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.3fr) minmax(0px, 0.7fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.35fr) minmax(285px,.85fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1fr) minmax(0px, 1fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.2fr) minmax(0,.8fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.15fr) minmax(0px, 0.85fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.2fr) minmax(0,.8fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 0.85fr) minmax(0px, 1.15fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.2fr) minmax(0,.8fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.3fr) minmax(0px, 0.7fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.2fr) minmax(0,.8fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1fr) minmax(0px, 1fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.1fr) minmax(0,.9fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.15fr) minmax(0px, 0.85fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.1fr) minmax(0,.9fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 0.85fr) minmax(0px, 1.15fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.1fr) minmax(0,.9fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.3fr) minmax(0px, 0.7fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.1fr) minmax(0,.9fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1fr) minmax(0px, 1fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1fr) minmax(0,1fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.15fr) minmax(0px, 0.85fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1fr) minmax(0,1fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 0.85fr) minmax(0px, 1.15fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1fr) minmax(0,1fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.3fr) minmax(0px, 0.7fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1fr) minmax(0,1fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1fr) minmax(0px, 1fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.5fr) minmax(0,.5fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.15fr) minmax(0px, 0.85fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.5fr) minmax(0,.5fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 0.85fr) minmax(0px, 1.15fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.5fr) minmax(0,.5fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.3fr) minmax(0px, 0.7fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.5fr) minmax(0,.5fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1fr) minmax(0px, 1fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.25fr) minmax(0,.75fr)",
+        "inner": "minmax(0,1fr) minmax(0,1fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.15fr) minmax(0px, 0.85fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.25fr) minmax(0,.75fr)",
+        "inner": "minmax(0,1.15fr) minmax(0,.85fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 0.85fr) minmax(0px, 1.15fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.25fr) minmax(0,.75fr)",
+        "inner": "minmax(0,.85fr) minmax(0,1.15fr)"
+      },
+      {
+        "containerH": 472,
+        "colBottoms": {
+          "0": 815.15625
+        },
+        "colHeightDiff": 0,
+        "slack": 16,
+        "overflow": -16,
+        "gridTemplateColumns": "minmax(0px, 1.3fr) minmax(0px, 0.7fr)",
+        "gridTemplateRows": "none",
+        "cardH": 526,
+        "contentBottom": 815,
+        "outer": "minmax(0,1.25fr) minmax(0,.75fr)",
+        "inner": "minmax(0,1.3fr) minmax(0,.7fr)"
+      }
+    ]
+  }
+}

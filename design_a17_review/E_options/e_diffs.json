@@ -1,0 +1,140 @@
+{
+ "V1_col_end_rule": {
+  "diff_pixels": 738,
+  "baseline": "F_V0_A16.png",
+  "candidate": "F_V1_col_end_rule.png",
+  "diff_pixels_excluding_aa_noise": 738,
+  "antialiasing_noise_px": 0,
+  "bbox": [
+   214,
+   647,
+   951,
+   647
+  ],
+  "row_clusters": [
+   {
+    "y0": 647,
+    "y1": 647,
+    "height": 1,
+    "x0": 214,
+    "x1": 951
+   }
+  ]
+ },
+ "V2_main_card": {
+  "diff_pixels": 31538,
+  "baseline": "F_V0_A16.png",
+  "candidate": "F_V2_main_card.png",
+  "diff_pixels_excluding_aa_noise": 30930,
+  "antialiasing_noise_px": 608,
+  "bbox": [
+   214,
+   255,
+   951,
+   648
+  ],
+  "row_clusters": [
+   {
+    "y0": 255,
+    "y1": 255,
+    "height": 1,
+    "x0": 232,
+    "x1": 232
+   },
+   {
+    "y0": 275,
+    "y1": 648,
+    "height": 374,
+    "x0": 214,
+    "x1": 951
+   }
+  ]
+ },
+ "V3_same_tint": {
+  "diff_pixels": 326038,
+  "baseline": "F_V0_A16.png",
+  "candidate": "F_V3_same_tint.png",
+  "diff_pixels_excluding_aa_noise": 320835,
+  "antialiasing_noise_px": 5203,
+  "bbox": [
+   214,
+   275,
+   951,
+   726
+  ],
+  "row_clusters": [
+   {
+    "y0": 275,
+    "y1": 317,
+    "height": 43,
+    "x0": 214,
+    "x1": 951
+   },
+   {
+    "y0": 319,
+    "y1": 726,
+    "height": 408,
+    "x0": 214,
+    "x1": 951
+   }
+  ]
+ },
+ "V4_leftover_to_page": {
+  "diff_pixels": 327056,
+  "baseline": "F_V0_A16.png",
+  "candidate": "F_V4_leftover_to_page.png",
+  "diff_pixels_excluding_aa_noise": 323196,
+  "antialiasing_noise_px": 3860,
+  "bbox": [
+   214,
+   275,
+   951,
+   727
+  ],
+  "row_clusters": [
+   {
+    "y0": 275,
+    "y1": 317,
+    "height": 43,
+    "x0": 214,
+    "x1": 951
+   },
+   {
+    "y0": 319,
+    "y1": 727,
+    "height": 409,
+    "x0": 214,
+    "x1": 951
+   }
+  ]
+ },
+ "V5_stretched_card": {
+  "diff_pixels": 31694,
+  "baseline": "F_V0_A16.png",
+  "candidate": "F_V5_stretched_card.png",
+  "diff_pixels_excluding_aa_noise": 31086,
+  "antialiasing_noise_px": 608,
+  "bbox": [
+   214,
+   255,
+   951,
+   726
+  ],
+  "row_clusters": [
+   {
+    "y0": 255,
+    "y1": 255,
+    "height": 1,
+    "x0": 232,
+    "x1": 232
+   },
+   {
+    "y0": 275,
+    "y1": 726,
+    "height": 452,
+    "x0": 214,
+    "x1": 951
+   }
+  ]
+ }
+}

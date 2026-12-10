@@ -1,0 +1,7 @@
+A7 SHA-256: b73d2de55ace80114911cd886562cf15f28c1565b45aa342b6966dce7918a101
+A8 SHA-256: e06d3c91b05f25be2831def6ddabad82f0d944f77c6f6bbc5535a1ab8175f354
+HTML script blocks: 2
+script[0] identical: YES
+all bytes outside script[1] identical: YES
+only changed block: Design A presentation adapter script[1]
+A8 adapter diff: A8_adapter_only.diff

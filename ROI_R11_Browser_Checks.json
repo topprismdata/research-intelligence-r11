@@ -1,0 +1,90 @@
+{
+  "method": "Chromium set_content, UI buttons and JS probes; no live integration",
+  "checks": [
+    {
+      "test": "initial render and 15 seed opportunities",
+      "status": "PASS"
+    },
+    {
+      "test": "knowledge records 9",
+      "status": "PASS"
+    },
+    {
+      "test": "knowledge search",
+      "status": "PASS"
+    },
+    {
+      "test": "filtered knowledge agent scope",
+      "status": "PASS"
+    },
+    {
+      "test": "evidence details",
+      "status": "PASS"
+    },
+    {
+      "test": "knowledge agent bound",
+      "status": "PASS"
+    },
+    {
+      "test": "linked knowledge on opportunity",
+      "status": "PASS"
+    },
+    {
+      "test": "separate lifecycle scenario",
+      "status": "PASS"
+    },
+    {
+      "test": "premature action blocked",
+      "status": "PASS"
+    },
+    {
+      "test": "positive lifecycle closed with receipt",
+      "status": "PASS"
+    },
+    {
+      "test": "two independent candidates",
+      "status": "PASS"
+    },
+    {
+      "test": "failed candidate cannot rehearse",
+      "status": "PASS"
+    },
+    {
+      "test": "negative closure preserved",
+      "status": "PASS"
+    },
+    {
+      "test": "negative path marks rehearsal skipped",
+      "status": "PASS"
+    },
+    {
+      "test": "negative structured receipt excludes submission",
+      "status": "PASS"
+    },
+    {
+      "test": "real mode blocks demo operations",
+      "status": "PASS"
+    },
+    {
+      "test": "R10 capacity sync regression",
+      "status": "PASS"
+    },
+    {
+      "test": "existing metric dictionary retained",
+      "status": "PASS"
+    },
+    {
+      "test": "history route 4 cards",
+      "status": "PASS"
+    },
+    {
+      "test": "knowledge route resets to full library",
+      "status": "PASS"
+    },
+    {
+      "test": "no page error",
+      "status": "PASS"
+    }
+  ],
+  "errors": []
+}

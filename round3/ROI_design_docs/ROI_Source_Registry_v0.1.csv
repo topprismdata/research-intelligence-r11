@@ -1,0 +1,36 @@
+﻿source_id,source_name,source_type,focus,locator,evidence_status,evidence_limit,proposed_priority,seed_carrier_refs,checked_date,collection_status
+S001,FrontierOR,SPECIALIST,运筹优化,https://frontieror-challenge.com/,DIRECT,官网摘要；另有 terms/about，正文读取失败,P1,O001,2026-12-04,NOT_RUN
+S002,Codeforces,PLATFORM,算法/启发式,https://codeforces.com/apiHelp/methods,DIRECT,官方 API 文档 contest.list；比赛规则仍需逐项查,P1,O002,2026-12-04,NOT_RUN
+S003,Scroll Prize,SPECIALIST,计算考古,https://scrollprize.org/prizes,DIRECT,官方奖项页及历史获奖页；正文缓存旧,P1,O003,2026-12-04,NOT_RUN
+S004,Zindi,PLATFORM,数据科学/非洲市场,https://zindi.world/rules,DIRECT,官方规则页；赛事目录及访问方式待验,P1,O004 O005 O007 O008,2026-12-04,NOT_RUN
+S005,Kaggle,PLATFORM,AI/数据科学,https://www.kaggle.com/competitions/,DIRECT,官方目录及 CLI 文档；不等同所有比赛有奖金,P1,O006 O009,2026-12-04,NOT_RUN
+S006,Parsewave,PLATFORM,AI 安全评测,https://compete.parsewave.ai/starlight-arena/rules,REFERENCE,仅继承种子赛事链接；待重新核验,P2,O010,2026-12-04,NOT_RUN
+S007,FilmFreeway,PLATFORM,影视竞赛,https://filmfreeway.com/,REFERENCE,种子承载渠道；目录、费用及权利条款待核验,P2,O011,2026-12-04,NOT_RUN
+S008,Flick,SPECIALIST,AI 影像,https://aifc.news/contest/flick-ai-film-festival-2027,REFERENCE,链接为二级发现页而非 Flick 官网；官方身份待核验,P2,O012,2026-12-04,NOT_RUN
+S009,WSDM Cup,CONFERENCE,检索/Agent,https://wsdm-conference.org/2027/cfwc.html,DIRECT,大会官方征集及赛道网站；不可把会议地点视为赛道主办方地,P1,O013 O014,2026-12-04,NOT_RUN
+S010,Metaculus,PLATFORM,预测,https://www.metaculus.com/tournaments/?locale=en,DIRECT,官方目录与 FutureEval 系列介绍；赛事页正文读取失败,P1,O015,2026-12-04,NOT_RUN
+S011,DrivenData,PLATFORM,数据科学,https://www.drivendata.org/competitions/,DIRECT,官方赛事目录,P1,,2026-12-04,NOT_RUN
+S012,AIcrowd,PLATFORM,AI/RL/Agent,https://www.aicrowd.com/challenges,DIRECT,官方挑战目录,P1,,2026-12-04,NOT_RUN
+S013,Codabench,PLATFORM,科研评测,https://www.codabench.org/,REFERENCE,ML Contests 平台对比列名；目录及采集方式待验,P1,,2026-12-04,NOT_RUN
+S014,EvalAI,PLATFORM,AI 评测,https://eval.ai/,REFERENCE,ML Contests 平台对比列名；目录及采集方式待验,P1,,2026-12-04,NOT_RUN
+S015,天池,PLATFORM,数据/AI/优化,https://tianchi.aliyun.com/competition/,DIRECT,官方赛事目录；逐赛核验实名及参赛规则,P1,,2026-12-04,NOT_RUN
+S016,SIGNATE,PLATFORM,数据科学/日本市场,https://user.competition.signate.jp/,DIRECT,官方目录；官方支持页提及部分比赛可用 CLI,P1,,2026-12-04,NOT_RUN
+S017,DACON,PLATFORM,数据科学/韩国市场,https://dacon.io/,REFERENCE,二级目录发现；待独立核验,P2,,2026-12-04,NOT_RUN
+S018,Solafune,PLATFORM,遥感/地理数据,https://solafune.com/,REFERENCE,ML Contests 年报提及；待核验目录,P2,,2026-12-04,NOT_RUN
+S019,ML Contests,AGGREGATOR,AI/机器学习,https://mlcontests.com/,DIRECT_SECONDARY,平台比较及年度研究报告，非赛事规则权威,P1,,2026-12-04,NOT_RUN
+S020,USA.gov Innovation,GOVERNMENT,政府技术挑战/美国,https://www.usa.gov/find-active-challenge,DIRECT,官方现行挑战发现入口；Challenge.gov 已迁移,P2,,2026-12-04,NOT_RUN
+S021,NASA,GOVERNMENT,航天/科学,https://www.nasa.gov/prizes-challenges-and-crowdsourcing/,DIRECT,官方奖项与挑战目录；逐赛核验资格,P2,,2026-12-04,NOT_RUN
+S022,NIST,GOVERNMENT,标准/技术挑战,https://www.nist.gov/ctl/pscr/open-innovation-prize-challenges/current-and-upcoming-prize-challenges,DIRECT,官方当前及后续挑战页面；时效需检查,P2,,2026-12-04,NOT_RUN
+S023,EIC Horizon Prizes,GOVERNMENT,科研创新/欧盟,https://eic.ec.europa.eu/eic-prizes/eic-horizon-prizes_en,DIRECT,官方项目介绍；含历史项目，不代表全部开放,P2,,2026-12-04,NOT_RUN
+S024,HeroX,PLATFORM,开放创新悬赏,https://www.herox.com/,DIRECT,官方平台；不同主办方资格不同,P2,,2026-12-04,NOT_RUN
+S025,XPRIZE,SPECIALIST,长期挑战,https://www.xprize.org/competitions?language=en,DIRECT,官方赛事目录；周期与资源门槛需核验,P2,,2026-12-04,NOT_RUN
+S026,ITU AI for Good,INTERNATIONAL,通信/AI,https://competition.aiforgood.itu.int/,DIRECT,官方评测入口；与 Zindi 等可能交叉发布,P1,,2026-12-04,NOT_RUN
+S027,Devpost,PLATFORM,软件/AI 黑客松,https://xprize.devpost.com/rules,DIRECT,已发现官方单项规则页；通用目录和 API 未核验,P2,,2026-12-04,NOT_RUN
+S028,NeurIPS competitions,CONFERENCE,学术竞赛,https://neurips.cc/,REFERENCE,ML Contests 年报提及；当届赛事入口待核验,P2,,2026-12-04,NOT_RUN
+S029,ARC Prize,SPECIALIST,AGI/推理,https://arcprize.org/,REFERENCE,年报引述历史赛与技术报告；当前规则待验,P2,,2026-12-04,NOT_RUN
+S030,AI Mathematical Olympiad,SPECIALIST,数学推理,https://aimoprize.com/,REFERENCE,年报引述历史赛；当届机会及入口待验,P2,,2026-12-04,NOT_RUN
+S031,AtCoder,PLATFORM,算法/启发式,https://atcoder.jp/contests/?lang=en,DIRECT,官方赛事目录；不默认有现金奖,P1,,2026-12-04,NOT_RUN
+S032,DataFountain,PLATFORM,数据科学/中国市场,https://www.datafountain.cn/,REFERENCE,二级论文索引发现；待核验目录,P2,,2026-12-04,NOT_RUN
+S033,DataHack,PLATFORM,数据科学/印度市场,https://datahack.analyticsvidhya.com/,REFERENCE,历史研究提及；待核验现行目录,P2,,2026-12-04,NOT_RUN
+S034,OMNI TOKYO,SPECIALIST,AI 影像,https://www.omnitokyo.com/2027/,DIRECT,官方索引摘要及条款；活动正文读取失败,P2,,2026-12-04,NOT_RUN
+S035,AIFC News,AGGREGATOR,AI 影像,https://aifc.news/contest/flick-ai-film-festival-2027,REFERENCE,种子发现链接；二级证据,P2,,2026-12-04,NOT_RUN

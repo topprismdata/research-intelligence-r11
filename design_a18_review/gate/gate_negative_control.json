@@ -1,0 +1,123 @@
+{
+ "source": "/Users/guohongbin/Downloads/Research_Intelligence_R11/design_a18_review/A18.html",
+ "source_sha256_before": "9357eb42981a6e0eeeb2cecafed305f7831278097bb425bd458158a4772d7974",
+ "mutations": {
+  "M1_low_contrast": true,
+  "M2_route_throws": true,
+  "M3_console_error": true,
+  "M4_request_failure": true
+ },
+ "baseline": {
+  "console_errors": [],
+  "console_all": [],
+  "page_errors": [],
+  "request_failures": [],
+  "detail_violations": 2,
+  "detail_viol_signatures": [
+   {
+    "sel": "span",
+    "text": "候选数据 · 截至 2026-12-05",
+    "fg": [
+     126,
+     146,
+     160
+    ],
+    "bg": [
+     245,
+     247,
+     248
+    ],
+    "bgSrc": "div.body",
+    "fontSize": 10,
+    "fontWeight": 400,
+    "ratio": 3,
+    "need": 4.5,
+    "passes": false
+   }
+  ],
+  "detail_min_ratio": 3,
+  "detail_error": null,
+  "map_route_error": null
+ },
+ "mutant": {
+  "console_errors": [
+   "__MUT_CONSOLE__",
+   "Access to fetch at 'file:///private/tmp/a18_gate_negative_control/__mut_missing__.json' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "console_all": [
+   [
+    "error",
+    "__MUT_CONSOLE__"
+   ],
+   [
+    "error",
+    "Access to fetch at 'file:///private/tmp/a18_gate_negative_control/__mut_missing__.json' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app."
+   ],
+   [
+    "error",
+    "Failed to load resource: net::ERR_FAILED"
+   ]
+  ],
+  "page_errors": [],
+  "request_failures": [
+   "file:///private/tmp/a18_gate_negative_control/__mut_missing__.json :: net::ERR_FAILED"
+  ],
+  "detail_violations": 3,
+  "detail_viol_signatures": [
+   {
+    "sel": "span.a-label",
+    "text": "原台账 · O002",
+    "fg": [
+     247,
+     248,
+     249
+    ],
+    "bg": [
+     245,
+     247,
+     248
+    ],
+    "bgSrc": "div.body",
+    "fontSize": 12,
+    "fontWeight": 400,
+    "ratio": 1.01,
+    "need": 4.5,
+    "passes": false
+   },
+   {
+    "sel": "span",
+    "text": "候选数据 · 截至 2026-12-05",
+    "fg": [
+     126,
+     146,
+     160
+    ],
+    "bg": [
+     245,
+     247,
+     248
+    ],
+    "bgSrc": "div.body",
+    "fontSize": 10,
+    "fontWeight": 400,
+    "ratio": 3,
+    "need": 4.5,
+    "passes": false
+   }
+  ],
+  "detail_min_ratio": 1.01,
+  "detail_error": null,
+  "map_route_error": "Page.evaluate: Error: __MUT_ROUTE__\n    at go (file:///private/tmp/a18_gate_negative_control/mutant.html:372:36)\n    at go (file:///private/tmp/a18_gate_negative_control/mutant.html:435:142)\n    at go (file:///private/tmp/a18_gate_negative_control/mutant.html:563:82)\n    at eval (eval at evaluate (:370:30), <anonymous>:1:10)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+ },
+ "checks": {
+  "M1_contrast_detector_catches_file_mutation": true,
+  "M2_route_error_detector_catches_broken_route": true,
+  "M3_console_detector_actually_fires": true,
+  "M4_request_failure_detector_actually_fires": true,
+  "baseline_is_clean": true,
+  "original_file_untouched": true
+ },
+ "all_passed": true,
+ "source_sha256_after": "9357eb42981a6e0eeeb2cecafed305f7831278097bb425bd458158a4772d7974"
+}

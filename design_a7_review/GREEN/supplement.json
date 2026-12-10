@@ -1,0 +1,20 @@
+{
+  "file_url": {
+    "status": "INCONCLUSIVE",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/roi_a7/A7.html\nCall log:\n  - navigating to \"file:///mnt/data/roi_a7/A7.html\", waiting until \"load\"\n"
+  },
+  "checks": {
+    "status": "PASS_REPORTED",
+    "observed": [
+      "24 records",
+      "O002 source href",
+      "qualification unknown",
+      "UTC Z",
+      "HOLD",
+      "Agent default closed",
+      "O002 local rule query UNKNOWN / non-LLM",
+      "demo notice then candidate overview"
+    ],
+    "page_errors": []
+  }
+}

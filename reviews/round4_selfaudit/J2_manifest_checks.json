@@ -1,0 +1,38 @@
+[
+  {
+    "file": "r3/MANIFEST.sha256",
+    "sha256": "731e2c53f2631d8b702c2032a848f43283ff74b8b0486ab0242e46226d8d4762",
+    "count": 66,
+    "failed": []
+  },
+  {
+    "file": "r3/ROI_R11_package/ROI_R11_MANIFEST.sha256",
+    "sha256": "826582c7c041f0c4d1851eb85894aa6fe1371b8a02f5f0d5b4a0e0b3f2553f55",
+    "count": 4,
+    "failed": []
+  },
+  {
+    "file": "r3/ROI_R12_package/ROI_R12_MANIFEST.sha256",
+    "sha256": "cc723aff18703e6208d24253c3fc7c66149fd64ba417e6dbe38cc36d985f6093",
+    "count": 6,
+    "failed": []
+  },
+  {
+    "file": "r3/TRS_v0.9.0-rc2/MANIFEST.sha256",
+    "sha256": "4916fc9a0343effe99d8acf44105b9ec2135f1ae3ae07d5a439e3c5211f7ea62",
+    "count": 20,
+    "failed": []
+  },
+  {
+    "file": "orig11/MANIFEST.sha256",
+    "sha256": "66a91a8fab1b555354d7d00332d582b8de4d1801f9037d56da6951784165d461",
+    "count": 9,
+    "failed": []
+  },
+  {
+    "file": "orig10/ROI_R10_MANIFEST.sha256",
+    "sha256": "eb3469825efddfc31e9908e07fb975b2d8521360e78a38668a9f9c4eb108e835",
+    "count": 25,
+    "failed": []
+  }
+]

@@ -1,0 +1,520 @@
+{
+ "K_A18@1440": {
+  "list_overflow_1440": {
+   "bodyScrollH": 800,
+   "bodyClientH": 800,
+   "docScrollH": 900,
+   "innerH": 900,
+   "lastRowBottom": 2172,
+   "lastRowClipped": true,
+   "footerPresent": true,
+   "footerBottom": 878,
+   "footerVisible": true,
+   "footerText": "DESIGN A · R12 独立预览 / 只读 OMP 未连接"
+  },
+  "reset_button_style": [
+   {
+    "border": "1px solid rgb(186, 203, 213)",
+    "background": "rgb(255, 255, 255)",
+    "rect": [
+     983,
+     315,
+     52,
+     35
+    ],
+    "inline": "flex"
+   }
+  ],
+  "mobile_field_captions": {
+   "tds": 96,
+   "withLabel": 96,
+   "labels": [
+    "候选机会",
+    "外部截止候选",
+    "资格 / 来源",
+    "下一步核验"
+   ]
+  },
+  "raw_tokens": {
+   "hits": []
+  },
+  "sort_select": {
+   "found": true,
+   "innerWidth": 174,
+   "scrollWidth": 174,
+   "clipped": false,
+   "rect": [
+    795,
+    314,
+    176,
+    36
+   ],
+   "overflowX": "clip",
+   "padding": "10px/10px",
+   "fontSize": "13px",
+   "options": [
+    "按日期",
+    "按名称"
+   ]
+  },
+  "detail_grid_columns": {
+   "contentCols": "342.781px 342.797px",
+   "factsCols": "1fr 1fr",
+   "factsAutoFlow": "row"
+  },
+  "segment_selected_state": [
+   {
+    "txt": "机会列表",
+    "active": true,
+    "aria": null,
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "rgb(36, 103, 141) 0px -2px 0px 0px inset",
+    "fw": "700"
+   }
+  ],
+  "detail_leftover": {
+   "contentBottom": 631,
+   "mainH": 373,
+   "mainBottom": 648,
+   "gridBottom": 728,
+   "slack": 17,
+   "band": 97,
+   "mainAlignSelf": "start",
+   "mainBorderBottom": "1px",
+   "gridBg": "rgba(0, 0, 0, 0)",
+   "gridBorderBottom": "0px",
+   "twoColumn": true
+  }
+ },
+ "K_A18@390": {
+  "list_overflow_1440": {
+   "bodyScrollH": 5353,
+   "bodyClientH": 733,
+   "docScrollH": 844,
+   "innerH": 844,
+   "lastRowBottom": 4895,
+   "lastRowClipped": true,
+   "footerPresent": true,
+   "footerBottom": 0,
+   "footerVisible": true,
+   "footerText": "DESIGN A · R12独立预览 / 只读OMP 未连接"
+  },
+  "reset_button_style": [
+   {
+    "border": "1px solid rgb(186, 203, 213)",
+    "background": "rgb(255, 255, 255)",
+    "rect": [
+     249,
+     403,
+     52,
+     36
+    ],
+    "inline": "flex"
+   }
+  ],
+  "mobile_field_captions": {
+   "tds": 96,
+   "withLabel": 96,
+   "labels": [
+    "候选机会",
+    "外部截止候选",
+    "资格 / 来源",
+    "下一步核验"
+   ]
+  },
+  "raw_tokens": {
+   "hits": []
+  },
+  "sort_select": {
+   "found": true,
+   "innerWidth": 75,
+   "scrollWidth": 75,
+   "clipped": false,
+   "rect": [
+    164,
+    403,
+    77,
+    36
+   ],
+   "overflowX": "clip",
+   "padding": "10px/10px",
+   "fontSize": "13px",
+   "options": [
+    "按日期",
+    "按名称"
+   ]
+  },
+  "detail_grid_columns": {
+   "contentCols": "none",
+   "factsCols": "154.5px 154.5px",
+   "factsAutoFlow": "row"
+  },
+  "segment_selected_state": [
+   {
+    "txt": "机会列表",
+    "active": true,
+    "aria": null,
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "rgb(36, 103, 141) 0px -2px 0px 0px inset",
+    "fw": "700"
+   }
+  ],
+  "detail_leftover": {
+   "contentBottom": 877,
+   "mainH": 561,
+   "mainBottom": 887,
+   "gridBottom": 1332,
+   "slack": 10,
+   "band": 456,
+   "mainAlignSelf": "auto",
+   "mainBorderBottom": "0px",
+   "gridBg": "rgb(255, 255, 255)",
+   "gridBorderBottom": "1px",
+   "twoColumn": false
+  }
+ },
+ "M_A7@1440": {
+  "list_overflow_1440": {
+   "bodyScrollH": 918,
+   "bodyClientH": 800,
+   "docScrollH": 900,
+   "innerH": 900,
+   "lastRowBottom": 2214,
+   "lastRowClipped": true,
+   "footerPresent": true,
+   "footerBottom": 878,
+   "footerVisible": true,
+   "footerText": "DESIGN A · R12 独立预览 / 只读 OMP 未连接"
+  },
+  "reset_button_style": [
+   {
+    "border": "1px solid rgb(186, 203, 213)",
+    "background": "rgb(255, 255, 255)",
+    "rect": [
+     979,
+     355,
+     52,
+     36
+    ],
+    "inline": "flex"
+   }
+  ],
+  "mobile_field_captions": {
+   "tds": 0,
+   "withLabel": 0,
+   "labels": []
+  },
+  "raw_tokens": {
+   "hits": [
+    "UNKNOWN",
+    "未在R12"
+   ]
+  },
+  "sort_select": {
+   "found": true,
+   "innerWidth": 75,
+   "scrollWidth": 75,
+   "clipped": false,
+   "rect": [
+    894,
+    355,
+    77,
+    36
+   ],
+   "overflowX": "clip",
+   "padding": "10px/10px",
+   "fontSize": "13px",
+   "options": [
+    "按日期",
+    "按名称"
+   ]
+  },
+  "detail_grid_columns": {
+   "contentCols": "none",
+   "factsCols": "338.562px 338.562px",
+   "factsAutoFlow": "row"
+  },
+  "segment_selected_state": [
+   {
+    "txt": "机会列表",
+    "active": true,
+    "aria": null,
+    "bg": "rgb(243, 245, 247)",
+    "shadow": "none",
+    "fw": "700"
+   }
+  ],
+  "detail_leftover": {
+   "contentBottom": 815,
+   "mainH": 526,
+   "mainBottom": 831,
+   "gridBottom": 832,
+   "slack": 16,
+   "band": 17,
+   "mainAlignSelf": "auto",
+   "mainBorderBottom": "0px",
+   "gridBg": "rgb(255, 255, 255)",
+   "gridBorderBottom": "1px",
+   "twoColumn": true
+  }
+ },
+ "M_A7@390": {
+  "list_overflow_1440": {
+   "bodyScrollH": 4541,
+   "bodyClientH": 736,
+   "docScrollH": 844,
+   "innerH": 844,
+   "lastRowBottom": 4045,
+   "lastRowClipped": true,
+   "footerPresent": true,
+   "footerBottom": 0,
+   "footerVisible": true,
+   "footerText": "DESIGN A · R12独立预览 / 只读OMP 未连接"
+  },
+  "reset_button_style": [
+   {
+    "border": "1px solid rgb(186, 203, 213)",
+    "background": "rgb(255, 255, 255)",
+    "rect": [
+     24,
+     442,
+     52,
+     36
+    ],
+    "inline": "flex"
+   }
+  ],
+  "mobile_field_captions": {
+   "tds": 0,
+   "withLabel": 0,
+   "labels": []
+  },
+  "raw_tokens": {
+   "hits": [
+    "UNKNOWN",
+    "未在R12"
+   ]
+  },
+  "sort_select": {
+   "found": true,
+   "innerWidth": 75,
+   "scrollWidth": 75,
+   "clipped": false,
+   "rect": [
+    250,
+    398,
+    77,
+    36
+   ],
+   "overflowX": "clip",
+   "padding": "10px/10px",
+   "fontSize": "13px",
+   "options": [
+    "按日期",
+    "按名称"
+   ]
+  },
+  "detail_grid_columns": {
+   "contentCols": "none",
+   "factsCols": "166.5px 166.5px",
+   "factsAutoFlow": "row"
+  },
+  "segment_selected_state": [
+   {
+    "txt": "机会列表",
+    "active": true,
+    "aria": null,
+    "bg": "rgb(243, 245, 247)",
+    "shadow": "none",
+    "fw": "700"
+   }
+  ],
+  "detail_leftover": {
+   "contentBottom": 853,
+   "mainH": 541,
+   "mainBottom": 863,
+   "gridBottom": 1289,
+   "slack": 10,
+   "band": 436,
+   "mainAlignSelf": "auto",
+   "mainBorderBottom": "0px",
+   "gridBg": "rgb(255, 255, 255)",
+   "gridBorderBottom": "1px",
+   "twoColumn": false
+  }
+ },
+ "P_A16@1440": {
+  "list_overflow_1440": {
+   "bodyScrollH": 800,
+   "bodyClientH": 800,
+   "docScrollH": 900,
+   "innerH": 900,
+   "lastRowBottom": 2172,
+   "lastRowClipped": true,
+   "footerPresent": true,
+   "footerBottom": 878,
+   "footerVisible": true,
+   "footerText": "DESIGN A · R12 独立预览 / 只读 OMP 未连接"
+  },
+  "reset_button_style": [
+   {
+    "border": "1px solid rgb(186, 203, 213)",
+    "background": "rgb(255, 255, 255)",
+    "rect": [
+     983,
+     315,
+     52,
+     35
+    ],
+    "inline": "flex"
+   }
+  ],
+  "mobile_field_captions": {
+   "tds": 96,
+   "withLabel": 96,
+   "labels": [
+    "候选机会",
+    "外部截止候选",
+    "资格 / 来源",
+    "下一步核验"
+   ]
+  },
+  "raw_tokens": {
+   "hits": []
+  },
+  "sort_select": {
+   "found": true,
+   "innerWidth": 174,
+   "scrollWidth": 174,
+   "clipped": false,
+   "rect": [
+    795,
+    314,
+    176,
+    36
+   ],
+   "overflowX": "clip",
+   "padding": "10px/10px",
+   "fontSize": "13px",
+   "options": [
+    "按日期",
+    "按名称"
+   ]
+  },
+  "detail_grid_columns": {
+   "contentCols": "342.781px 342.797px",
+   "factsCols": "1fr 1fr",
+   "factsAutoFlow": "row"
+  },
+  "segment_selected_state": [
+   {
+    "txt": "机会列表",
+    "active": true,
+    "aria": null,
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "rgb(36, 103, 141) 0px -2px 0px 0px inset",
+    "fw": "700"
+   }
+  ],
+  "detail_leftover": {
+   "contentBottom": 631,
+   "mainH": 453,
+   "mainBottom": 727,
+   "gridBottom": 728,
+   "slack": 96,
+   "band": 97,
+   "mainAlignSelf": "auto",
+   "mainBorderBottom": "0px",
+   "gridBg": "rgb(255, 255, 255)",
+   "gridBorderBottom": "1px",
+   "twoColumn": true
+  }
+ },
+ "P_A16@390": {
+  "list_overflow_1440": {
+   "bodyScrollH": 5353,
+   "bodyClientH": 733,
+   "docScrollH": 844,
+   "innerH": 844,
+   "lastRowBottom": 4895,
+   "lastRowClipped": true,
+   "footerPresent": true,
+   "footerBottom": 0,
+   "footerVisible": true,
+   "footerText": "DESIGN A · R12独立预览 / 只读OMP 未连接"
+  },
+  "reset_button_style": [
+   {
+    "border": "1px solid rgb(186, 203, 213)",
+    "background": "rgb(255, 255, 255)",
+    "rect": [
+     249,
+     403,
+     52,
+     36
+    ],
+    "inline": "flex"
+   }
+  ],
+  "mobile_field_captions": {
+   "tds": 96,
+   "withLabel": 96,
+   "labels": [
+    "候选机会",
+    "外部截止候选",
+    "资格 / 来源",
+    "下一步核验"
+   ]
+  },
+  "raw_tokens": {
+   "hits": []
+  },
+  "sort_select": {
+   "found": true,
+   "innerWidth": 75,
+   "scrollWidth": 75,
+   "clipped": false,
+   "rect": [
+    164,
+    403,
+    77,
+    36
+   ],
+   "overflowX": "clip",
+   "padding": "10px/10px",
+   "fontSize": "13px",
+   "options": [
+    "按日期",
+    "按名称"
+   ]
+  },
+  "detail_grid_columns": {
+   "contentCols": "none",
+   "factsCols": "154.5px 154.5px",
+   "factsAutoFlow": "row"
+  },
+  "segment_selected_state": [
+   {
+    "txt": "机会列表",
+    "active": true,
+    "aria": null,
+    "bg": "rgb(255, 255, 255)",
+    "shadow": "rgb(36, 103, 141) 0px -2px 0px 0px inset",
+    "fw": "700"
+   }
+  ],
+  "detail_leftover": {
+   "contentBottom": 877,
+   "mainH": 561,
+   "mainBottom": 887,
+   "gridBottom": 1332,
+   "slack": 10,
+   "band": 456,
+   "mainAlignSelf": "auto",
+   "mainBorderBottom": "0px",
+   "gridBg": "rgb(255, 255, 255)",
+   "gridBorderBottom": "1px",
+   "twoColumn": false
+  }
+ }
+}

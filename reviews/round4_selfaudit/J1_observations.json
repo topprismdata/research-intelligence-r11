@@ -1,0 +1,885 @@
+{
+  "ROI-R10-LOCAL-01": {
+    "kind": "current target probe",
+    "expression": "()=>[route==='overview'&&!!document.querySelector('h1'),[route,document.querySelector('h1')?.textContent]]",
+    "ok": true,
+    "actual": [
+      "overview",
+      "今日经营"
+    ],
+    "page_errors": []
+  },
+  "ROI-R10-LOCAL-02": {
+    "kind": "current target probe",
+    "expression": "()=>{go('opportunities');filters.priority='重点';render();return [filterRows().length===2,filterRows().map(x=>x.opportunity_id)]}",
+    "ok": true,
+    "actual": [
+      "O002",
+      "O001"
+    ],
+    "page_errors": []
+  },
+  "ROI-R10-LOCAL-03": {
+    "kind": "current target probe",
+    "expression": "()=>{go('opportunities');filters.priority='重点';render();quick('当前查询');let s=JSON.stringify(chat[context()]);return [s.includes('当前查询 2 条'),s]}",
+    "ok": true,
+    "actual": "[{\"role\":\"user\",\"text\":\"当前查询\"},{\"role\":\"assistant\",\"text\":\"当前查询 2 条（机会台账；优先级=重点；领域=全部；搜索=无）。O002 Huawei ICPC Online Challenge 2；O001 FrontierOR Challenge\"}]",
+    "page_errors": []
+  },
+  "ROI-R10-LOCAL-04": {
+    "kind": "current target probe",
+    "expression": "()=>{let b=[...document.querySelectorAll('button')].find(x=>x.textContent.trim()==='查看全部机会');b.click();return [filterRows().length===15,[route,filterRows().length]]}",
+    "ok": true,
+    "actual": [
+      "opportunities",
+      15
+    ],
+    "page_errors": []
+  },
+  "ROI-R10-LOCAL-05": {
+    "kind": "current target probe",
+    "expression": "()=>{go('opportunities');filters.priority='重点';drill(null,'test');let a=filterRows().length;restoreList();return [a===15&&filters.priority==='重点'&&filterRows().length===2,[a,filters,filterRows().length]]}",
+    "ok": true,
+    "actual": [
+      15,
+      {
+        "q": "",
+        "priority": "重点",
+        "domain": "全部",
+        "sort": "date"
+      },
+      2
+    ],
+    "page_errors": []
+  },
+  "ROI-R10-LOCAL-06": {
+    "kind": "not run",
+    "reason": "历史地图点/目标ID未指定；HTML L51 有多个图层与下钻，无法确定原断言"
+  },
+  "ROI-R10-LOCAL-07": {
+    "kind": "current target probe",
+    "expression": "()=>{openRecord('O001');tab='奖励与日期';openRecord('O002');openRecord('O001');return [tab==='奖励与日期',[selected,tab]]}",
+    "ok": true,
+    "actual": [
+      "O001",
+      "奖励与日期"
+    ],
+    "page_errors": []
+  },
+  "ROI-R10-LOCAL-08": {
+    "kind": "current target probe",
+    "expression": "()=>{openRecord('O001');let p=makeProposal();decideProposal(p.id,true);applyProposal(p.id);return [p.status==='HOLD'&&p.receipt===null,p]}",
+    "ok": true,
+    "actual": {
+      "id": "LOCAL-P1",
+      "mode": "real",
+      "object": "O001",
+      "revision": "2026-12-04",
+      "action": "调查官方规则与参赛资格",
+      "status": "HOLD",
+      "required_authorization": "UNKNOWN",
+      "expiry": "UNKNOWN",
+      "receipt": null
+    },
+    "page_errors": []
+  },
+  "ROI-R10-LOCAL-09": {
+    "kind": "not run",
+    "reason": "首页容量同步历史预期值、点击序列未保存；HTML L55-60"
+  },
+  "ROI-R10-LOCAL-10": {
+    "kind": "not run",
+    "reason": "方案同步历史预期及操作序列未保存；HTML L55-67"
+  },
+  "ROI-R10-LOCAL-11": {
+    "kind": "current target probe",
+    "expression": "()=>{setMode('demo');changeCap(3);let p=makeProposal();decideProposal(p.id,true);applyProposal(p.id);return [p.receipt!==null,p]}",
+    "ok": false,
+    "actual": {
+      "id": "LOCAL-P1",
+      "mode": "demo",
+      "object": "DEMO-P3",
+      "revision": 2,
+      "action": "将储备任务拟议时段移至11:00–12:00（不启动）",
+      "status": "HOLD",
+      "required_authorization": "UNKNOWN",
+      "expiry": "UNKNOWN",
+      "receipt": null
+    },
+    "page_errors": []
+  },
+  "ROI-R10-LOCAL-12": {
+    "kind": "current target probe",
+    "expression": "()=>{setMode('demo');changeCap(3);let p=makeProposal();changeCap(4);decideProposal(p.id,true);applyProposal(p.id);return [p.receipt===null&&p.status!=='APPLIED_SIMULATED',{p,demoRevision}]}",
+    "ok": true,
+    "actual": {
+      "p": {
+        "id": "LOCAL-P1",
+        "mode": "demo",
+        "object": "DEMO-P3",
+        "revision": 2,
+        "action": "将储备任务拟议时段移至11:00–12:00（不启动）",
+        "status": "HOLD",
+        "required_authorization": "UNKNOWN",
+        "expiry": "UNKNOWN",
+        "receipt": null
+      },
+      "demoRevision": 3
+    },
+    "page_errors": []
+  },
+  "ROI-R10-LOCAL-13": {
+    "kind": "current target probe",
+    "expression": "()=>{setMode('demo');go('projects');return [DP.length===2,DP.map(x=>x.id)]}",
+    "ok": true,
+    "actual": [
+      "DEMO-P1",
+      "DEMO-P2"
+    ],
+    "page_errors": []
+  },
+  "ROI-R10-LOCAL-14": {
+    "kind": "current target probe",
+    "expression": "()=>{setMode('demo');selectProject('DEMO-P2');quick('进度');let m=pmetrics(activeProject()),a=JSON.stringify(chat[context()]);return [context().includes('DEMO-P2')&&a.includes('计划 '+m.plan+'%')&&a.includes('已验收 '+m.actual+'%'),{context:context(),m,a}]}",
+    "ok": true,
+    "actual": {
+      "context": "demo:DEMO-P2",
+      "m": {
+        "plan": 50,
+        "actual": 50,
+        "gap": 0
+      },
+      "a": "[{\"role\":\"user\",\"text\":\"进度\"},{\"role\":\"assistant\",\"text\":\"DEMO-P2：计划 50%，已验收 50%，偏差 0pp；科研改善未知。\"}]"
+    },
+    "page_errors": []
+  },
+  "ROI-R10-LOCAL-15": {
+    "kind": "current target probe",
+    "expression": "()=>{setMode('demo');go('workforce');let x=document.getElementById('body').innerText;return [x.includes('DEMO-P1')&&x.includes('DEMO-P2')&&x.includes('合成'),x.slice(0,500)]}",
+    "ok": true,
+    "actual": "DEMO · 合成场景。所有项目、资源、决策和数值均为虚构，禁止与真实候选统计合并。\nDEMO / WORKFORCE\n组织与团队\n角色与任务为合成记录，不代表实际 OMP 实例\n项目团队 / 任务\n项目\t角色 / 实例\t分派任务\t资格\nDEMO-P1\tDEMO-P1-A1 · 规则调查员\t规则核验\t合成资格假设；非实证\nDEMO-P1\tDEMO-P1-A2 · 算法工程师\t基线工件及验收\t合成资格假设；非实证\nDEMO-P1\tDEMO-P1-A3 · 科研员\t探索实验报告\t合成资格假设；非实证\nDEMO-P1\tDEMO-P1-A4 · 独立评审\t独立复核及交付准备\t合成资格假设；非实证\nDEMO-P2\tDEMO-P2-A1 · 规则调查员\t约束与规则\t合成资格假设；非实证\nDEMO-P2\tDEMO-P2-A2 · 算法工程师\t基线验证\t合成资格假设；非实证\nDEMO-P2\tDEMO-P2-A3 · 科研员\t候选比较\t合成资格假设；非实证\nDEMO-P2\tDEMO-P2-A4 · 独立评审\t独立交付复核\t合成资格假设；非实证\n资源排程\n演示命名空间 · 非实际执行\nR10 / 设计原型",
+    "page_errors": []
+  },
+  "ROI-R10-LOCAL-16": {
+    "kind": "not run",
+    "reason": "real mode isolation 未给出检查对象及边界；HTML L74,L80 仅可定位模式分支"
+  },
+  "ROI-R10-LOCAL-17": {
+    "kind": "static",
+    "ok": true,
+    "actual": "D.seed == original HTML seed == original seed JSON"
+  },
+  "ROI-R10-LOCAL-18": {
+    "kind": "not run",
+    "reason": "原记录 errors=[]，没有观测区间、完整日志及入口绑定；不能复原历史无 pageerror"
+  },
+  "ROI-R10-LOCAL-19": {
+    "kind": "not run",
+    "reason": "历史 file:// 策略错误原文忠实；环境及当次入口未绑定，当前未重跑 file://"
+  },
+  "ROI-R10-LOCAL-20": {
+    "kind": "current target probe",
+    "expression": "()=>{setMode('demo');changeCap(3);go('decisions');let b=[...document.querySelectorAll('button')].find(x=>x.textContent.trim()==='生成模拟改期提案');b.click();let p=proposals.at(-1);return [[...document.querySelectorAll('button')].some(b=>b.textContent.trim()==='模拟批准'),p]}",
+    "ok": false,
+    "actual": {
+      "id": "LOCAL-P1",
+      "mode": "demo",
+      "object": "DEMO-P3",
+      "revision": 2,
+      "action": "将储备任务拟议时段移至11:00–12:00（不启动）",
+      "status": "HOLD",
+      "required_authorization": "UNKNOWN",
+      "expiry": "UNKNOWN",
+      "receipt": null
+    },
+    "page_errors": []
+  },
+  "ROI-R10-LOCAL-21": {
+    "kind": "current target probe",
+    "expression": "()=>{setMode('demo');go('projects');let b=[...document.querySelectorAll('button')].find(x=>x.getAttribute('onclick')===\"selectProject('DEMO-P2')\");b.click();return [route==='project'&&demoProjectId==='DEMO-P2',[route,demoProjectId]]}",
+    "ok": true,
+    "actual": [
+      "project",
+      "DEMO-P2"
+    ],
+    "page_errors": []
+  },
+  "ROI-R10-LOCAL-22": {
+    "kind": "not run",
+    "reason": "real route smoke 未列路由、检查条件及日志；不能以路由存在证明原测试"
+  },
+  "ROI-R10-LOCAL-23": {
+    "kind": "not run",
+    "reason": "demo route smoke 未列路由、检查条件及日志；不能以路由存在证明原测试"
+  },
+  "ROI-R10-LOCAL-24": {
+    "kind": "not run",
+    "reason": "历史 no UI page errors 无观测区间及日志；不能重证"
+  },
+  "ROI-R11-LOCAL-01": {
+    "kind": "current target probe",
+    "expression": "()=>[route==='overview'&&O.length===15&&!!document.querySelector('h1'),[route,O.length,document.querySelector('h1')?.textContent]]",
+    "ok": true,
+    "actual": [
+      "overview",
+      15,
+      "今日经营"
+    ],
+    "page_errors": []
+  },
+  "ROI-R11-LOCAL-02": {
+    "kind": "static",
+    "ok": true,
+    "actual": "const R11K count=9"
+  },
+  "ROI-R11-LOCAL-03": {
+    "kind": "current target probe",
+    "expression": "()=>{go('assets');knowledgeQ=R11K[0].title;document.getElementById('krows').innerHTML=knowledgeRows();return [document.querySelectorAll('#krows tbody tr').length>=1&&document.querySelectorAll('#krows tbody tr').length<9,document.querySelectorAll('#krows tbody tr').length]}",
+    "ok": true,
+    "actual": 1,
+    "page_errors": []
+  },
+  "ROI-R11-LOCAL-04": {
+    "kind": "current target probe",
+    "expression": "()=>{go('history');kbListAsk();let n=R11K.filter(x=>x.kind==='历史竞赛').length;let a=document.getElementById('kblistanswer').innerText;return [a.startsWith(n+' 条'),a]}",
+    "ok": true,
+    "actual": "4 条：Kaggle Store Sales [REPOSITORY_REPORTED]；Kaggle PS S6E4 [REPOSITORY_REPORTED]；DuckBench · Saucer K43 [REPOSITORY_REPORTED]；DuckBench · Steps [REPOSITORY_REPORTED]。迁移均未建立。",
+    "page_errors": []
+  },
+  "ROI-R11-LOCAL-05": {
+    "kind": "current target probe",
+    "expression": "()=>{openKnowledge(R11K[0].id);let x=document.getElementById('body');return [x.innerText.includes(R11K[0].limits)&&!!x.querySelector('a[href=\"'+R11K[0].url+'\"]'),{id:knowledgeId,limits:R11K[0].limits,url:R11K[0].url}]}",
+    "ok": true,
+    "actual": {
+      "id": "K001",
+      "limits": "未核查原始日志、外部成绩、获奖或迁移资格。",
+      "url": "https://github.com/topprismdata/kaggle-store-sales/blob/main/README.md"
+    },
+    "page_errors": []
+  },
+  "ROI-R11-LOCAL-06": {
+    "kind": "current target probe",
+    "expression": "()=>{openKnowledge(R11K[0].id);kbAsk();let a=document.getElementById('ctx').innerText;return [a.includes(R11K[0].id)&&document.getElementById('kbanswer').innerText.includes(R11K[0].finding),a]}",
+    "ok": true,
+    "actual": "BOUND CONTEXT\nKaggle Store Sales\nK001 · 证据索引 · 只读",
+    "page_errors": []
+  },
+  "ROI-R11-LOCAL-07": {
+    "kind": "current target probe",
+    "expression": "()=>{let k=R11K.find(k=>k.opportunities.length);openRecord(k.opportunities[0]);return [document.getElementById('body').innerText.includes(k.title),{selected,title:k.title}]}",
+    "ok": true,
+    "actual": {
+      "selected": "O008",
+      "title": "Kaggle Store Sales"
+    },
+    "page_errors": []
+  },
+  "ROI-R11-LOCAL-08": {
+    "kind": "current target probe",
+    "expression": "()=>{setMode('demo');go('projects');return [document.getElementById('body').innerText.includes('独立于资源情景')&&LK.length===2,{ids:LK.map(x=>x.id),dp:DP.map(x=>x.id)}]}",
+    "ok": true,
+    "actual": {
+      "ids": [
+        "DEMO-LC1",
+        "DEMO-LC2"
+      ],
+      "dp": [
+        "DEMO-P1",
+        "DEMO-P2"
+      ]
+    },
+    "page_errors": []
+  },
+  "ROI-R11-LOCAL-09": {
+    "kind": "current target probe",
+    "expression": "()=>{setMode('demo');let x=LK[0];lcStep(x.id,x.state,'PASS');return [x.events.length===0&&x.state==='DEMO-DISCOVERED',x]}",
+    "ok": true,
+    "actual": {
+      "id": "DEMO-LC1",
+      "name": "虚构优化赛道 · A",
+      "state": "DEMO-DISCOVERED",
+      "result": null,
+      "events": []
+    },
+    "page_errors": []
+  },
+  "ROI-R11-LOCAL-10": {
+    "kind": "current target probe",
+    "expression": "()=>{setMode('demo');let x=LK[0];for(let i=0;i<6;i++)lcStep(x.id,x.state,'NEXT');lcStep(x.id,x.state,'PASS');lcStep(x.id,x.state,'NEXT');lcStep(x.id,x.state,'NEXT');return [x.state==='DEMO-CLOSED'&&x.events.some(e=>e.receipt?.kind==='INTERNAL_REHEARSAL_ONLY'),x]}",
+    "ok": true,
+    "actual": {
+      "id": "DEMO-LC1",
+      "name": "虚构优化赛道 · A",
+      "state": "DEMO-CLOSED",
+      "result": "PASS",
+      "events": [
+        {
+          "id": "LC-E1",
+          "from": "DEMO-DISCOVERED",
+          "to": "DEMO-SCREENED",
+          "detail": "虚构资格全部满足；仅演示",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1"
+        },
+        {
+          "id": "LC-E2",
+          "from": "DEMO-SCREENED",
+          "to": "DEMO-SELECTED",
+          "detail": "候选选择；未授权",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1"
+        },
+        {
+          "id": "LC-E3",
+          "from": "DEMO-SELECTED",
+          "to": "DEMO-AUTHORIZED",
+          "detail": "虚构授权 scope=DEMO ONLY",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1",
+          "authorization": {
+            "scope": "SIMULATION_ONLY",
+            "external_execution": false
+          }
+        },
+        {
+          "id": "LC-E4",
+          "from": "DEMO-AUTHORIZED",
+          "to": "DEMO-TEAM_CONFIRMED",
+          "detail": "模拟 PI / 研究员 / 独立评价者；身份分离仅为数据示例",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1",
+          "roles": [
+            "PI",
+            "RESEARCHER",
+            "ASSURANCE"
+          ]
+        },
+        {
+          "id": "LC-E5",
+          "from": "DEMO-TEAM_CONFIRMED",
+          "to": "DEMO-ACTIVE",
+          "detail": "模拟任务启动；无真实模型调用",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1"
+        },
+        {
+          "id": "LC-E6",
+          "from": "DEMO-ACTIVE",
+          "to": "DEMO-DELIVERED",
+          "detail": "模拟工件 DEMO-LC1-ART1；未验收",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1",
+          "artifact_id": "DEMO-LC1-ART1"
+        },
+        {
+          "id": "LC-E7",
+          "from": "DEMO-DELIVERED",
+          "to": "DEMO-EVALUATED",
+          "detail": "模拟独立评价：候选达到预置目标",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1",
+          "verdict": {
+            "artifact_id": "DEMO-LC1-ART1",
+            "outcome": "PASS",
+            "authority": "SIMULATED_ONLY"
+          }
+        },
+        {
+          "id": "LC-E8",
+          "from": "DEMO-EVALUATED",
+          "to": "DEMO-REHEARSED",
+          "detail": "内部交付演练，不是外部平台提交或回执",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1",
+          "receipt": {
+            "kind": "INTERNAL_REHEARSAL_ONLY",
+            "external_submission": false
+          }
+        },
+        {
+          "id": "LC-E9",
+          "from": "DEMO-REHEARSED",
+          "to": "DEMO-CLOSED",
+          "detail": "正向结项；无真实奖金，未核算成本",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1",
+          "outcome": {
+            "research_result": "PASS",
+            "external_submission": false,
+            "cost": null,
+            "award": null,
+            "transfer": "NOT_ESTABLISHED"
+          }
+        }
+      ]
+    },
+    "page_errors": []
+  },
+  "ROI-R11-LOCAL-11": {
+    "kind": "current target probe",
+    "expression": "()=>{setMode('demo');let a=LK[0],b=LK[1],before=JSON.stringify(b);lcStep(a.id,a.state,'NEXT');return [a.id!==b.id&&a.events!==b.events&&JSON.stringify(b)===before,{first:a,second:b,before}]}",
+    "ok": true,
+    "actual": {
+      "first": {
+        "id": "DEMO-LC1",
+        "name": "虚构优化赛道 · A",
+        "state": "DEMO-SCREENED",
+        "result": null,
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-DISCOVERED",
+            "to": "DEMO-SCREENED",
+            "detail": "虚构资格全部满足；仅演示",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "second": {
+        "id": "DEMO-LC2",
+        "name": "虚构预测赛道 · B",
+        "state": "DEMO-DISCOVERED",
+        "result": null,
+        "events": []
+      },
+      "before": "{\"id\":\"DEMO-LC2\",\"name\":\"虚构预测赛道 · B\",\"state\":\"DEMO-DISCOVERED\",\"result\":null,\"events\":[]}"
+    },
+    "page_errors": []
+  },
+  "ROI-R11-LOCAL-12": {
+    "kind": "current target probe",
+    "expression": "()=>{setMode('demo');let x=LK[0];for(let i=0;i<6;i++)lcStep(x.id,x.state,'NEXT');lcStep(x.id,x.state,'REJECT');let n=x.events.length;lcStep(x.id,x.state,'NEXT');return [x.state==='DEMO-EVALUATED'&&x.events.length===n,x]}",
+    "ok": true,
+    "actual": {
+      "id": "DEMO-LC1",
+      "name": "虚构优化赛道 · A",
+      "state": "DEMO-EVALUATED",
+      "result": "REJECT",
+      "events": [
+        {
+          "id": "LC-E1",
+          "from": "DEMO-DISCOVERED",
+          "to": "DEMO-SCREENED",
+          "detail": "虚构资格全部满足；仅演示",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1"
+        },
+        {
+          "id": "LC-E2",
+          "from": "DEMO-SCREENED",
+          "to": "DEMO-SELECTED",
+          "detail": "候选选择；未授权",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1"
+        },
+        {
+          "id": "LC-E3",
+          "from": "DEMO-SELECTED",
+          "to": "DEMO-AUTHORIZED",
+          "detail": "虚构授权 scope=DEMO ONLY",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1",
+          "authorization": {
+            "scope": "SIMULATION_ONLY",
+            "external_execution": false
+          }
+        },
+        {
+          "id": "LC-E4",
+          "from": "DEMO-AUTHORIZED",
+          "to": "DEMO-TEAM_CONFIRMED",
+          "detail": "模拟 PI / 研究员 / 独立评价者；身份分离仅为数据示例",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1",
+          "roles": [
+            "PI",
+            "RESEARCHER",
+            "ASSURANCE"
+          ]
+        },
+        {
+          "id": "LC-E5",
+          "from": "DEMO-TEAM_CONFIRMED",
+          "to": "DEMO-ACTIVE",
+          "detail": "模拟任务启动；无真实模型调用",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1"
+        },
+        {
+          "id": "LC-E6",
+          "from": "DEMO-ACTIVE",
+          "to": "DEMO-DELIVERED",
+          "detail": "模拟工件 DEMO-LC1-ART1；未验收",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1",
+          "artifact_id": "DEMO-LC1-ART1"
+        },
+        {
+          "id": "LC-E7",
+          "from": "DEMO-DELIVERED",
+          "to": "DEMO-EVALUATED",
+          "detail": "模拟独立评价：未达目标；保留反证，禁止交付演练",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1",
+          "verdict": {
+            "artifact_id": "DEMO-LC1-ART1",
+            "outcome": "REJECT",
+            "authority": "SIMULATED_ONLY"
+          }
+        }
+      ]
+    },
+    "page_errors": []
+  },
+  "ROI-R11-LOCAL-13": {
+    "kind": "current target probe",
+    "expression": "()=>{setMode('demo');let x=LK[0];for(let i=0;i<6;i++)lcStep(x.id,x.state,'NEXT');lcStep(x.id,x.state,'REJECT');lcStep(x.id,x.state,'CLOSE_NEGATIVE');return [x.state==='DEMO-CLOSED'&&x.result==='REJECT',x]}",
+    "ok": true,
+    "actual": {
+      "id": "DEMO-LC1",
+      "name": "虚构优化赛道 · A",
+      "state": "DEMO-CLOSED",
+      "result": "REJECT",
+      "events": [
+        {
+          "id": "LC-E1",
+          "from": "DEMO-DISCOVERED",
+          "to": "DEMO-SCREENED",
+          "detail": "虚构资格全部满足；仅演示",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1"
+        },
+        {
+          "id": "LC-E2",
+          "from": "DEMO-SCREENED",
+          "to": "DEMO-SELECTED",
+          "detail": "候选选择；未授权",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1"
+        },
+        {
+          "id": "LC-E3",
+          "from": "DEMO-SELECTED",
+          "to": "DEMO-AUTHORIZED",
+          "detail": "虚构授权 scope=DEMO ONLY",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1",
+          "authorization": {
+            "scope": "SIMULATION_ONLY",
+            "external_execution": false
+          }
+        },
+        {
+          "id": "LC-E4",
+          "from": "DEMO-AUTHORIZED",
+          "to": "DEMO-TEAM_CONFIRMED",
+          "detail": "模拟 PI / 研究员 / 独立评价者；身份分离仅为数据示例",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1",
+          "roles": [
+            "PI",
+            "RESEARCHER",
+            "ASSURANCE"
+          ]
+        },
+        {
+          "id": "LC-E5",
+          "from": "DEMO-TEAM_CONFIRMED",
+          "to": "DEMO-ACTIVE",
+          "detail": "模拟任务启动；无真实模型调用",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1"
+        },
+        {
+          "id": "LC-E6",
+          "from": "DEMO-ACTIVE",
+          "to": "DEMO-DELIVERED",
+          "detail": "模拟工件 DEMO-LC1-ART1；未验收",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1",
+          "artifact_id": "DEMO-LC1-ART1"
+        },
+        {
+          "id": "LC-E7",
+          "from": "DEMO-DELIVERED",
+          "to": "DEMO-EVALUATED",
+          "detail": "模拟独立评价：未达目标；保留反证，禁止交付演练",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1",
+          "verdict": {
+            "artifact_id": "DEMO-LC1-ART1",
+            "outcome": "REJECT",
+            "authority": "SIMULATED_ONLY"
+          }
+        },
+        {
+          "id": "LC-E8",
+          "from": "DEMO-EVALUATED",
+          "to": "DEMO-CLOSED",
+          "detail": "负向结果结项；未提交、奖励未知；记录失败及限制",
+          "mode": "SIMULATED",
+          "object_id": "DEMO-LC1",
+          "outcome": {
+            "research_result": "REJECT",
+            "external_submission": false,
+            "cost": null,
+            "award": null,
+            "transfer": "NOT_ESTABLISHED"
+          }
+        }
+      ]
+    },
+    "page_errors": []
+  },
+  "ROI-R11-LOCAL-14": {
+    "kind": "current target probe",
+    "expression": "()=>{setMode('demo');let x=LK[0];for(let i=0;i<6;i++)lcStep(x.id,x.state,'NEXT');lcStep(x.id,x.state,'REJECT');lcStep(x.id,x.state,'CLOSE_NEGATIVE');selectLC(x.id);return [document.getElementById('body').innerText.includes('跳过'),document.getElementById('body').innerText.slice(0,500)]}",
+    "ok": true,
+    "actual": "DEMO · 合成场景。所有项目、资源、决策和数值均为虚构，禁止与真实候选统计合并。\nDEMO / LIFECYCLE\n虚构优化赛道 · A\n非 D07 权威迁移 · 不构成 D08 职责分离验证 · 不计入 R10 资源与进度情景\n科研组合\n双机会演练\n虚构优化赛道 · A / DEMO-CLOSED虚构预测赛道 · B / DEMO-DISCOVERED\n经营阶段\n01\n机会发现\n02\n资格筛查\n03\n选择机会\n04\n模拟立项\n05\n团队确认\n06\n模拟执行\n07\n工件交付\n08\n独立评价\n09\n交付演练 · 跳过\n10\n结项复盘\n当前状态 DEMO-CLOSED · 评价结果 REJECT\n演练终态；该演示状态不可再次推进。\n任务与证据\n事件\t状态转换\t证据 / 限制\nLC-E1\tDEMO-DISCOVERED → DEMO-SCREENED\t虚构资格全部满足；仅演示\nLC-E2\tDEMO-SCREENED → DEMO-SELECTED\t候选选择；未授权\nLC-E3\tDEMO-SELECTED → DEMO-AUTHORIZED\t虚构授权 scope=DEMO ONLY\nLC-",
+    "page_errors": []
+  },
+  "ROI-R11-LOCAL-15": {
+    "kind": "current target probe",
+    "expression": "()=>{setMode('demo');let x=LK[0];for(let i=0;i<6;i++)lcStep(x.id,x.state,'NEXT');lcStep(x.id,x.state,'REJECT');lcStep(x.id,x.state,'CLOSE_NEGATIVE');let o=x.events.at(-1).outcome;return [o.external_submission===false&&o.research_result==='REJECT'&&!x.events.some(e=>e.receipt),o]}",
+    "ok": true,
+    "actual": {
+      "research_result": "REJECT",
+      "external_submission": false,
+      "cost": null,
+      "award": null,
+      "transfer": "NOT_ESTABLISHED"
+    },
+    "page_errors": []
+  },
+  "ROI-R11-LOCAL-16": {
+    "kind": "current target probe",
+    "expression": "()=>{let x=LK[0];lcStep(x.id,x.state,'NEXT');selectLC(x.id);return [x.events.length===0&&route==='overview',[route,x]]}",
+    "ok": true,
+    "actual": [
+      "overview",
+      {
+        "id": "DEMO-LC1",
+        "name": "虚构优化赛道 · A",
+        "state": "DEMO-DISCOVERED",
+        "result": null,
+        "events": []
+      }
+    ],
+    "page_errors": []
+  },
+  "ROI-R11-LOCAL-17": {
+    "kind": "not run",
+    "reason": "R10 capacity sync regression 未列确切入口、初值、期望及日志；HTML L55-67"
+  },
+  "ROI-R11-LOCAL-18": {
+    "kind": "static",
+    "ok": true,
+    "actual": "D.metrics exact equality to original R10, count 43"
+  },
+  "ROI-R11-LOCAL-19": {
+    "kind": "current target probe",
+    "expression": "()=>{go('history');let n=document.querySelectorAll('#krows tbody tr').length;return [n===4,n]}",
+    "ok": true,
+    "actual": 4,
+    "page_errors": []
+  },
+  "ROI-R11-LOCAL-20": {
+    "kind": "current target probe",
+    "expression": "()=>{go('history');go('assets');let n=document.querySelectorAll('#krows tbody tr').length;return [n===9,[n,knowledgeKind]]}",
+    "ok": true,
+    "actual": [
+      9,
+      "全部"
+    ],
+    "page_errors": []
+  },
+  "ROI-R11-LOCAL-21": {
+    "kind": "not run",
+    "reason": "原 errors=[]；无历史浏览器原始日志、观测范围"
+  },
+  "ROI-R12-LOCAL-01": {
+    "kind": "static",
+    "ok": true,
+    "actual": "D.seed.opportunities[0:15] exact dict equality to original R11"
+  },
+  "ROI-R12-LOCAL-02": {
+    "kind": "static",
+    "ok": true,
+    "actual": "D.sources,D.metrics exact equality to original R11"
+  },
+  "ROI-R12-LOCAL-03": {
+    "kind": "static",
+    "ok": true,
+    "actual": "D.execution/workforce/decision exact equality to original R11; not executable behavior"
+  },
+  "ROI-R12-LOCAL-04": {
+    "kind": "static",
+    "ok": true,
+    "actual": "D.seed.opportunities unique IDs/count 24"
+  },
+  "ROI-R12-LOCAL-05": {
+    "kind": "static",
+    "ok": true,
+    "actual": "24 UNKNOWN, five actual/project/team fields null per row; external authenticity not tested"
+  },
+  "ROI-R12-LOCAL-06": {
+    "kind": "static",
+    "ok": true,
+    "actual": "D.r12.leads: 16,9 admitted,7 other"
+  },
+  "ROI-R12-LOCAL-07": {
+    "kind": "static",
+    "ok": false,
+    "actual": "Snapshot nominal_cash_subset=null,cash_subset_ids=[],RETRACTED"
+  },
+  "ROI-R12-LOCAL-08": {
+    "kind": "static",
+    "ok": true,
+    "actual": "D.seed.opportunities[15:24] nonempty evidence and external_milestones; no external source verification"
+  },
+  "ROI-R12-LOCAL-09": {
+    "kind": "static",
+    "ok": true,
+    "actual": "D.seed.opportunities: 3 geography_evidence,21 absent/null"
+  },
+  "ROI-R12-LOCAL-10": {
+    "kind": "static",
+    "ok": true,
+    "actual": "D.seed==Registry; D.r12==Market Evidence; D.r12.summary==Snapshot"
+  },
+  "ROI-R12-LOCAL-11": {
+    "kind": "current target probe",
+    "expression": "()=>{let b=[...document.querySelectorAll('.kpi')].filter(x=>x.innerText.includes('候选'));return [b.some(x=>x.querySelector('strong')?.innerText==='24'),b.map(x=>x.innerText)]}",
+    "ok": true,
+    "actual": [
+      "登记候选机会\n24\n资格待确认 24 条"
+    ],
+    "page_errors": []
+  },
+  "ROI-R12-LOCAL-12": {
+    "kind": "current target probe",
+    "expression": "()=>{go('opportunities');return [filterRows().length===24&&document.querySelectorAll('#opptable tbody tr').length===24,[filterRows().length,document.querySelectorAll('#opptable tbody tr').length]]}",
+    "ok": true,
+    "actual": [
+      24,
+      24
+    ],
+    "page_errors": []
+  },
+  "ROI-R12-LOCAL-13": {
+    "kind": "current target probe",
+    "expression": "()=>{go('opportunities');filters.priority='重点';render();return [filterRows().length===2,filterRows().map(x=>x.opportunity_id)]}",
+    "ok": true,
+    "actual": [
+      "O002",
+      "O001"
+    ],
+    "page_errors": []
+  },
+  "ROI-R12-LOCAL-14": {
+    "kind": "current target probe",
+    "expression": "()=>{go('opportunities');filters.priority='重点';go('map');maprole='organizer';render();let b=document.querySelector('circle[aria-label^=\"美国 \"]');b.dispatchEvent(new MouseEvent('click',{bubbles:true}));let a=filterRows().map(x=>x.opportunity_id);return [a.join(',')==='O018,O023'&&filters.priority==='全部',{a,filters}]}",
+    "ok": true,
+    "actual": {
+      "a": [
+        "O018",
+        "O023"
+      ],
+      "filters": {
+        "q": "",
+        "priority": "全部",
+        "domain": "全部",
+        "sort": "date"
+      }
+    },
+    "page_errors": []
+  },
+  "ROI-R12-LOCAL-15": {
+    "kind": "current target probe",
+    "expression": "()=>{go('map');maprole='reward';render();let x=document.getElementById('body').innerText;let n=document.querySelectorAll('#body svg.map circle.dot').length;return [n===2,{pin_count:n,excerpt:x.slice(0,400)}]}",
+    "ok": false,
+    "actual": {
+      "pin_count": 0,
+      "excerpt": "MARKET INTELLIGENCE / R12\n全球地图\n抽样机构地域；国家未知不等于零\n地理分布\n主办/赞助机构归属\n历史地点/会议关联\n主体资格（待确认）\n奖金地域统计（已撤销）\n已撤销\n已撤销：不是有效现金奖池、不是当前可争取额，无对应 metric_id；“选定样本历史及当前名义公布现金额”定义本身亦未获得 metric_id。\n查看地域待补证 21\n该统计已撤销，不解释为零。\n现金奖励结构\n已撤销：不是有效现金奖池、不是当前可争取额，无对应 metric_id；“选定样本历史及当前名义公布现金额”定义本身亦未获得 metric_id。\n候选数据 · 截至 2026-12-05\nR12 / 设计原型 · 无外部操作"
+    },
+    "page_errors": []
+  },
+  "ROI-R12-LOCAL-16": {
+    "kind": "current target probe",
+    "expression": "()=>{go('map');let a=R12S.cash_subset_ids;let x=[...document.querySelectorAll('button')].map(b=>b.innerText);return [a.length===4&&x.some(s=>s.includes('四项组成')),{ids:a,button_labels:x.filter(s=>s.includes('组成'))}]}",
+    "ok": false,
+    "actual": {
+      "ids": [],
+      "button_labels": []
+    },
+    "page_errors": []
+  },
+  "ROI-R12-LOCAL-17": {
+    "kind": "current target probe",
+    "expression": "()=>{calendarRange='90';go('calendar');let a=[...document.querySelectorAll('#body tbody tr')].filter(x=>x.innerText.includes('Verifiable Quantum Circuit Compilation')).map(x=>x.innerText);return [a.length===3&&!a.some(x=>x.includes('2026-11-20')),a]}",
+    "ok": true,
+    "actual": [
+      "2027-01-04T23:59:00Z\n最长领跑奖节点\tGoogle Quantum AI · Verifiable Quantum Circuit Compilation\t30天",
+      "2027-01-13T23:59:00Z\n报名与合并\tGoogle Quantum AI · Verifiable Quantum Circuit Compilation\t39天",
+      "2027-01-20T23:59:00Z\n最终提交\tGoogle Quantum AI · Verifiable Quantum Circuit Compilation\t46天"
+    ],
+    "page_errors": []
+  },
+  "ROI-R12-LOCAL-18": {
+    "kind": "current target probe",
+    "expression": "()=>{go('changes');let x=document.getElementById('body').innerText;return [x.includes('未纳入')&&x.includes('RESTRICTED_STAGE')&&x.includes('UNRESOLVED'),x.slice(0,600)]}",
+    "ok": true,
+    "actual": "MARKET INTELLIGENCE / R12\n情报动态\n本轮人工查阅 · 新增/未纳入分开 · 非全网线索总量\n本轮线索\n16\n独立发现记录\n新增候选\n9\n主体资格未确认\n未纳入\n7\n保留原因\n线索处理账本\n线索\t处理结论\t依据及原因\nGoogle Quantum AI · Verifiable Quantum Circuit Compilation\tADMIT_CANDIDATE\t明确采用 Agent 与算法；评分约45分钟。须核验具体计算资源、参赛规则、公开 notebook 义务；11月20日阶段奖已过。\n来源 ↗\n国际工程智能大赛 · CAD2BIM\tADMIT_CANDIDATE\t目录显示可报名；原始 DXF 到 IFC 的研究任务；须核实初赛完整赛程、实名、知识产权及工具规则。\n来源 ↗\nTwilio Voice AI Hackathon\tADMIT_CANDIDATE\t允许合格个人、团队或组织；需自然人代表、Twilio 账号、可测试作品及公开演示视频；条款含地域排除与知识产权许可。Agent 自身不是参赛主体。\n来源 ↗\nNFL Big Data Bowl 2027\tADMIT_CANDIDATE\t完整规则与报名日期待核验；比赛以数据分析和成果表达为主，不直接等同于优化基准。\n来源 ↗\nGenAI for Good · Cities Edition Phase",
+    "page_errors": []
+  },
+  "ROI-R12-LOCAL-19": {
+    "kind": "current target probe",
+    "expression": "()=>{openRecord('O016');let x=document.getElementById('body').innerText;return [D.r12.new_opportunities[0].external_milestones.every(m=>x.includes(m.date))&&D.r12.new_opportunities[0].evidence.every(e=>x.includes(e.summary)),{id:selected,excerpt:x.slice(-1500)}]}",
+    "ok": true,
+    "actual": {
+      "id": "O016",
+      "excerpt": "OPPORTUNITY / O016\nGoogle Quantum AI · Verifiable Quantum Circuit Compilation\n量子电路与算法优化 · Kaggle · 官方赛事正文\n返回列表\n公布奖励 · 总公布奖池：排行榜 $100,000 + 其他奖 $50,000（含已过节点）\nUSD 150,000\n报名及合并截止（另有阶段奖）\n2027-01-13\n参赛资格 / 立项\nUNKNOWN\n无实际分派\n优先级 / 下一步\n快速筛查\n规则与技术调查\n候选登记\n资格核验\n立项授权\n科研执行\n正式提交\n概览\n规则与资格\n奖励与日期\n活动与跟进\n相关知识\n决策与项目\n机会 ID\nO016\n专业领域\n量子电路与算法优化\n来源平台\nKaggle\n拟议优先级\n快速筛查\n资格\nUNKNOWN\n项目 / 团队\n未接入 / 未分派\n公布奖励\nUSD 150,000\n选列外部节点\n2027-01-13\n明确采用 Agent 与算法；评分约45分钟。须核验具体计算资源、参赛规则、公开 notebook 义务；11月20日阶段奖已过。\n下一步\n\n核验官方规则、资格、奖励口径及技术可行性，再提出立项建议。\n\n原始来源与证据\nhttps://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/ ↗\n\n官方赛事正文 · 核对日期 2026-12-05 · 明确采用 Agent 与算法；评分约45分钟。须核验具体计算资源、参赛规则、公开 notebook 义务；11月20日阶段奖已过。\n\n调查行动与本地提案\n待核验资格、规则、奖励与时间节点；没有实际授权。\n提案\t状态\n生成调查提案\n相关科研证据 · 候选关联\n暂无已登记的具体关联；不自动推断能力。\nR12 · 事实证据与多节点\n市场状态\nFUTURE_ENTRY_NODE\n奖励类型\nCASH_POOL\n机构地域\nUNKNOWN\n原始日期\t节点\t证据\n2026-11-20T23:59:00Z\t阶段奖（已过）\t原始来源 ↗\n2027-01-04T23:59:00Z\t最长领跑奖节点\t原始来源 ↗\n2027-01-13T23:59:00Z\t报名与合并\t原始来源 ↗\n2027-01-20T23:59:00Z\t最终提交\t原始来源 ↗\n证据级别\t本轮摘述\nOFFICIAL_TEXT\t总奖励150000美元；报名1月13日、终交1月20日；阶段奖11月20日和1月4日。\nhttps://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/ ↗\n候选数据 · 截至 2026-12-05\nR12 / 设计原型 · 无外部操作"
+    },
+    "page_errors": []
+  },
+  "ROI-R12-LOCAL-20": {
+    "kind": "current target probe",
+    "expression": "()=>{go('map');let b=[...document.querySelectorAll('button')].find(x=>x.textContent.trim()==='查看地域待补证 21');b.click();return [filterRows().length===21,[route,filterRows().length]]}",
+    "ok": true,
+    "actual": [
+      "opportunities",
+      21
+    ],
+    "page_errors": []
+  },
+  "ROI-R12-LOCAL-21": {
+    "kind": "current target probe",
+    "expression": "()=>{go('opportunities');quick('当前查询');let s=JSON.stringify(chat[context()]);return [s.includes('当前查询 24 条'),s]}",
+    "ok": true,
+    "actual": "[{\"role\":\"user\",\"text\":\"当前查询\"},{\"role\":\"assistant\",\"text\":\"当前查询 24 条（机会台账；优先级=全部；领域=全部；搜索=无）。O008 Dis-Chem Product Data Enrichment Challenge；O010 Starlight Arena；O020 GenAI for Good · Cities Edition Phase 1；O021 Underwater Vessel Noise Challenge；O002 Huawei ICPC Online Challenge 2；O001 FrontierOR Challenge；O003 Vesuvius Progress Prizes；O022 知乎知学堂 · 复杂表格识别与内容理解；O011 OMNI TOKYO 2027；O015 Fall 2026 FutureEval Bot Tournament；O019 NFL Big Data Bowl 2027；O005 TelcoRetrieve Challenge；O016 Google Quantum AI · Verifiable Quantum Circuit Compilation；O012 Flick AI Film Festival；O009 Squares in Squares；O006 Santa 2026 - The Elf Calculator；O018 Twilio Voice AI Hackathon；O004 AI Agents for RAN Challenge；O013 WSDM Cup 2027 - Agentic Search；O014 WSDM Cup 2027 - Writing Agents for Community Notes；O007 AMD Global Physical AI Behavioral Safety Challenge；O017 国际工程智能大赛 · CAD2BIM；O024 MACHINE AGE · Global AI Building Competition；O023 NIH–NASA QuSAFE Challenge\"}]",
+    "page_errors": []
+  },
+  "ROI-R12-LOCAL-22": {
+    "kind": "current target probe",
+    "expression": "()=>{setMode('demo');let x=document.getElementById('body').innerText;return [x.includes('合成')&&!x.includes('R12 情报增量'),x.slice(0,500)]}",
+    "ok": true,
+    "actual": "DEMO · 合成场景。所有项目、资源、决策和数值均为虚构，禁止与真实候选统计合并。\nDEMO / OPERATIONS\n科研组合 · 经营沙盒\n合成观察 2026-12-12 · 情景 r1\n在研演示项目\n2\n独立虚构对象\n储备机会\n1\nDEMO-P3 · 未立项\n拟议资源峰值\n3 / 2\nDENY\n本地提案\n0\n不具备真实授权\n科研组合 · 工作量与验收\n组合计划\n项目 / 状态\t计划 / 验收\t偏差\t下一步\n虚构科研冲刺项目\nDEMO-P1 · DEMO\n\t30% / 10%\t-20pp\t独立验收 / 预测复核\n虚构组合优化项目\nDEMO-P2 · DEMO\n\t50% / 50%\t0pp\t独立验收 / 预测复核\n容量与决策\n方案比较\n方案\t容量\t其他约束\n当前时段启动\tDENY\t资格 / 预算 / 授权 UNKNOWN → HOLD\n改期至11:00后\tPASS_CAPACITY_ONLY\t仅模拟改期，不启动任务\n替代模型\tUNKNOWN\t资格 / 预算待核验\n行动与回执\n待办\nR08 契约缺口：proposal_id / state 尚未按权威字段映射；required_aut",
+    "page_errors": []
+  },
+  "ROI-R12-LOCAL-23": {
+    "kind": "current target probe",
+    "expression": "()=>{setMode('demo');go('map');let x=document.getElementById('body').innerText;return [!x.includes('全球机构地域抽样')&&!x.includes('查看地域待补证')&&!x.includes('Twilio'),x.slice(0,500)]}",
+    "ok": true,
+    "actual": "DEMO · 合成场景。所有项目、资源、决策和数值均为虚构，禁止与真实候选统计合并。\nDEMO / ISOLATED\n全球地图\n当前演示命名空间不读取候选台账\n数据隔离\n此视图没有演示数据\n返回候选台账查看真实历史候选。\n候选台账\n演示命名空间 · 非实际执行\nR12 / 设计原型 · 无外部操作",
+    "page_errors": []
+  },
+  "ROI-R12-LOCAL-24": {
+    "kind": "not run",
+    "reason": "13个工作视图未列路由和每个渲染断言；不能复原冒烟范围"
+  },
+  "ROI-R12-LOCAL-25": {
+    "kind": "not run",
+    "reason": "原 page_errors=[]；无历史观测区间与原始日志"
+  }
+}

@@ -1,0 +1,574 @@
+{
+  "A7_1440": {
+    "items": [
+      {
+        "txt": "参赛主体资格 资格待确认 未取得指定主体的资",
+        "x": 234,
+        "w": 699,
+        "boxH": 101,
+        "textBottom": 445,
+        "internalSlack": 29,
+        "lineCount": 6,
+        "lines": [
+          "参赛主体资格",
+          "资格待确认",
+          "未取得指定主体的资格裁决",
+          "外部截止候选",
+          "2026-12-22",
+          "10:59:00"
+        ]
+      },
+      {
+        "txt": "日期口径 公告所列结束时间（需核对阶段） 原",
+        "x": 234,
+        "w": 699,
+        "boxH": 82,
+        "textBottom": 545,
+        "internalSlack": 11,
+        "lineCount": 3,
+        "lines": [
+          "日期口径",
+          "公告所列结束时间（需核对阶段）",
+          "原始值：2026-12-22T10:59:00Z"
+        ]
+      },
+      {
+        "txt": "官方 / 登记来源 https://code",
+        "x": 234,
+        "w": 699,
+        "boxH": 82,
+        "textBottom": 627,
+        "internalSlack": 11,
+        "lineCount": 3,
+        "lines": [
+          "官方 / 登记来源",
+          "https://codeforces.com/blog/entry/159049 ↗",
+          "官方索引摘要 · 台账 checked_on 2026-12-04"
+        ]
+      },
+      {
+        "txt": "本轮复核摘述 未在 R12 重新查证；保留历",
+        "x": 234,
+        "w": 699,
+        "boxH": 61,
+        "textBottom": 688,
+        "internalSlack": 11,
+        "lineCount": 2,
+        "lines": [
+          "本轮复核摘述",
+          "未在 R12 重新查证；保留历史种子。"
+        ]
+      },
+      {
+        "txt": "外部事件节点 公告所列结束时间（需核对阶段）",
+        "x": 234,
+        "w": 699,
+        "boxH": 116,
+        "textBottom": 798,
+        "internalSlack": 18,
+        "lineCount": 4,
+        "lines": [
+          "外部事件节点",
+          "公告所列结束时间（需核对阶段）",
+          "2026-12-22T10:59:00Z · UTC（Z）",
+          "节点来源 ↗"
+        ]
+      }
+    ],
+    "urlLines": null,
+    "dateLines": null,
+    "colXs": [
+      234
+    ],
+    "cardSlack": 54,
+    "internalSlackTotal": 80,
+    "internalSlackCol0": 80,
+    "innerCols": "none"
+  },
+  "A7_1024": {
+    "items": [
+      {
+        "txt": "参赛主体资格 资格待确认 未取得指定主体的资",
+        "x": 112,
+        "w": 519,
+        "boxH": 101,
+        "textBottom": 445,
+        "internalSlack": 29,
+        "lineCount": 6,
+        "lines": [
+          "参赛主体资格",
+          "资格待确认",
+          "未取得指定主体的资格裁决",
+          "外部截止候选",
+          "2026-12-22",
+          "10:59:00"
+        ]
+      },
+      {
+        "txt": "日期口径 公告所列结束时间（需核对阶段） 原",
+        "x": 112,
+        "w": 519,
+        "boxH": 82,
+        "textBottom": 545,
+        "internalSlack": 11,
+        "lineCount": 3,
+        "lines": [
+          "日期口径",
+          "公告所列结束时间（需核对阶段）",
+          "原始值：2026-12-22T10:59:00Z"
+        ]
+      },
+      {
+        "txt": "官方 / 登记来源 https://code",
+        "x": 112,
+        "w": 519,
+        "boxH": 82,
+        "textBottom": 627,
+        "internalSlack": 11,
+        "lineCount": 3,
+        "lines": [
+          "官方 / 登记来源",
+          "https://codeforces.com/blog/entry/159049 ↗",
+          "官方索引摘要 · 台账 checked_on 2026-12-04"
+        ]
+      },
+      {
+        "txt": "本轮复核摘述 未在 R12 重新查证；保留历",
+        "x": 112,
+        "w": 519,
+        "boxH": 61,
+        "textBottom": 688,
+        "internalSlack": 11,
+        "lineCount": 2,
+        "lines": [
+          "本轮复核摘述",
+          "未在 R12 重新查证；保留历史种子。"
+        ]
+      },
+      {
+        "txt": "外部事件节点 公告所列结束时间（需核对阶段）",
+        "x": 112,
+        "w": 519,
+        "boxH": 116,
+        "textBottom": 798,
+        "internalSlack": 18,
+        "lineCount": 4,
+        "lines": [
+          "外部事件节点",
+          "公告所列结束时间（需核对阶段）",
+          "2026-12-22T10:59:00Z · UTC（Z）",
+          "节点来源 ↗"
+        ]
+      }
+    ],
+    "urlLines": null,
+    "dateLines": null,
+    "colXs": [
+      112
+    ],
+    "cardSlack": 54,
+    "internalSlackTotal": 80,
+    "internalSlackCol0": 80,
+    "innerCols": "none"
+  },
+  "A16_1440": {
+    "items": [
+      {
+        "txt": "参赛主体资格 资格待确认 未取得指定主体的资",
+        "x": 232,
+        "w": 343,
+        "boxH": 82,
+        "textBottom": 398,
+        "internalSlack": 17,
+        "lineCount": 3,
+        "lines": [
+          "参赛主体资格",
+          "资格待确认",
+          "未取得指定主体的资格裁决"
+        ]
+      },
+      {
+        "txt": "外部截止候选 2026-12-22 10:5",
+        "x": 232,
+        "w": 343,
+        "boxH": 101,
+        "textBottom": 487,
+        "internalSlack": 29,
+        "lineCount": 3,
+        "lines": [
+          "外部截止候选",
+          "2026-12-22",
+          "10:59:00"
+        ]
+      },
+      {
+        "txt": "日期口径 公告所列结束时间（需核对阶段） 原",
+        "x": 232,
+        "w": 343,
+        "boxH": 116,
+        "textBottom": 587,
+        "internalSlack": 44,
+        "lineCount": 3,
+        "lines": [
+          "日期口径",
+          "公告所列结束时间（需核对阶段）",
+          "原始值：2026-12-22T10:59:00Z"
+        ]
+      },
+      {
+        "txt": "官方 / 登记来源 https://code",
+        "x": 591,
+        "w": 343,
+        "boxH": 82,
+        "textBottom": 404,
+        "internalSlack": 11,
+        "lineCount": 3,
+        "lines": [
+          "官方 / 登记来源",
+          "https://codeforces.com/blog/entry/159049 ↗",
+          "官方索引摘要 · 台账核验日期 2026-12-04"
+        ]
+      },
+      {
+        "txt": "本轮复核摘述 本轮未重新查证；保留历史种子。",
+        "x": 591,
+        "w": 343,
+        "boxH": 101,
+        "textBottom": 465,
+        "internalSlack": 50,
+        "lineCount": 2,
+        "lines": [
+          "本轮复核摘述",
+          "本轮未重新查证；保留历史种子。"
+        ]
+      },
+      {
+        "txt": "外部事件节点 公告所列结束时间（需核对阶段）",
+        "x": 591,
+        "w": 343,
+        "boxH": 116,
+        "textBottom": 613,
+        "internalSlack": 18,
+        "lineCount": 4,
+        "lines": [
+          "外部事件节点",
+          "公告所列结束时间（需核对阶段）",
+          "2026-12-22T10:59:00Z · UTC（Z）",
+          "节点来源 ↗"
+        ]
+      }
+    ],
+    "urlLines": null,
+    "dateLines": null,
+    "colXs": [
+      232,
+      591
+    ],
+    "cardSlack": 124,
+    "internalSlackTotal": 169,
+    "internalSlackCol0": 90,
+    "innerCols": "342.781px 342.797px"
+  },
+  "A16_1024": {
+    "items": [
+      {
+        "txt": "参赛主体资格 资格待确认 未取得指定主体的资",
+        "x": 110,
+        "w": 253,
+        "boxH": 103,
+        "textBottom": 398,
+        "internalSlack": 37,
+        "lineCount": 3,
+        "lines": [
+          "参赛主体资格",
+          "资格待确认",
+          "未取得指定主体的资格裁决"
+        ]
+      },
+      {
+        "txt": "外部截止候选 2026-12-22 10:5",
+        "x": 110,
+        "w": 253,
+        "boxH": 101,
+        "textBottom": 507,
+        "internalSlack": 29,
+        "lineCount": 3,
+        "lines": [
+          "外部截止候选",
+          "2026-12-22",
+          "10:59:00"
+        ]
+      },
+      {
+        "txt": "日期口径 公告所列结束时间（需核对阶段） 原",
+        "x": 110,
+        "w": 253,
+        "boxH": 116,
+        "textBottom": 607,
+        "internalSlack": 44,
+        "lineCount": 3,
+        "lines": [
+          "日期口径",
+          "公告所列结束时间（需核对阶段）",
+          "原始值：2026-12-22T10:59:00Z"
+        ]
+      },
+      {
+        "txt": "官方 / 登记来源 https://code",
+        "x": 379,
+        "w": 253,
+        "boxH": 103,
+        "textBottom": 424,
+        "internalSlack": 11,
+        "lineCount": 4,
+        "lines": [
+          "官方 / 登记来源",
+          "https://codeforces.com/blog/entry/159",
+          "049 ↗",
+          "官方索引摘要 · 台账核验日期 2026-12-04"
+        ]
+      },
+      {
+        "txt": "本轮复核摘述 本轮未重新查证；保留历史种子。",
+        "x": 379,
+        "w": 253,
+        "boxH": 101,
+        "textBottom": 485,
+        "internalSlack": 50,
+        "lineCount": 2,
+        "lines": [
+          "本轮复核摘述",
+          "本轮未重新查证；保留历史种子。"
+        ]
+      },
+      {
+        "txt": "外部事件节点 公告所列结束时间（需核对阶段）",
+        "x": 379,
+        "w": 253,
+        "boxH": 116,
+        "textBottom": 634,
+        "internalSlack": 18,
+        "lineCount": 4,
+        "lines": [
+          "外部事件节点",
+          "公告所列结束时间（需核对阶段）",
+          "2026-12-22T10:59:00Z · UTC（Z）",
+          "节点来源 ↗"
+        ]
+      }
+    ],
+    "urlLines": null,
+    "dateLines": null,
+    "colXs": [
+      110,
+      379
+    ],
+    "cardSlack": 124,
+    "internalSlackTotal": 189,
+    "internalSlackCol0": 110,
+    "innerCols": "252.578px 252.594px"
+  },
+  "A17_1440": {
+    "items": [
+      {
+        "txt": "参赛主体资格 资格待确认 未取得指定主体的资",
+        "x": 232,
+        "w": 463,
+        "boxH": 119,
+        "textBottom": 398,
+        "internalSlack": 54,
+        "lineCount": 3,
+        "lines": [
+          "参赛主体资格",
+          "资格待确认",
+          "未取得指定主体的资格裁决"
+        ]
+      },
+      {
+        "txt": "外部截止候选 2026-12-22 10:5",
+        "x": 232,
+        "w": 463,
+        "boxH": 101,
+        "textBottom": 524,
+        "internalSlack": 29,
+        "lineCount": 3,
+        "lines": [
+          "外部截止候选",
+          "2026-12-22",
+          "10:59:00"
+        ]
+      },
+      {
+        "txt": "日期口径 公告所列结束时间（需核对阶段） 原",
+        "x": 232,
+        "w": 463,
+        "boxH": 116,
+        "textBottom": 624,
+        "internalSlack": 44,
+        "lineCount": 3,
+        "lines": [
+          "日期口径",
+          "公告所列结束时间（需核对阶段）",
+          "原始值：2026-12-22T10:59:00Z"
+        ]
+      },
+      {
+        "txt": "官方 / 登记来源 https://code",
+        "x": 711,
+        "w": 223,
+        "boxH": 119,
+        "textBottom": 441,
+        "internalSlack": 11,
+        "lineCount": 5,
+        "lines": [
+          "官方 / 登记来源",
+          "https://codeforces.com/blog/entry",
+          "/159049 ↗",
+          "官方索引摘要 · 台账核验日期 2026-12-",
+          "04"
+        ]
+      },
+      {
+        "txt": "本轮复核摘述 本轮未重新查证；保留历史种子。",
+        "x": 711,
+        "w": 223,
+        "boxH": 101,
+        "textBottom": 502,
+        "internalSlack": 50,
+        "lineCount": 2,
+        "lines": [
+          "本轮复核摘述",
+          "本轮未重新查证；保留历史种子。"
+        ]
+      },
+      {
+        "txt": "外部事件节点 公告所列结束时间（需核对阶段）",
+        "x": 711,
+        "w": 223,
+        "boxH": 116,
+        "textBottom": 650,
+        "internalSlack": 18,
+        "lineCount": 4,
+        "lines": [
+          "外部事件节点",
+          "公告所列结束时间（需核对阶段）",
+          "2026-12-22T10:59:00Z · UTC（Z）",
+          "节点来源 ↗"
+        ]
+      }
+    ],
+    "urlLines": null,
+    "dateLines": null,
+    "colXs": [
+      232,
+      711
+    ],
+    "cardSlack": 87,
+    "internalSlackTotal": 206,
+    "internalSlackCol0": 127,
+    "innerCols": "462.75px 222.812px"
+  },
+  "A17_1024": {
+    "items": [
+      {
+        "txt": "参赛主体资格 资格待确认 未取得指定主体的资",
+        "x": 110,
+        "w": 341,
+        "boxH": 119,
+        "textBottom": 398,
+        "internalSlack": 54,
+        "lineCount": 3,
+        "lines": [
+          "参赛主体资格",
+          "资格待确认",
+          "未取得指定主体的资格裁决"
+        ]
+      },
+      {
+        "txt": "外部截止候选 2026-12-22 10:5",
+        "x": 110,
+        "w": 341,
+        "boxH": 101,
+        "textBottom": 524,
+        "internalSlack": 29,
+        "lineCount": 3,
+        "lines": [
+          "外部截止候选",
+          "2026-12-22",
+          "10:59:00"
+        ]
+      },
+      {
+        "txt": "日期口径 公告所列结束时间（需核对阶段） 原",
+        "x": 110,
+        "w": 341,
+        "boxH": 152,
+        "textBottom": 624,
+        "internalSlack": 80,
+        "lineCount": 3,
+        "lines": [
+          "日期口径",
+          "公告所列结束时间（需核对阶段）",
+          "原始值：2026-12-22T10:59:00Z"
+        ]
+      },
+      {
+        "txt": "官方 / 登记来源 https://code",
+        "x": 467,
+        "w": 164,
+        "boxH": 119,
+        "textBottom": 441,
+        "internalSlack": 11,
+        "lineCount": 5,
+        "lines": [
+          "官方 / 登记来源",
+          "https://codeforces.com/b",
+          "log/entry/159049 ↗",
+          "官方索引摘要 · 台账核验日期 ",
+          "2026-12-04"
+        ]
+      },
+      {
+        "txt": "本轮复核摘述 本轮未重新查证；保留历史种子。",
+        "x": 467,
+        "w": 164,
+        "boxH": 101,
+        "textBottom": 522,
+        "internalSlack": 30,
+        "lineCount": 3,
+        "lines": [
+          "本轮复核摘述",
+          "本轮未重新查证；保留历",
+          "史种子。"
+        ]
+      },
+      {
+        "txt": "外部事件节点 公告所列结束时间（需核对阶段）",
+        "x": 467,
+        "w": 164,
+        "boxH": 152,
+        "textBottom": 687,
+        "internalSlack": 18,
+        "lineCount": 6,
+        "lines": [
+          "外部事件节点",
+          "公告所列结束时间（需核",
+          "对阶段）",
+          "2026-12-22T10:59:00Z · ",
+          "UTC（Z）",
+          "节点来源 ↗"
+        ]
+      }
+    ],
+    "urlLines": null,
+    "dateLines": null,
+    "colXs": [
+      110,
+      467
+    ],
+    "cardSlack": 71,
+    "internalSlackTotal": 222,
+    "internalSlackCol0": 163,
+    "innerCols": "340.984px 164.188px"
+  }
+}

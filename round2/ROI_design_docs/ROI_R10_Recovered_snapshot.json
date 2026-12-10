@@ -1,0 +1,63 @@
+{
+  "provenance": "EXTRACTED_FROM_R08_HTML_NOT_ORIGINAL_FILE",
+  "source_sha256": "8bd2447934e44b7fc0acfa1519156a2715c8d4be5d60ba84ba21ffc338c3d05f",
+  "payload": {
+    "schema_version": "0.1",
+    "data_classification": "HISTORICAL_CANDIDATE_REGISTRY_NOT_LIVE",
+    "as_of": "2026-12-04",
+    "source_artifacts": {
+      "ROI_Opportunity_Seed_v0.1.json": "7b886c604cf1b972b848c7e06ca95f1de7d236de9b3d472cb048db57d1bc1585",
+      "ROI_Source_Registry_v0.1.csv": "7e3f350b3c1d24da8aed4050fb2fe8c10a910b60398240e318db0cbc4bf4ebd6"
+    },
+    "values": {
+      "ROI-K01-02": 15,
+      "ROI-K02-01": 35,
+      "ROI-K02-03": {
+        "DIRECT": 21,
+        "REFERENCE": 13,
+        "DIRECT_SECONDARY": 1
+      },
+      "ROI-K03-01": {
+        "UNKNOWN": 15
+      },
+      "ROI-K03-02": {
+        "重点": 2,
+        "储备": 1,
+        "观察": 10,
+        "快速筛查": 1,
+        "待核验": 1
+      }
+    },
+    "data_quality": {
+      "collection_status": {
+        "NOT_RUN": 35
+      },
+      "proposed_priority": {
+        "P1": 16,
+        "P2": 19
+      },
+      "non_null_counts": {
+        "project_id": 0,
+        "team_id": 0,
+        "actual_progress": 0,
+        "actual_cost": 0,
+        "actual_receipt": 0,
+        "organizer_country": 0,
+        "event_location": 2
+      }
+    },
+    "unavailable_metrics": {
+      "ROI-K01-05": "混合奖励口径、币种、共享池及待核验证据",
+      "ROI-K02-02": "没有已运行的渠道监测与批准监测窗口",
+      "ROI-K07-01": "无实际结算账本接入",
+      "ROI-K07-03": "无实际完整成本账本接入",
+      "ROI-K07-05": "实收与成本缺失"
+    },
+    "limitations": [
+      "候选记录数并非全球机会数或已核验去重机会数",
+      "没有重新核验外部赛事当前状态",
+      "资格UNKNOWN为种子字段，不是经主体绑定的资格裁决",
+      "零非空字段计数不是业务实际值为零"
+    ]
+  }
+}

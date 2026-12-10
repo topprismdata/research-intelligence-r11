@@ -1,0 +1,105 @@
+{
+  "schema_version": "0.1",
+  "data_classification": "SYNTHETIC_DEMO_ONLY",
+  "scope": "合成未来场景，非任何真实赛事、实际项目或授权；禁止混入经营统计",
+  "demo_as_of_date": "2026-12-12",
+  "date_precision": "calendar_date",
+  "project": {
+    "id": "DEMO-P1",
+    "name": "虚构科研冲刺项目",
+    "baseline_id": "DEMO-B0",
+    "coverage_assumption": "里程碑验收记录在此合成场景完整",
+    "external_deadline_date": "2026-12-22",
+    "external_deadline_precision": "date_only",
+    "milestones": [
+      {
+        "id": "DEMO-M1",
+        "name": "规则核验",
+        "weight": 10,
+        "baseline_due": "2026-12-06",
+        "accepted_at": "2026-12-06",
+        "delivered_at": "2026-12-06",
+        "effective_acceptance": true,
+        "forecast_finish": null,
+        "actual_variance_calendar_days": 0,
+        "forecast_variance_calendar_days": null
+      },
+      {
+        "id": "DEMO-M2",
+        "name": "基线工件及验收",
+        "weight": 20,
+        "baseline_due": "2026-12-10",
+        "accepted_at": null,
+        "delivered_at": "2026-12-11",
+        "effective_acceptance": false,
+        "forecast_finish": "2026-12-14",
+        "actual_variance_calendar_days": null,
+        "forecast_variance_calendar_days": 4
+      },
+      {
+        "id": "DEMO-M3",
+        "name": "探索实验报告",
+        "weight": 40,
+        "baseline_due": "2026-12-16",
+        "accepted_at": null,
+        "delivered_at": null,
+        "effective_acceptance": false,
+        "forecast_finish": "2026-12-19",
+        "actual_variance_calendar_days": null,
+        "forecast_variance_calendar_days": 3
+      },
+      {
+        "id": "DEMO-M4",
+        "name": "独立复核及交付准备",
+        "weight": 30,
+        "baseline_due": "2026-12-20",
+        "accepted_at": null,
+        "delivered_at": null,
+        "effective_acceptance": false,
+        "forecast_finish": "2026-12-21",
+        "actual_variance_calendar_days": null,
+        "forecast_variance_calendar_days": 1
+      }
+    ],
+    "actual_cost": null,
+    "scientific_score": null,
+    "actual_receipt": null
+  },
+  "derived_demo_metrics": {
+    "planned_due_pct": 30.0,
+    "accepted_pct": 10.0,
+    "gap_percentage_points": -20.0,
+    "final_forecast_variance_calendar_days": 1,
+    "deadline_buffer_calendar_days": 1,
+    "precise_hour_buffer": null
+  },
+  "real_candidate_refs": [
+    {
+      "opportunity_id": "O001",
+      "name": "FrontierOR Challenge",
+      "priority_proposed": "重点",
+      "eligibility": "UNKNOWN",
+      "project_id": null,
+      "team_id": null,
+      "actual_progress": null
+    },
+    {
+      "opportunity_id": "O002",
+      "name": "Huawei ICPC Online Challenge 2",
+      "priority_proposed": "重点",
+      "eligibility": "UNKNOWN",
+      "project_id": null,
+      "team_id": null,
+      "actual_progress": null
+    },
+    {
+      "opportunity_id": "O003",
+      "name": "Vesuvius Progress Prizes",
+      "priority_proposed": "储备",
+      "eligibility": "UNKNOWN",
+      "project_id": null,
+      "team_id": null,
+      "actual_progress": null
+    }
+  ]
+}

@@ -1,0 +1,1229 @@
+{
+ "A7_reference@1440": {
+  "dom": {
+   "contentBottom": 815,
+   "mainRect": [
+    216,
+    305,
+    951,
+    831
+   ],
+   "railRect": [
+    951,
+    305,
+    1414,
+    831
+   ],
+   "gridRect": [
+    216,
+    303,
+    1414,
+    832
+   ],
+   "mainH": 526,
+   "railH": 526,
+   "band": 17,
+   "slack": 16,
+   "gridBg": "rgb(255, 255, 255)",
+   "gridBorderBottom": "1px",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "mainBorderBottom": "0px",
+   "mainAlignSelf": "auto",
+   "railBg": "rgb(248, 250, 251)",
+   "railBorderBottom": "0px",
+   "railBorderLeft": "1px",
+   "columns": "735.125px 462.875px"
+  },
+  "two_column": true,
+  "bandMid": 823,
+  "mainMidX": 583,
+  "gutterX": 210,
+  "main_run": [
+   216,
+   950,
+   [
+    255,
+    255,
+    255
+   ]
+  ],
+  "rule_run": [
+   951,
+   951,
+   [
+    216,
+    225,
+    229
+   ]
+  ],
+  "leftover_rgb": [
+   255,
+   255,
+   255
+  ],
+  "page_rgb": [
+   245,
+   247,
+   248
+  ],
+  "rail_rgb": [
+   248,
+   250,
+   251
+  ],
+  "runs_at_band_mid": [
+   [
+    0,
+    189,
+    [
+     19,
+     45,
+     59
+    ]
+   ],
+   [
+    190,
+    215,
+    [
+     245,
+     247,
+     248
+    ]
+   ],
+   [
+    216,
+    950,
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   [
+    952,
+    1413,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    1414,
+    1439,
+    [
+     245,
+     247,
+     248
+    ]
+   ]
+  ],
+  "leftover_is_white": true,
+  "leftover_equals_page": false,
+  "leftover_comparison_meaningful": true
+ },
+ "A7_reference@1024": {
+  "dom": {
+   "contentBottom": 703,
+   "mainRect": [
+    94,
+    193,
+    649,
+    719
+   ],
+   "railRect": [
+    649,
+    193,
+    998,
+    719
+   ],
+   "gridRect": [
+    94,
+    191,
+    998,
+    720
+   ],
+   "mainH": 526,
+   "railH": 526,
+   "band": 17,
+   "slack": 16,
+   "gridBg": "rgb(255, 255, 255)",
+   "gridBorderBottom": "1px",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "mainBorderBottom": "0px",
+   "mainAlignSelf": "auto",
+   "railBg": "rgb(248, 250, 251)",
+   "railBorderBottom": "0px",
+   "railBorderLeft": "1px",
+   "columns": "554.719px 349.281px"
+  },
+  "two_column": true,
+  "bandMid": 711,
+  "mainMidX": 371,
+  "gutterX": 88,
+  "main_run": [
+   94,
+   648,
+   [
+    255,
+    255,
+    255
+   ]
+  ],
+  "rule_run": [
+   649,
+   649,
+   [
+    216,
+    225,
+    229
+   ]
+  ],
+  "leftover_rgb": [
+   255,
+   255,
+   255
+  ],
+  "page_rgb": [
+   245,
+   247,
+   248
+  ],
+  "rail_rgb": [
+   248,
+   250,
+   251
+  ],
+  "runs_at_band_mid": [
+   [
+    0,
+    67,
+    [
+     19,
+     45,
+     59
+    ]
+   ],
+   [
+    68,
+    93,
+    [
+     245,
+     247,
+     248
+    ]
+   ],
+   [
+    94,
+    648,
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   [
+    650,
+    997,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    998,
+    1023,
+    [
+     245,
+     247,
+     248
+    ]
+   ]
+  ],
+  "leftover_is_white": true,
+  "leftover_equals_page": false,
+  "leftover_comparison_meaningful": true
+ },
+ "A7_reference@390": {
+  "dom": {
+   "contentBottom": 506,
+   "mainRect": [
+    12,
+    -24,
+    378,
+    516
+   ],
+   "railRect": [
+    12,
+    516,
+    378,
+    941
+   ],
+   "gridRect": [
+    12,
+    -26,
+    378,
+    942
+   ],
+   "mainH": 541,
+   "railH": 425,
+   "band": 436,
+   "slack": 10,
+   "gridBg": "rgb(255, 255, 255)",
+   "gridBorderBottom": "1px",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "mainBorderBottom": "0px",
+   "mainAlignSelf": "auto",
+   "railBg": "rgb(248, 250, 251)",
+   "railBorderBottom": "0px",
+   "railBorderLeft": "0px",
+   "columns": "366px"
+  },
+  "two_column": false,
+  "bandMid": 724,
+  "mainMidX": 195,
+  "gutterX": 6,
+  "main_run": [
+   195,
+   195,
+   [
+    236,
+    240,
+    242
+   ]
+  ],
+  "rule_run": [
+   12,
+   24,
+   [
+    248,
+    250,
+    251
+   ]
+  ],
+  "leftover_rgb": [
+   236,
+   240,
+   242
+  ],
+  "page_rgb": [
+   245,
+   247,
+   248
+  ],
+  "rail_rgb": [
+   248,
+   250,
+   251
+  ],
+  "runs_at_band_mid": [
+   [
+    0,
+    11,
+    [
+     245,
+     247,
+     248
+    ]
+   ],
+   [
+    12,
+    24,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    26,
+    28,
+    [
+     216,
+     222,
+     225
+    ]
+   ],
+   [
+    37,
+    46,
+    [
+     186,
+     195,
+     201
+    ]
+   ],
+   [
+    48,
+    51,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    57,
+    59,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    74,
+    76,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    79,
+    81,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    93,
+    96,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    108,
+    120,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    138,
+    142,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    144,
+    146,
+    [
+     174,
+     184,
+     191
+    ]
+   ],
+   [
+    149,
+    152,
+    [
+     174,
+     184,
+     191
+    ]
+   ],
+   [
+    167,
+    170,
+    [
+     232,
+     236,
+     238
+    ]
+   ],
+   [
+    202,
+    377,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    378,
+    389,
+    [
+     245,
+     247,
+     248
+    ]
+   ]
+  ],
+  "leftover_is_white": false,
+  "leftover_equals_page": false,
+  "leftover_comparison_meaningful": false,
+  "note": "single column at this viewport: the band row lies inside the rail, so leftover_rgb samples the rail tint - there is no left/right leftover band here"
+ },
+ "A16_parent@1440": {
+  "dom": {
+   "contentBottom": 631,
+   "mainRect": [
+    214,
+    275,
+    952,
+    727
+   ],
+   "railRect": [
+    952,
+    275,
+    1416,
+    727
+   ],
+   "gridRect": [
+    214,
+    273,
+    1416,
+    728
+   ],
+   "mainH": 453,
+   "railH": 453,
+   "band": 97,
+   "slack": 96,
+   "gridBg": "rgb(255, 255, 255)",
+   "gridBorderBottom": "1px",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "mainBorderBottom": "0px",
+   "mainAlignSelf": "auto",
+   "railBg": "rgb(248, 250, 251)",
+   "railBorderBottom": "0px",
+   "railBorderLeft": "1px",
+   "columns": "737.578px 464.422px"
+  },
+  "two_column": true,
+  "bandMid": 679,
+  "mainMidX": 583,
+  "gutterX": 208,
+  "main_run": [
+   214,
+   951,
+   [
+    255,
+    255,
+    255
+   ]
+  ],
+  "rule_run": [
+   952,
+   952,
+   [
+    216,
+    225,
+    229
+   ]
+  ],
+  "leftover_rgb": [
+   255,
+   255,
+   255
+  ],
+  "page_rgb": [
+   245,
+   247,
+   248
+  ],
+  "rail_rgb": [
+   248,
+   250,
+   251
+  ],
+  "runs_at_band_mid": [
+   [
+    0,
+    189,
+    [
+     19,
+     45,
+     59
+    ]
+   ],
+   [
+    190,
+    213,
+    [
+     245,
+     247,
+     248
+    ]
+   ],
+   [
+    214,
+    951,
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   [
+    953,
+    970,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    972,
+    1114,
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   [
+    1116,
+    1415,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    1416,
+    1439,
+    [
+     245,
+     247,
+     248
+    ]
+   ]
+  ],
+  "leftover_is_white": true,
+  "leftover_equals_page": false,
+  "leftover_comparison_meaningful": true
+ },
+ "A16_parent@1024": {
+  "dom": {
+   "contentBottom": 651,
+   "mainRect": [
+    92,
+    275,
+    649,
+    747
+   ],
+   "railRect": [
+    649,
+    275,
+    1000,
+    747
+   ],
+   "gridRect": [
+    92,
+    273,
+    1000,
+    748
+   ],
+   "mainH": 473,
+   "railH": 473,
+   "band": 97,
+   "slack": 96,
+   "gridBg": "rgb(255, 255, 255)",
+   "gridBorderBottom": "1px",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "mainBorderBottom": "0px",
+   "mainAlignSelf": "auto",
+   "railBg": "rgb(248, 250, 251)",
+   "railBorderBottom": "0px",
+   "railBorderLeft": "1px",
+   "columns": "557.172px 350.828px"
+  },
+  "two_column": true,
+  "bandMid": 699,
+  "mainMidX": 370,
+  "gutterX": 86,
+  "main_run": [
+   92,
+   648,
+   [
+    255,
+    255,
+    255
+   ]
+  ],
+  "rule_run": [
+   649,
+   649,
+   [
+    216,
+    225,
+    229
+   ]
+  ],
+  "leftover_rgb": [
+   255,
+   255,
+   255
+  ],
+  "page_rgb": [
+   245,
+   247,
+   248
+  ],
+  "rail_rgb": [
+   248,
+   250,
+   251
+  ],
+  "runs_at_band_mid": [
+   [
+    0,
+    67,
+    [
+     19,
+     45,
+     59
+    ]
+   ],
+   [
+    68,
+    91,
+    [
+     245,
+     247,
+     248
+    ]
+   ],
+   [
+    92,
+    648,
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   [
+    650,
+    667,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    669,
+    812,
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   [
+    814,
+    999,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    1000,
+    1023,
+    [
+     245,
+     247,
+     248
+    ]
+   ]
+  ],
+  "leftover_is_white": true,
+  "leftover_equals_page": false,
+  "leftover_comparison_meaningful": true
+ },
+ "A16_parent@390": {
+  "dom": {
+   "contentBottom": 496,
+   "mainRect": [
+    24,
+    -55,
+    366,
+    506
+   ],
+   "railRect": [
+    24,
+    506,
+    366,
+    950
+   ],
+   "gridRect": [
+    24,
+    -57,
+    366,
+    951
+   ],
+   "mainH": 561,
+   "railH": 445,
+   "band": 456,
+   "slack": 10,
+   "gridBg": "rgb(255, 255, 255)",
+   "gridBorderBottom": "1px",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "mainBorderBottom": "0px",
+   "mainAlignSelf": "auto",
+   "railBg": "rgb(248, 250, 251)",
+   "railBorderBottom": "0px",
+   "railBorderLeft": "0px",
+   "columns": "342px"
+  },
+  "two_column": false,
+  "bandMid": 724,
+  "mainMidX": 195,
+  "gutterX": 18,
+  "main_run": [
+   24,
+   365,
+   [
+    248,
+    250,
+    251
+   ]
+  ],
+  "rule_run": [
+   24,
+   365,
+   [
+    248,
+    250,
+    251
+   ]
+  ],
+  "leftover_rgb": [
+   248,
+   250,
+   251
+  ],
+  "page_rgb": [
+   245,
+   247,
+   248
+  ],
+  "rail_rgb": [
+   248,
+   250,
+   251
+  ],
+  "runs_at_band_mid": [
+   [
+    0,
+    23,
+    [
+     245,
+     247,
+     248
+    ]
+   ],
+   [
+    24,
+    365,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    366,
+    389,
+    [
+     245,
+     247,
+     248
+    ]
+   ]
+  ],
+  "leftover_is_white": false,
+  "leftover_equals_page": true,
+  "leftover_comparison_meaningful": false,
+  "note": "single column at this viewport: the band row lies inside the rail, so leftover_rgb samples the rail tint - there is no left/right leftover band here"
+ },
+ "A18_candidate@1440": {
+  "dom": {
+   "contentBottom": 631,
+   "mainRect": [
+    214,
+    275,
+    952,
+    648
+   ],
+   "railRect": [
+    952,
+    275,
+    1416,
+    728
+   ],
+   "gridRect": [
+    214,
+    273,
+    1416,
+    728
+   ],
+   "mainH": 373,
+   "railH": 454,
+   "band": 97,
+   "slack": 17,
+   "gridBg": "rgba(0, 0, 0, 0)",
+   "gridBorderBottom": "0px",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "mainBorderBottom": "1px",
+   "mainAlignSelf": "start",
+   "railBg": "rgb(248, 250, 251)",
+   "railBorderBottom": "1px",
+   "railBorderLeft": "1px",
+   "columns": "737.578px 464.422px"
+  },
+  "two_column": true,
+  "bandMid": 679,
+  "mainMidX": 583,
+  "gutterX": 208,
+  "main_run": [
+   190,
+   951,
+   [
+    245,
+    247,
+    248
+   ]
+  ],
+  "rule_run": [
+   952,
+   952,
+   [
+    216,
+    225,
+    229
+   ]
+  ],
+  "leftover_rgb": [
+   245,
+   247,
+   248
+  ],
+  "page_rgb": [
+   245,
+   247,
+   248
+  ],
+  "rail_rgb": [
+   248,
+   250,
+   251
+  ],
+  "runs_at_band_mid": [
+   [
+    0,
+    189,
+    [
+     19,
+     45,
+     59
+    ]
+   ],
+   [
+    190,
+    951,
+    [
+     245,
+     247,
+     248
+    ]
+   ],
+   [
+    953,
+    970,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    972,
+    1114,
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   [
+    1116,
+    1415,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    1416,
+    1439,
+    [
+     245,
+     247,
+     248
+    ]
+   ]
+  ],
+  "leftover_is_white": false,
+  "leftover_equals_page": true,
+  "leftover_comparison_meaningful": true
+ },
+ "A18_candidate@1024": {
+  "dom": {
+   "contentBottom": 651,
+   "mainRect": [
+    92,
+    275,
+    649,
+    668
+   ],
+   "railRect": [
+    649,
+    275,
+    1000,
+    748
+   ],
+   "gridRect": [
+    92,
+    273,
+    1000,
+    748
+   ],
+   "mainH": 394,
+   "railH": 474,
+   "band": 97,
+   "slack": 17,
+   "gridBg": "rgba(0, 0, 0, 0)",
+   "gridBorderBottom": "0px",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "mainBorderBottom": "1px",
+   "mainAlignSelf": "start",
+   "railBg": "rgb(248, 250, 251)",
+   "railBorderBottom": "1px",
+   "railBorderLeft": "1px",
+   "columns": "557.172px 350.828px"
+  },
+  "two_column": true,
+  "bandMid": 699,
+  "mainMidX": 370,
+  "gutterX": 86,
+  "main_run": [
+   68,
+   648,
+   [
+    245,
+    247,
+    248
+   ]
+  ],
+  "rule_run": [
+   649,
+   649,
+   [
+    216,
+    225,
+    229
+   ]
+  ],
+  "leftover_rgb": [
+   245,
+   247,
+   248
+  ],
+  "page_rgb": [
+   245,
+   247,
+   248
+  ],
+  "rail_rgb": [
+   248,
+   250,
+   251
+  ],
+  "runs_at_band_mid": [
+   [
+    0,
+    67,
+    [
+     19,
+     45,
+     59
+    ]
+   ],
+   [
+    68,
+    648,
+    [
+     245,
+     247,
+     248
+    ]
+   ],
+   [
+    650,
+    667,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    669,
+    812,
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   [
+    814,
+    999,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    1000,
+    1023,
+    [
+     245,
+     247,
+     248
+    ]
+   ]
+  ],
+  "leftover_is_white": false,
+  "leftover_equals_page": true,
+  "leftover_comparison_meaningful": true
+ },
+ "A18_candidate@390": {
+  "dom": {
+   "contentBottom": 496,
+   "mainRect": [
+    24,
+    -55,
+    366,
+    506
+   ],
+   "railRect": [
+    24,
+    506,
+    366,
+    950
+   ],
+   "gridRect": [
+    24,
+    -57,
+    366,
+    951
+   ],
+   "mainH": 561,
+   "railH": 445,
+   "band": 456,
+   "slack": 10,
+   "gridBg": "rgb(255, 255, 255)",
+   "gridBorderBottom": "1px",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "mainBorderBottom": "0px",
+   "mainAlignSelf": "auto",
+   "railBg": "rgb(248, 250, 251)",
+   "railBorderBottom": "0px",
+   "railBorderLeft": "0px",
+   "columns": "342px"
+  },
+  "two_column": false,
+  "bandMid": 724,
+  "mainMidX": 195,
+  "gutterX": 18,
+  "main_run": [
+   24,
+   365,
+   [
+    248,
+    250,
+    251
+   ]
+  ],
+  "rule_run": [
+   24,
+   365,
+   [
+    248,
+    250,
+    251
+   ]
+  ],
+  "leftover_rgb": [
+   248,
+   250,
+   251
+  ],
+  "page_rgb": [
+   245,
+   247,
+   248
+  ],
+  "rail_rgb": [
+   248,
+   250,
+   251
+  ],
+  "runs_at_band_mid": [
+   [
+    0,
+    23,
+    [
+     245,
+     247,
+     248
+    ]
+   ],
+   [
+    24,
+    365,
+    [
+     248,
+     250,
+     251
+    ]
+   ],
+   [
+    366,
+    389,
+    [
+     245,
+     247,
+     248
+    ]
+   ]
+  ],
+  "leftover_is_white": false,
+  "leftover_equals_page": true,
+  "leftover_comparison_meaningful": false,
+  "note": "single column at this viewport: the band row lies inside the rail, so leftover_rgb samples the rail tint - there is no left/right leftover band here"
+ }
+}

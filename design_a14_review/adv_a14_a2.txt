@@ -1,0 +1,16 @@
+CANDIDATE K
+D1: 8.6 - The home view leads with the pending-verification queue: HOLD banner, then a 4-column candidate table with the Huawei row pre-selected and a 0002 preview panel, so the verify-one-record task is visible without scrolling; stat row (24/24/35/2) sits above as context rather than competing for attention.
+D2: 8.6 - Mixed CJK/Latin renders cleanly (Latin titles bold, Chinese meta lines smaller, consistent 4-column table with aligned date/priority columns), and CJK lines wrap without breaking mid-token; the detail view uses a balanced two-column evidence grid with no orphan text, and all user-facing copy stays in Chinese ("台阶核验日期", "本轮重新查证").
+D3: 8.6 - Evidence → blocking → what's-missing reads in a workable order: HOLD banner → 关键证据与资格 (资格/截止/来源/复核/事件节点) → 核验阻断 panel with "不能认定可参赛或可执行" callout, "下一步核验建议（不是分派）" and "非 LLM · 不请求外部工具 · 无授权入口"; empty state is clean ("没有符合筛选条件的记录" + 清除筛选) and the footer states 资格待确认 ≠ 符合资格.
+D4: 8.8 - One coherent navy/amber language across all 8 views: identical sidebar, tab strip, table, chips, banner and button styles, with no placeholder text or mock-looking regions; the detail page's two-column evidence grid fills its panel and reads as finished.
+D5: 8.5 - Mobile list stacks labeled blocks (外部截止候选 / 资格 / 来源 / 下一步核验) per card so each number keeps its meaning, and the focus screenshot shows a clear focus ring on the "FrontierOR Challenge" link plus a tinted selected row with blue left rail; minor deduction for the two-line mobile H1 wrap.
+K_MEAN: 8.62
+K_MIN: 8.5
+CANDIDATE M
+D1: 8.4 - Same strong first-screen structure as the queue table with a pre-selected Huawei row and preview panel on the home and list views, but the detail view weakens hierarchy because the "关键证据与资格" panel is half-filled, leaving a large empty band that competes with the 核验阻断 column for attention.
+D2: 8.1 - Table scannability and alignment are good and the mobile H1 fits one line, but raw tokens leak into Chinese prose ("台阶 checked_on 2026-12-04", "未在R12重新查证", "资格 UNKNOWN 不表示符合资格"), and the mobile list cards drop the 外部截止候选 / 资格 / 来源 field labels so the bare "2026-12-13" columns read ambiguously.
+D3: 8.4 - Truthfulness boundary is equally strong (HOLD badge, "不能认定可参赛或可执行", "不是分派", 非 LLM / 无授权入口, 只读核验), and the detail evidence order is actually the most logical (资格 → 截止 → 日期口径 → 官方来源 → 复核摘述 → 事件节点); the empty state is clean and recoverable, but the plain-English enum in the footnote weakens the otherwise careful wording.
+D4: 8.3 - The visual language is consistent and restrained, but the desktop detail view's evidence panel leaves roughly half its width empty (content stops mid-panel), and the 1024 layout orphans the 重置 button on its own row, both of which read as unfinished rather than deliberate.
+D5: 8.3 - Focus and selection feedback are strong (bold blue focus ring on "FrontierOR Challenge", tinted selected row with blue rail), and mobile detail preserves the 当前阻断 callout first; deductions for the unlabeled mobile list cards and a compact, cramped table at 1024 where 下一步核验 wraps to three lines per row.
+M_MEAN: 8.30
+M_MIN: 8.1

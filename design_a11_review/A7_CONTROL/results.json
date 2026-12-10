@@ -1,0 +1,1054 @@
+{
+  "source_sha256": "b73d2de55ace80114911cd886562cf15f28c1565b45aa342b6966dce7918a101",
+  "browser": "Chromium via Playwright",
+  "entry": "page.set_content(actual HTML bytes)",
+  "results": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "P2_body118_table930_return",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "before": [
+          118,
+          930
+        ],
+        "saved_body": 118,
+        "after": [
+          41,
+          338
+        ],
+        "scrollIntoView_calls_after_return": 2,
+        "focus": {
+          "id": "a-title",
+          "tag": "H1",
+          "txt": "候选列表",
+          "rect": [
+            216,
+            100.265625,
+            247,
+            36.25
+          ],
+          "visible": true,
+          "outline": "rgb(21, 46, 62) none 3px",
+          "outlineWidth": "3px",
+          "outlineOffset": "0px",
+          "wrap": null,
+          "thead": null,
+          "scroll": [
+            41,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "P2_body0_table0_return",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "before": [
+          0,
+          0
+        ],
+        "saved_body": 0,
+        "after": [
+          0,
+          0
+        ],
+        "scrollIntoView_calls_after_return": 0,
+        "focus": {
+          "id": "a-row-O002",
+          "tag": "BUTTON",
+          "txt": "Huawei ICPC Online Challenge 2",
+          "rect": [
+            234,
+            741.46875,
+            220.875,
+            18.890625
+          ],
+          "visible": true,
+          "outline": "rgb(24, 76, 105) none 3px",
+          "outlineWidth": "3px",
+          "outlineOffset": "0px",
+          "wrap": [
+            403.28125,
+            933.28125
+          ],
+          "thead": [
+            403.28125,
+            437.96875
+          ],
+          "scroll": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "P2_close_active_preserve_scroll",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "before": [
+          118,
+          930
+        ],
+        "saved_body": 118,
+        "after": [
+          41,
+          338
+        ],
+        "scrollIntoView_calls_after_return": 2,
+        "focus": {
+          "id": "a-title",
+          "tag": "H1",
+          "txt": "候选列表",
+          "rect": [
+            216,
+            100.265625,
+            247,
+            36.25
+          ],
+          "visible": true,
+          "outline": "rgb(21, 46, 62) none 3px",
+          "outlineWidth": "3px",
+          "outlineOffset": "0px",
+          "wrap": null,
+          "thead": null,
+          "scroll": [
+            41,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "P3_sticky_header_fallback_no_scroll",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "saved_scroll": 326,
+        "restored_scroll": 326,
+        "row_thead_geometry_before_return": {
+          "row": [
+            415.46875,
+            434.359375
+          ],
+          "thead": [
+            403.28125,
+            437.96875
+          ],
+          "center": 424.9140625,
+          "center_occluded": true
+        },
+        "scrollIntoView_calls_after_return": 1,
+        "focus": {
+          "id": "a-title",
+          "tag": "H1",
+          "txt": "候选列表",
+          "rect": [
+            216,
+            141.265625,
+            247,
+            36.25
+          ],
+          "visible": true,
+          "outline": "rgb(21, 46, 62) none 3px",
+          "outlineWidth": "3px",
+          "outlineOffset": "0px",
+          "wrap": null,
+          "thead": null,
+          "scroll": [
+            0,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "P3_full_focus_ring_inset",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "focus": {
+          "id": "a-row-O002",
+          "tag": "BUTTON",
+          "txt": "Huawei ICPC Online Challenge 2",
+          "rect": [
+            234,
+            741.46875,
+            220.875,
+            18.890625
+          ],
+          "visible": true,
+          "outline": "rgb(23, 101, 144) solid 2px",
+          "outlineWidth": "2px",
+          "outlineOffset": "3px",
+          "wrap": [
+            403.28125,
+            933.28125
+          ],
+          "thead": [
+            403.28125,
+            437.96875
+          ],
+          "scroll": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "P3_empty_single_column",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "cols": "833px 365px",
+          "rect": [
+            216,
+            261.203125,
+            1198,
+            358.875
+          ],
+          "previewDisplay": "block",
+          "children": [
+            [
+              216,
+              263.203125,
+              833,
+              356.875
+            ],
+            [
+              1049,
+              263.203125,
+              365,
+              81.140625
+            ]
+          ]
+        },
+        "clear_button_visible": true,
+        "clear_restores_24": true
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "FRAME_home_single_bottom_baseline",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "bottom_delta": 0.0,
+        "geometry": {
+          "shadow": "none",
+          "align": "stretch",
+          "containerBB": "1px",
+          "containerBottom": 849.36,
+          "kids": [
+            {
+              "id": "",
+              "bottom": 848.36,
+              "bb": "0px"
+            },
+            {
+              "id": "a-preview",
+              "bottom": 848.36,
+              "bb": "0px"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "FRAME_list_no_dangling_edge",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "shadow": "none",
+          "containerBB": "0px",
+          "kids": [
+            {
+              "id": "",
+              "bottom": 970.08,
+              "bb": "1px",
+              "br": "0px",
+              "bl": "0px"
+            },
+            {
+              "id": "a-preview",
+              "bottom": 793.81,
+              "bb": "1px",
+              "br": "0px",
+              "bl": "1px"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "selected_dual_columns_natural_close",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "bottom_delta": 176.265625,
+        "geometry": {
+          "grid": "833px 365px",
+          "align": "start",
+          "parent": [
+            216,
+            261.203125,
+            1198,
+            708.875
+          ],
+          "left": [
+            216,
+            263.203125,
+            833,
+            706.875
+          ],
+          "right": [
+            1049,
+            263.203125,
+            365,
+            530.609375
+          ],
+          "leftBottom": "1px",
+          "rightBottom": "1px",
+          "rightLeft": "1px"
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_first_row_density",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "rowTop": 438,
+          "vh": 900,
+          "pct": 48.7
+        },
+        "limit_pct": 45.0
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_footer_never_half_clipped",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "footBottom": 969.078125,
+          "vh": 900,
+          "fullyBelow": true
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_footer_visible_1440",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "footBottom": 969.078125,
+          "vh": 900
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_filter_uniform_controls",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "widths": [
+            90,
+            160,
+            77
+          ],
+          "caps": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_next_step_not_clamped",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "total": 24,
+          "clamped": 6,
+          "max": 54
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_no_cell_content_collision",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "count": 0,
+          "sample": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_no_orphan_last_line",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "orphans": 3,
+          "total": 24
+        },
+        "limit": 0
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_detail_right_column_filled",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "contentW": 735.1,
+          "factsBottom": 473.5,
+          "rightLeaves": 2,
+          "belowFacts": 0
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_tab_active_distinct",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": [
+          {
+            "txt": "机会列表",
+            "active": false,
+            "bg": "rgb(219, 228, 235)",
+            "shadow": "none",
+            "fw": "400"
+          },
+          {
+            "txt": "Huawei ICPC ",
+            "active": true,
+            "bg": "rgb(243, 245, 247)",
+            "shadow": "none",
+            "fw": "700"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_no_raw_tokens",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "tokens": [
+            "UNKNOWN",
+            "未在R12"
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_mode_toggle_affordance",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "bg": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "color": "rgb(82, 103, 119)"
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "page_errors_and_horizontal_overflow",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "errors": [],
+        "geometry": {
+          "doc": 1440,
+          "body": 1250,
+          "client": 1250
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "P3_empty_single_column",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "cols": "594px 310px",
+          "rect": [
+            94,
+            261.203125,
+            904,
+            402.875
+          ],
+          "previewDisplay": "block",
+          "children": [
+            [
+              94,
+              263.203125,
+              594,
+              400.875
+            ],
+            [
+              688,
+              263.203125,
+              310,
+              81.140625
+            ]
+          ]
+        },
+        "clear_button_visible": true,
+        "clear_restores_24": true
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "FRAME_home_single_bottom_baseline",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "bottom_delta": 0.0,
+        "geometry": {
+          "shadow": "none",
+          "align": "stretch",
+          "containerBB": "1px",
+          "containerBottom": 883.03,
+          "kids": [
+            {
+              "id": "",
+              "bottom": 882.03,
+              "bb": "0px"
+            },
+            {
+              "id": "a-preview",
+              "bottom": 882.03,
+              "bb": "0px"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "FRAME_list_no_dangling_edge",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "shadow": "none",
+          "containerBB": "0px",
+          "kids": [
+            {
+              "id": "",
+              "bottom": 720.08,
+              "bb": "1px",
+              "br": "0px",
+              "bl": "0px"
+            },
+            {
+              "id": "a-preview",
+              "bottom": 526.69,
+              "bb": "1px",
+              "br": "0px",
+              "bl": "1px"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "selected_dual_columns_natural_close",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "bottom_delta": 193.390625,
+        "geometry": {
+          "grid": "594px 310px",
+          "align": "start",
+          "parent": [
+            94,
+            -32.796875,
+            904,
+            752.875
+          ],
+          "left": [
+            94,
+            -30.796875,
+            594,
+            750.875
+          ],
+          "right": [
+            688,
+            -30.796875,
+            310,
+            557.484375
+          ],
+          "leftBottom": "1px",
+          "rightBottom": "1px",
+          "rightLeft": "1px"
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_first_row_density",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "rowTop": 482,
+          "vh": 768,
+          "pct": 62.8
+        },
+        "limit_pct": 62.0
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_footer_never_half_clipped",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "footBottom": 1013.078125,
+          "vh": 768,
+          "fullyBelow": true
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_filter_uniform_controls",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "widths": [
+            90,
+            160,
+            77
+          ],
+          "caps": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_next_step_not_clamped",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "total": 24,
+          "clamped": 9,
+          "max": 125
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_no_cell_content_collision",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "count": 0,
+          "sample": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_no_orphan_last_line",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "orphans": 4,
+          "total": 24
+        },
+        "limit": 1
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_no_raw_tokens",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "tokens": [
+            "UNKNOWN",
+            "未在R12"
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_action_link_own_line",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "rows": 24,
+          "own": 19
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_mode_toggle_affordance",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "bg": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "color": "rgb(82, 103, 119)"
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "page_errors_and_horizontal_overflow",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "errors": [],
+        "geometry": {
+          "doc": 1024,
+          "body": 956,
+          "client": 956
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "P2_mobile_body_scroll_return_no_second_scroll",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "saved_body": 3805,
+        "after": 1003,
+        "scrollIntoView_calls_after_return": 1,
+        "focus": {
+          "id": "a-row-O002",
+          "tag": "BUTTON",
+          "txt": "Huawei ICPC Online Challenge 2",
+          "rect": [
+            24,
+            107.390625,
+            220.875,
+            18.890625
+          ],
+          "visible": true,
+          "outline": "rgb(24, 76, 105) none 3px",
+          "outlineWidth": "3px",
+          "outlineOffset": "0px",
+          "wrap": [
+            -513.921875,
+            3041.953125
+          ],
+          "thead": [
+            0,
+            1
+          ],
+          "scroll": [
+            1003,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "P3_empty_single_column",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "cols": "366px",
+          "rect": [
+            12,
+            248.609375,
+            366,
+            556.203125
+          ],
+          "previewDisplay": "block",
+          "children": [
+            [
+              12,
+              250.609375,
+              366,
+              472.0625
+            ],
+            [
+              12,
+              722.671875,
+              366,
+              82.140625
+            ]
+          ]
+        },
+        "clear_button_visible": true,
+        "clear_restores_24": true
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "mobile_single_column_no_overflow",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "columns": "366px"
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_first_row_density",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "rowTop": 489.1,
+          "vh": 844,
+          "pct": 57.9
+        },
+        "limit_pct": 56.0
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_footer_never_half_clipped",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "footBottom": 4097.546875,
+          "vh": 844,
+          "fullyBelow": true
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_no_cell_content_collision",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "count": 0,
+          "sample": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_no_orphan_last_line",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "orphans": 1,
+          "total": 24
+        },
+        "limit": 0
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_no_raw_tokens",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "tokens": [
+            "UNKNOWN",
+            "未在R12"
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_mobile_field_captions",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "cells": 0,
+          "captions": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_mode_toggle_affordance",
+      "status": "FAIL_REPORTED",
+      "actual": {
+        "geometry": {
+          "bg": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "color": "rgb(82, 103, 119)"
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "MOBILE_table_wrap_unbounded",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "maxH": "none",
+          "wrapH": 3556,
+          "wrapScrollH": 3556
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "page_errors_and_horizontal_overflow",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "errors": [],
+        "geometry": {
+          "doc": 390,
+          "body": 390,
+          "client": 390
+        }
+      }
+    }
+  ]
+}

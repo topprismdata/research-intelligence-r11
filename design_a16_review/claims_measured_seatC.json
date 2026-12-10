@@ -1,0 +1,484 @@
+{
+  "K_1440": {
+    "home": {
+      "filter": [],
+      "filterRows": [],
+      "reset": null,
+      "selectCount": 0,
+      "visibleRows": 0,
+      "h1": "今日经营",
+      "frozenTokenHits": [],
+      "R12Contexts": [
+        "DESIGN A · R12",
+        "R12 / 设计原型 · 无外部操"
+      ],
+      "mobileCells": 24
+    },
+    "list": {
+      "filter": [
+        {
+          "tag": "LABEL",
+          "txt": "搜索候选",
+          "x": 230,
+          "y": 296,
+          "w": 176,
+          "h": 55
+        },
+        {
+          "tag": "LABEL",
+          "txt": "拟议优先级 全部 重",
+          "x": 418,
+          "y": 297,
+          "w": 176,
+          "h": 53
+        },
+        {
+          "tag": "LABEL",
+          "txt": "领域 全部 运筹优化",
+          "x": 607,
+          "y": 297,
+          "w": 176,
+          "h": 53
+        },
+        {
+          "tag": "LABEL",
+          "txt": "排序 按日期 按名称",
+          "x": 795,
+          "y": 297,
+          "w": 176,
+          "h": 53
+        },
+        {
+          "tag": "BUTTON",
+          "txt": "重置",
+          "x": 983,
+          "y": 315,
+          "w": 52,
+          "h": 35
+        }
+      ],
+      "filterRows": [
+        296,
+        297,
+        315
+      ],
+      "reset": {
+        "y": 315,
+        "ownRow": true
+      },
+      "selectCount": 3,
+      "visibleRows": 25,
+      "h1": "候选列表",
+      "frozenTokenHits": [],
+      "R12Contexts": [
+        "DESIGN A · R12",
+        "R12 / 设计原型 · 无外部操"
+      ],
+      "mobileCells": 96
+    }
+  },
+  "K_1024": {
+    "home": {
+      "filter": [],
+      "filterRows": [],
+      "reset": null,
+      "selectCount": 0,
+      "visibleRows": 0,
+      "h1": "今日经营",
+      "frozenTokenHits": [],
+      "R12Contexts": [
+        "R12 / 设计原型 · 无外部操"
+      ],
+      "mobileCells": 24
+    },
+    "list": {
+      "filter": [
+        {
+          "tag": "LABEL",
+          "txt": "搜索候选",
+          "x": 108,
+          "y": 296,
+          "w": 566,
+          "h": 55
+        },
+        {
+          "tag": "LABEL",
+          "txt": "拟议优先级 全部 重",
+          "x": 108,
+          "y": 353,
+          "w": 159,
+          "h": 53
+        },
+        {
+          "tag": "LABEL",
+          "txt": "领域 全部 运筹优化",
+          "x": 279,
+          "y": 353,
+          "w": 159,
+          "h": 53
+        },
+        {
+          "tag": "LABEL",
+          "txt": "排序 按日期 按名称",
+          "x": 451,
+          "y": 353,
+          "w": 159,
+          "h": 53
+        },
+        {
+          "tag": "BUTTON",
+          "txt": "重置",
+          "x": 622,
+          "y": 371,
+          "w": 52,
+          "h": 35
+        }
+      ],
+      "filterRows": [
+        296,
+        353,
+        371
+      ],
+      "reset": {
+        "y": 371,
+        "ownRow": true
+      },
+      "selectCount": 3,
+      "visibleRows": 25,
+      "h1": "候选列表",
+      "frozenTokenHits": [],
+      "R12Contexts": [
+        "R12 / 设计原型 · 无外部操"
+      ],
+      "mobileCells": 96
+    }
+  },
+  "K_390": {
+    "home": {
+      "filter": [],
+      "filterRows": [],
+      "reset": null,
+      "selectCount": 0,
+      "visibleRows": 0,
+      "h1": "今日经营",
+      "frozenTokenHits": [],
+      "R12Contexts": [
+        "R12 / 设计原型 · 无外部操"
+      ],
+      "mobileCells": 24
+    },
+    "list": {
+      "filter": [
+        {
+          "tag": "LABEL",
+          "txt": "搜索候选",
+          "x": 36,
+          "y": 322,
+          "w": 220,
+          "h": 55
+        },
+        {
+          "tag": "LABEL",
+          "txt": "拟议优先级 全部 重",
+          "x": 264,
+          "y": 323,
+          "w": 90,
+          "h": 54
+        },
+        {
+          "tag": "LABEL",
+          "txt": "领域 全部 运筹优化",
+          "x": 36,
+          "y": 385,
+          "w": 120,
+          "h": 54
+        },
+        {
+          "tag": "LABEL",
+          "txt": "排序 按日期 按名称",
+          "x": 164,
+          "y": 385,
+          "w": 77,
+          "h": 54
+        },
+        {
+          "tag": "BUTTON",
+          "txt": "重置",
+          "x": 249,
+          "y": 403,
+          "w": 52,
+          "h": 36
+        }
+      ],
+      "filterRows": [
+        322,
+        323,
+        385,
+        403
+      ],
+      "reset": {
+        "y": 403,
+        "ownRow": true
+      },
+      "selectCount": 3,
+      "visibleRows": 25,
+      "h1": "候选列表",
+      "frozenTokenHits": [],
+      "R12Contexts": [
+        "R12 / 设计原型 · 无外部操"
+      ],
+      "mobileCells": 96
+    }
+  },
+  "M_1440": {
+    "home": {
+      "filter": [],
+      "filterRows": [],
+      "reset": null,
+      "selectCount": 0,
+      "visibleRows": 0,
+      "h1": "今日经营",
+      "frozenTokenHits": [
+        "未在R12"
+      ],
+      "R12Contexts": [
+        "DESIGN A · R12",
+        "官方索引摘要 · 未在R12重新查证",
+        "R12 / 设计原型 · 无外部操"
+      ],
+      "mobileCells": 0
+    },
+    "list": {
+      "filter": [
+        {
+          "tag": "LABEL",
+          "txt": "搜索候选",
+          "x": 234,
+          "y": 336,
+          "w": 386,
+          "h": 55
+        },
+        {
+          "tag": "LABEL",
+          "txt": "拟议优先级 全部 重",
+          "x": 628,
+          "y": 337,
+          "w": 90,
+          "h": 54
+        },
+        {
+          "tag": "LABEL",
+          "txt": "领域 全部 运筹优化",
+          "x": 726,
+          "y": 337,
+          "w": 160,
+          "h": 54
+        },
+        {
+          "tag": "LABEL",
+          "txt": "排序 按日期 按名称",
+          "x": 894,
+          "y": 337,
+          "w": 77,
+          "h": 54
+        },
+        {
+          "tag": "BUTTON",
+          "txt": "重置",
+          "x": 979,
+          "y": 355,
+          "w": 52,
+          "h": 36
+        }
+      ],
+      "filterRows": [
+        336,
+        337,
+        355
+      ],
+      "reset": {
+        "y": 355,
+        "ownRow": true
+      },
+      "selectCount": 3,
+      "visibleRows": 25,
+      "h1": "候选列表",
+      "frozenTokenHits": [
+        "UNKNOWN",
+        "未在R12"
+      ],
+      "R12Contexts": [
+        "DESIGN A · R12",
+        "官方索引摘要 · 未在R12重新查证",
+        "R12 / 设计原型 · 无外部操"
+      ],
+      "mobileCells": 0
+    }
+  },
+  "M_1024": {
+    "home": {
+      "filter": [],
+      "filterRows": [],
+      "reset": null,
+      "selectCount": 0,
+      "visibleRows": 0,
+      "h1": "今日经营",
+      "frozenTokenHits": [
+        "未在R12"
+      ],
+      "R12Contexts": [
+        "官方索引摘要 · 未在R12重新查证",
+        "R12 / 设计原型 · 无外部操"
+      ],
+      "mobileCells": 0
+    },
+    "list": {
+      "filter": [
+        {
+          "tag": "LABEL",
+          "txt": "搜索候选",
+          "x": 112,
+          "y": 336,
+          "w": 207,
+          "h": 55
+        },
+        {
+          "tag": "LABEL",
+          "txt": "拟议优先级 全部 重",
+          "x": 327,
+          "y": 337,
+          "w": 90,
+          "h": 54
+        },
+        {
+          "tag": "LABEL",
+          "txt": "领域 全部 运筹优化",
+          "x": 425,
+          "y": 337,
+          "w": 160,
+          "h": 54
+        },
+        {
+          "tag": "LABEL",
+          "txt": "排序 按日期 按名称",
+          "x": 593,
+          "y": 337,
+          "w": 77,
+          "h": 54
+        },
+        {
+          "tag": "BUTTON",
+          "txt": "重置",
+          "x": 112,
+          "y": 399,
+          "w": 52,
+          "h": 36
+        }
+      ],
+      "filterRows": [
+        336,
+        337,
+        399
+      ],
+      "reset": {
+        "y": 399,
+        "ownRow": true
+      },
+      "selectCount": 3,
+      "visibleRows": 25,
+      "h1": "候选列表",
+      "frozenTokenHits": [
+        "UNKNOWN",
+        "未在R12"
+      ],
+      "R12Contexts": [
+        "官方索引摘要 · 未在R12重新查证",
+        "R12 / 设计原型 · 无外部操"
+      ],
+      "mobileCells": 0
+    }
+  },
+  "M_390": {
+    "home": {
+      "filter": [],
+      "filterRows": [],
+      "reset": null,
+      "selectCount": 0,
+      "visibleRows": 0,
+      "h1": "今日经营",
+      "frozenTokenHits": [
+        "未在R12"
+      ],
+      "R12Contexts": [
+        "官方索引摘要 · 未在R12重新查证",
+        "R12 / 设计原型 · 无外部操"
+      ],
+      "mobileCells": 0
+    },
+    "list": {
+      "filter": [
+        {
+          "tag": "LABEL",
+          "txt": "搜索候选",
+          "x": 24,
+          "y": 317,
+          "w": 342,
+          "h": 55
+        },
+        {
+          "tag": "LABEL",
+          "txt": "拟议优先级 全部 重",
+          "x": 24,
+          "y": 380,
+          "w": 90,
+          "h": 54
+        },
+        {
+          "tag": "LABEL",
+          "txt": "领域 全部 运筹优化",
+          "x": 122,
+          "y": 380,
+          "w": 120,
+          "h": 54
+        },
+        {
+          "tag": "LABEL",
+          "txt": "排序 按日期 按名称",
+          "x": 250,
+          "y": 380,
+          "w": 77,
+          "h": 54
+        },
+        {
+          "tag": "BUTTON",
+          "txt": "重置",
+          "x": 24,
+          "y": 442,
+          "w": 52,
+          "h": 36
+        }
+      ],
+      "filterRows": [
+        317,
+        380,
+        442
+      ],
+      "reset": {
+        "y": 442,
+        "ownRow": true
+      },
+      "selectCount": 3,
+      "visibleRows": 25,
+      "h1": "候选列表",
+      "frozenTokenHits": [
+        "UNKNOWN",
+        "未在R12"
+      ],
+      "R12Contexts": [
+        "官方索引摘要 · 未在R12重新查证",
+        "R12 / 设计原型 · 无外部操"
+      ],
+      "mobileCells": 0
+    }
+  }
+}

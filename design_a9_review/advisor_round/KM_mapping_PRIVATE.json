@@ -1,0 +1,6 @@
+{
+  "_comment": "PRIVATE. Never disclose to advisors or include in any brief/report text shown to advisors. In the user-facing report, naming K=A9/M=A7 is acceptable.",
+  "packet": "/tmp/roi-advisor-a9-packet/",
+  "K": {"alias": "K", "source": "/tmp/roi-a9-x/A9.html", "candidate": "A9", "sha256": "360fdc16e823168201d57bbcd3df853af17dc230a88d1c1f5141e24be250fd92", "round": "A9"},
+  "M": {"alias": "M", "source": "/tmp/roi-a8-x/A7_baseline.html", "candidate": "A7", "sha256": "b73d2de55ace80114911cd886562cf15f28c1565b45aa342b6966dce7918a101", "round": "A7 (reference control, unchanged)"}
+}

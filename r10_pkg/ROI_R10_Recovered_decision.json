@@ -1,0 +1,75 @@
+{
+  "provenance": "EXTRACTED_FROM_R08_HTML_NOT_ORIGINAL_FILE",
+  "source_sha256": "8bd2447934e44b7fc0acfa1519156a2715c8d4be5d60ba84ba21ffc338c3d05f",
+  "payload": {
+    "schema_version": "0.1",
+    "data_classification": "SYNTHETIC_DEMO_ONLY",
+    "namespace": "DEMO",
+    "scope": "虚构分析与决策场景，无真实项目、授权或执行",
+    "as_of": "2026-12-12",
+    "observations": {
+      "ROI-K04-01": 30.0,
+      "ROI-K04-02": 10.0,
+      "ROI-K04-03": -20.0,
+      "ROI-K06-02": 2,
+      "ROI-K06-03": true
+    },
+    "decision_question": {
+      "id": "DEMO-DQ1",
+      "statement": "是否启动与已承诺任务重叠的第三个任务？",
+      "evidence_refs": [
+        "ROI_Workforce_Demo_v0.1.json#proposal",
+        "ROI_Execution_Demo_v0.1.json#project"
+      ],
+      "note": "两个演示文件分别描述计划及资源例子，不假设两者具有现实因果关系"
+    },
+    "options": [
+      {
+        "id": "DEMO-OPT1",
+        "action": "立即启动第三项任务",
+        "constraints": {
+          "capacity": "FAIL",
+          "authorization": "UNKNOWN"
+        },
+        "decision": "DENY"
+      },
+      {
+        "id": "DEMO-OPT2",
+        "action": "推迟至11:00后重新检查",
+        "constraints": {
+          "capacity_at_11": "PASS_CAPACITY_ONLY",
+          "authorization": "UNKNOWN",
+          "dependencies": "UNKNOWN",
+          "budget": "UNKNOWN"
+        },
+        "decision": "HOLD_PENDING_RECHECK"
+      },
+      {
+        "id": "DEMO-OPT3",
+        "action": "替换为另一合格资源",
+        "constraints": {
+          "alternative_capacity": "UNKNOWN",
+          "qualification": "UNKNOWN",
+          "budget": "UNKNOWN"
+        },
+        "decision": "HOLD_PENDING_EVIDENCE"
+      }
+    ],
+    "decision": {
+      "state": "PROPOSED_ONLY",
+      "action": "不启动；优先核实改期条件",
+      "authorization_ref": null,
+      "execution_receipt": null,
+      "outcome": null
+    },
+    "economic_scenario": {
+      "classification": "SYNTHETIC",
+      "incremental_cost": 150,
+      "incremental_net_reward": 900,
+      "break_even_pct": 16.666666666666668,
+      "prior_cost": 50,
+      "whole_project_break_even_pct": 22.22222222222222,
+      "assumptions": "二元增量奖励、风险中性、固定成本、无替代收益；不是实际获奖概率"
+    }
+  }
+}

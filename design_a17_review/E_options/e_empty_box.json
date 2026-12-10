@@ -1,0 +1,295 @@
+{
+ "V0_A16": {
+  "contentBottom": 631,
+  "mainTop": 275,
+  "mainBottom": 727,
+  "mainLeft": 214,
+  "mainRight": 952,
+  "railBottom": 727,
+  "gridBottom": 728,
+  "mainBg": "rgba(0, 0, 0, 0)",
+  "borderTop": 0,
+  "borderRight": 0,
+  "borderBottom": 0,
+  "borderLeft": 0,
+  "framed": false,
+  "full_frame": false,
+  "interior_px_height": 89,
+  "interior_bg_rgb": [
+   255,
+   255,
+   255
+  ],
+  "interior_distinct_colours": 1,
+  "interior_nonbg_px": 0,
+  "empty_box": false,
+  "interior_note": "region below the content and above the card bottom, measured inside the card borders; ink is counted against the region's own dominant colour",
+  "h_rule_runs": [
+   [
+    598,
+    638,
+    645
+   ],
+   [
+    600,
+    654,
+    658
+   ],
+   [
+    727,
+    214,
+    955
+   ]
+  ]
+ },
+ "V1_col_end_rule": {
+  "contentBottom": 631,
+  "mainTop": 275,
+  "mainBottom": 648,
+  "mainLeft": 214,
+  "mainRight": 952,
+  "railBottom": 727,
+  "gridBottom": 728,
+  "mainBg": "rgba(0, 0, 0, 0)",
+  "borderTop": 0,
+  "borderRight": 0,
+  "borderBottom": 1,
+  "borderLeft": 0,
+  "framed": true,
+  "full_frame": false,
+  "interior_px_height": 10,
+  "interior_bg_rgb": [
+   255,
+   255,
+   255
+  ],
+  "interior_distinct_colours": 1,
+  "interior_nonbg_px": 0,
+  "empty_box": false,
+  "interior_note": "region below the content and above the card bottom, measured inside the card borders; ink is counted against the region's own dominant colour",
+  "h_rule_runs": [
+   [
+    598,
+    638,
+    645
+   ],
+   [
+    600,
+    654,
+    658
+   ],
+   [
+    647,
+    214,
+    952
+   ],
+   [
+    727,
+    214,
+    955
+   ]
+  ]
+ },
+ "V2_main_card": {
+  "contentBottom": 632,
+  "mainTop": 275,
+  "mainBottom": 649,
+  "mainLeft": 214,
+  "mainRight": 952,
+  "railBottom": 727,
+  "gridBottom": 728,
+  "mainBg": "rgb(255, 255, 255)",
+  "borderTop": 1,
+  "borderRight": 1,
+  "borderBottom": 1,
+  "borderLeft": 1,
+  "framed": true,
+  "full_frame": true,
+  "interior_px_height": 10,
+  "interior_bg_rgb": [
+   255,
+   255,
+   255
+  ],
+  "interior_distinct_colours": 1,
+  "interior_nonbg_px": 0,
+  "empty_box": false,
+  "interior_note": "region below the content and above the card bottom, measured inside the card borders; ink is counted against the region's own dominant colour",
+  "h_rule_runs": [
+   [
+    599,
+    638,
+    645
+   ],
+   [
+    601,
+    654,
+    658
+   ],
+   [
+    648,
+    214,
+    952
+   ],
+   [
+    727,
+    214,
+    955
+   ]
+  ]
+ },
+ "V3_same_tint": {
+  "contentBottom": 631,
+  "mainTop": 275,
+  "mainBottom": 727,
+  "mainLeft": 214,
+  "mainRight": 952,
+  "railBottom": 727,
+  "gridBottom": 728,
+  "mainBg": "rgb(248, 250, 251)",
+  "borderTop": 0,
+  "borderRight": 0,
+  "borderBottom": 0,
+  "borderLeft": 0,
+  "framed": false,
+  "full_frame": false,
+  "interior_px_height": 89,
+  "interior_bg_rgb": [
+   248,
+   250,
+   251
+  ],
+  "interior_distinct_colours": 1,
+  "interior_nonbg_px": 0,
+  "empty_box": false,
+  "interior_note": "region below the content and above the card bottom, measured inside the card borders; ink is counted against the region's own dominant colour",
+  "h_rule_runs": [
+   [
+    599,
+    621,
+    623
+   ],
+   [
+    599,
+    627,
+    630
+   ],
+   [
+    600,
+    654,
+    658
+   ],
+   [
+    727,
+    214,
+    955
+   ]
+  ]
+ },
+ "V4_leftover_to_page": {
+  "contentBottom": 631,
+  "mainTop": 275,
+  "mainBottom": 648,
+  "mainLeft": 214,
+  "mainRight": 952,
+  "railBottom": 728,
+  "gridBottom": 728,
+  "mainBg": "rgba(0, 0, 0, 0)",
+  "borderTop": 0,
+  "borderRight": 0,
+  "borderBottom": 1,
+  "borderLeft": 0,
+  "framed": true,
+  "full_frame": false,
+  "interior_px_height": 10,
+  "interior_bg_rgb": [
+   245,
+   247,
+   248
+  ],
+  "interior_distinct_colours": 1,
+  "interior_nonbg_px": 0,
+  "empty_box": false,
+  "interior_note": "region below the content and above the card bottom, measured inside the card borders; ink is counted against the region's own dominant colour",
+  "h_rule_runs": [
+   [
+    599,
+    620,
+    623
+   ],
+   [
+    599,
+    627,
+    630
+   ],
+   [
+    601,
+    601,
+    603
+   ],
+   [
+    601,
+    613,
+    616
+   ],
+   [
+    647,
+    214,
+    952
+   ],
+   [
+    727,
+    952,
+    955
+   ]
+  ]
+ },
+ "V5_stretched_card": {
+  "contentBottom": 632,
+  "mainTop": 275,
+  "mainBottom": 727,
+  "mainLeft": 214,
+  "mainRight": 952,
+  "railBottom": 727,
+  "gridBottom": 728,
+  "mainBg": "rgb(255, 255, 255)",
+  "borderTop": 1,
+  "borderRight": 1,
+  "borderBottom": 1,
+  "borderLeft": 1,
+  "framed": true,
+  "full_frame": true,
+  "interior_px_height": 88,
+  "interior_bg_rgb": [
+   255,
+   255,
+   255
+  ],
+  "interior_distinct_colours": 1,
+  "interior_nonbg_px": 0,
+  "empty_box": true,
+  "interior_note": "region below the content and above the card bottom, measured inside the card borders; ink is counted against the region's own dominant colour",
+  "h_rule_runs": [
+   [
+    599,
+    638,
+    645
+   ],
+   [
+    601,
+    654,
+    658
+   ],
+   [
+    726,
+    214,
+    952
+   ],
+   [
+    727,
+    214,
+    955
+   ]
+  ]
+ }
+}

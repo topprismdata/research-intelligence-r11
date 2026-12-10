@@ -1,0 +1,277 @@
+{
+  "K_A16": {
+    "C1_raw_tokens_all_routes": {},
+    "C2_filter_alignment_1440": {
+      "search": {
+        "w": 176.3,
+        "h": 37.2,
+        "top": 313
+      },
+      "selects": [
+        {
+          "w": 176.3,
+          "h": 36,
+          "top": 314
+        },
+        {
+          "w": 176.3,
+          "h": 36,
+          "top": 314
+        },
+        {
+          "w": 176.3,
+          "h": 36,
+          "top": 314
+        }
+      ],
+      "reset": {
+        "w": 52,
+        "h": 35.2,
+        "top": 315
+      },
+      "tops": [
+        296,
+        297,
+        297,
+        297,
+        315
+      ],
+      "distinct_top_rows": 3
+    },
+    "C3_reset_orphan_1440": {
+      "present": true,
+      "own_labels_on_same_top": 0,
+      "reset_top": 315,
+      "label_tops": [
+        296,
+        297,
+        297,
+        297
+      ]
+    },
+    "C4_footer_below_fold_home": {
+      "foot_bottom": 812,
+      "viewport": 900,
+      "below_fold": false
+    },
+    "C5_rows_before_fold_1440": {
+      "rows_total": 24,
+      "rows_visible_before_fold": 7
+    },
+    "C7_focus_ring": {
+      "id": "a-row-O001",
+      "outline": "2px solid rgb(23, 101, 144) offset -2px",
+      "visible": true
+    },
+    "C3_reset_orphan_1024": {
+      "present": true,
+      "own_labels_on_same_top": 0,
+      "reset_top": 371,
+      "label_tops": [
+        296,
+        353,
+        353,
+        353
+      ]
+    },
+    "C3_reset_orphan_390": {
+      "present": true,
+      "own_labels_on_same_top": 0,
+      "reset_top": 403,
+      "label_tops": [
+        322,
+        323,
+        385,
+        385
+      ]
+    }
+  },
+  "RED_A15": {
+    "C1_raw_tokens_all_routes": {},
+    "C2_filter_alignment_1440": {
+      "search": {
+        "w": 176.3,
+        "h": 37.2,
+        "top": 313
+      },
+      "selects": [
+        {
+          "w": 176.3,
+          "h": 36,
+          "top": 314
+        },
+        {
+          "w": 176.3,
+          "h": 36,
+          "top": 314
+        },
+        {
+          "w": 176.3,
+          "h": 36,
+          "top": 314
+        }
+      ],
+      "reset": {
+        "w": 52,
+        "h": 35.2,
+        "top": 315
+      },
+      "tops": [
+        296,
+        297,
+        297,
+        297,
+        315
+      ],
+      "distinct_top_rows": 3
+    },
+    "C3_reset_orphan_1440": {
+      "present": true,
+      "own_labels_on_same_top": 0,
+      "reset_top": 315,
+      "label_tops": [
+        296,
+        297,
+        297,
+        297
+      ]
+    },
+    "C4_footer_below_fold_home": {
+      "foot_bottom": 812,
+      "viewport": 900,
+      "below_fold": false
+    },
+    "C5_rows_before_fold_1440": {
+      "rows_total": 24,
+      "rows_visible_before_fold": 7
+    },
+    "C7_focus_ring": {
+      "id": "a-row-O001",
+      "outline": "2px solid rgb(23, 101, 144) offset -2px",
+      "visible": true
+    },
+    "C3_reset_orphan_1024": {
+      "present": true,
+      "own_labels_on_same_top": 0,
+      "reset_top": 371,
+      "label_tops": [
+        296,
+        353,
+        353,
+        353
+      ]
+    },
+    "C3_reset_orphan_390": {
+      "present": true,
+      "own_labels_on_same_top": 0,
+      "reset_top": 403,
+      "label_tops": [
+        322,
+        323,
+        385,
+        385
+      ]
+    }
+  },
+  "M_A7": {
+    "C1_raw_tokens_all_routes": {
+      "overview": [
+        "未在R12",
+        "未在R12重新查证"
+      ],
+      "opportunities": [
+        "UNKNOWN",
+        "未在R12",
+        "未在R12重新查证"
+      ],
+      "record": [
+        "checked_on",
+        "未在 R12"
+      ]
+    },
+    "C2_filter_alignment_1440": {
+      "search": {
+        "w": 386,
+        "h": 37.2,
+        "top": 354
+      },
+      "selects": [
+        {
+          "w": 90,
+          "h": 36,
+          "top": 355
+        },
+        {
+          "w": 160,
+          "h": 36,
+          "top": 355
+        },
+        {
+          "w": 77,
+          "h": 36,
+          "top": 355
+        }
+      ],
+      "reset": {
+        "w": 52,
+        "h": 36,
+        "top": 355
+      },
+      "tops": [
+        336,
+        337,
+        337,
+        337,
+        355
+      ],
+      "distinct_top_rows": 3
+    },
+    "C3_reset_orphan_1440": {
+      "present": true,
+      "own_labels_on_same_top": 0,
+      "reset_top": 355,
+      "label_tops": [
+        336,
+        337,
+        337,
+        337
+      ]
+    },
+    "C4_footer_below_fold_home": {
+      "foot_bottom": 848,
+      "viewport": 900,
+      "below_fold": false
+    },
+    "C5_rows_before_fold_1440": {
+      "rows_total": 24,
+      "rows_visible_before_fold": 7
+    },
+    "C7_focus_ring": {
+      "id": "a-row-O001",
+      "outline": "2px solid rgb(23, 101, 144) offset 3px",
+      "visible": true
+    },
+    "C3_reset_orphan_1024": {
+      "present": true,
+      "own_labels_on_same_top": 0,
+      "reset_top": 399,
+      "label_tops": [
+        336,
+        337,
+        337,
+        337
+      ]
+    },
+    "C3_reset_orphan_390": {
+      "present": true,
+      "own_labels_on_same_top": 0,
+      "reset_top": 442,
+      "label_tops": [
+        317,
+        380,
+        380,
+        380
+      ]
+    }
+  }
+}

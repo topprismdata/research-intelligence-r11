@@ -1,0 +1,161 @@
+{
+  "version": "0.1",
+  "scope": "read-only public repository records; claims not independently replicated",
+  "records": [
+    {
+      "id": "K001",
+      "kind": "历史竞赛",
+      "title": "Kaggle Store Sales",
+      "repo": "kaggle-store-sales",
+      "path": "main/README.md",
+      "url": "https://github.com/topprismdata/kaggle-store-sales/blob/main/README.md",
+      "blob_sha": "5ace46f14860de3431fd144f312ed7b6409a46b6",
+      "problem": "时间序列预测；公开基准学习项目。",
+      "finding": "项目报告记载验证集与公开榜不一致、训练/测试特征生成不一致；建议 lag/rolling 滞后和滚动验证。",
+      "limits": "未核查原始日志、外部成绩、获奖或迁移资格。",
+      "opportunities": [
+        "O008"
+      ],
+      "relation": "关联仅为数据科学邻近方法，商品实体治理不是预测。",
+      "evidence": "REPOSITORY_REPORTED",
+      "transfer": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "K002",
+      "kind": "历史竞赛",
+      "title": "Kaggle PS S6E4",
+      "repo": "kaggle-ps-s6e4",
+      "path": "main/README.md",
+      "url": "https://github.com/topprismdata/kaggle-ps-s6e4/blob/main/README.md",
+      "blob_sha": "169e8cbbdba52cb58c6b012e7fba1d38b619396d",
+      "problem": "三分类；Balanced Accuracy。",
+      "finding": "README 报告自训练最佳 Public LB 0.97785，外部预测整合后 0.98150；迭代伪标签出现退化。",
+      "limits": "两种成绩不可混同；未核对外部榜单、比赛规则及奖金。",
+      "opportunities": [
+        "O008"
+      ],
+      "relation": "表格学习经验仅作候选，不等于实体匹配能力。",
+      "evidence": "REPOSITORY_REPORTED",
+      "transfer": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "K003",
+      "kind": "历史竞赛",
+      "title": "DuckBench · Saucer K43",
+      "repo": "duckbench-rir",
+      "path": "feature/sprint-chain-r11/kb/K43-saucer-a5-official-champion-2026-12-04.md",
+      "url": "https://github.com/topprismdata/duckbench-rir/blob/feature/sprint-chain-r11/kb/K43-saucer-a5-official-champion-2026-12-04.md",
+      "blob_sha": "bb21d8c2954fdad1b031f950c9241a07fda9cd4f",
+      "problem": "物理智能、强化学习与独立评价；2026-12-04。",
+      "finding": "K43 报告 65.36 rpm、排名 1/6、attempt ibsyzm3swq0w；相同种子配对评估。报告亦记录 H/F 池长尾与 falls。",
+      "limits": "仓库自报，未独立读取官方榜或原始 JSON；方法论有效性、奖金及迁移均未验证。",
+      "opportunities": [
+        "O007"
+      ],
+      "relation": "物理智能与评测协议候选复用，任务机制不等同。",
+      "evidence": "REPOSITORY_REPORTED",
+      "transfer": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "K004",
+      "kind": "历史竞赛",
+      "title": "DuckBench · Steps",
+      "repo": "duckbench-rir",
+      "path": "feature/sprint-chain-r11/README.md",
+      "url": "https://github.com/topprismdata/duckbench-rir/blob/feature/sprint-chain-r11/README.md",
+      "blob_sha": "313247c213d57e58d082960c2dfd84a7991ae591",
+      "problem": "双足台阶控制、强化学习。",
+      "finding": "README 报告 5.234 s、24 隐藏种子、attempt po1f7ho7z8i4；本地64种子4次未完赛。",
+      "limits": "榜位是历史自报，非当前实时排名；未独立核验、未核算成本和奖金。",
+      "opportunities": [
+        "O007"
+      ],
+      "relation": "候选方法：基线及全分布风险，不是已验证技能。",
+      "evidence": "REPOSITORY_REPORTED",
+      "transfer": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "K005",
+      "kind": "研究方法",
+      "title": "When Not to Reconfigure?",
+      "repo": "agentic-warehouse-engine",
+      "path": "main/README.md",
+      "url": "https://github.com/topprismdata/agentic-warehouse-engine/blob/main/README.md",
+      "blob_sha": "2e88aec23e80fc3aa2b730f77b3a73467644cd58",
+      "problem": "在线优化、切换成本、仓库重配置。",
+      "finding": "README 报告六个公开需求数据集、八个评价设置、29次实验；保守策略是重要比较基线。",
+      "limits": "不证明所有仓库都无重配置价值；非生产 WMS，未复现实验。",
+      "opportunities": [
+        "O001",
+        "O002"
+      ],
+      "relation": "方法候选：约束建模、在线优化及保守基线。",
+      "evidence": "REPOSITORY_REPORTED",
+      "transfer": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "K006",
+      "kind": "语义治理",
+      "title": "Prism Ontology",
+      "repo": "prism-ontology",
+      "path": "main/README.md",
+      "url": "https://github.com/topprismdata/prism-ontology/blob/main/README.md",
+      "blob_sha": "9eac4ce46148c895bc34202198124d56bb537f31",
+      "problem": "共享语义契约与 Operational Profile。",
+      "finding": "现有规范区分实体/角色、计划/事件/记录、观测/估计、主张/事实；首个 Profile 为 Outlet Insight。",
+      "limits": "ROI Profile 尚未定义或通过 SHACL；不把现有售点 Profile 当作科研执行授权。",
+      "opportunities": [],
+      "relation": "ROI 应形成场景 Profile，复用共享概念。",
+      "evidence": "REPOSITORY_REPORTED",
+      "transfer": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "K007",
+      "kind": "决策方法",
+      "title": "第二道棱镜",
+      "repo": "second-prism",
+      "path": "main/README.md",
+      "url": "https://github.com/topprismdata/second-prism/blob/main/README.md",
+      "blob_sha": "cd8f4e6bbc23e43d366c41dcf5916d8ef455ebc2",
+      "problem": "Prism Intelligence / Decision Memory。",
+      "finding": "README 描述现实理解、约束取舍、可授权行动和反馈闭环。",
+      "limits": "只登记方法入口，不复制书稿；不宣称存在已验证 API。",
+      "opportunities": [],
+      "relation": "对应机会判断与经营复盘。",
+      "evidence": "REPOSITORY_REPORTED",
+      "transfer": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "K008",
+      "kind": "能力治理",
+      "title": "Agent Nurture Framework",
+      "repo": "agent-nurture-framework",
+      "path": "main/README.md",
+      "url": "https://github.com/topprismdata/agent-nurture-framework/blob/main/README.md",
+      "blob_sha": "9b25cd6f1ad59527bfdcaca1c1c213538ffb9883",
+      "problem": "经验到能力的治理及评测协议。",
+      "finding": "六类契约；权威和知识分平面；晋级取决于风险和证据。",
+      "limits": "未验证具体技能、迁移或生产集成；知识不能自动成为权限。",
+      "opportunities": [],
+      "relation": "所有知识复用先作候选。",
+      "evidence": "REPOSITORY_REPORTED",
+      "transfer": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "K009",
+      "kind": "知识目录",
+      "title": "TopPrism Knowledge Graph",
+      "repo": "topprism-knowledge-graph",
+      "path": "main/graph.json",
+      "url": "https://github.com/topprismdata/topprism-knowledge-graph/blob/main/graph.json",
+      "blob_sha": "96f0eb226c45b90392028b768402c85cde132489",
+      "problem": "公开仓库目录，v2.1 冻结快照。",
+      "finding": "读取图谱统计：62公开仓、8私有排除、70合计；图谱是仓库目录。",
+      "limits": "本次未读取全部62仓源码；不能由目录元数据推出科研能力。",
+      "opportunities": [],
+      "relation": "来源目录入口，非已验证技能总账。",
+      "evidence": "CATALOG_READ",
+      "transfer": "NOT_ESTABLISHED"
+    }
+  ]
+}

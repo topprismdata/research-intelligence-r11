@@ -1,0 +1,16 @@
+CANDIDATE K
+D1: 8.5 - The home view puts the ranked verification queue and its 4 counters directly under a HOLD truthfulness banner, with a prominent 进入候选列表 CTA in the preview panel; the counter row is a modest dilution but the queue table still owns the first screen.
+D2: 8.7 - The 4-column table has consistent column starts across home/list views, clean CJK/Latin mixing with no broken wraps, and a scannable 待核验/资格待确认 dot column; some 下一步核查 text truncates with ellipsis, and the mobile cards need field labels to stay legible.
+D3: 9.0 - Detail reads evidence (资格, 来源, 截止, 日期口径) → 核验阻断 amber callout "不能认定可参赛或可执行" → what is missing (未接入或未知，不解释为零) in a logical left-to-right order; the empty state gives a clear 没有符合筛选条件的记录 message with a 清除筛选 recovery action and a "尚未选中候选" preview, and the footer wording (资格待确认不表示符合资格) is consistent with the in-table labels.
+D4: 8.8 - One coherent language: single dark sidebar, consistent card/border tokens, consistent amber HOLD semantics, and a finished detail grid; only nit is the dense row density where the meta line and 查看证据 link compete for space in the title cell.
+D5: 8.6 - The mobile list reflows to per-record cards with visible 外部截止候选 / 资格 / 来源 labels and the 1024 view collapses to icons plus a two-column split; the keyboard focus ring on the FrontierOR Challenge title link is a crisp blue outline and the selected Huawei row is boxed and tinted, though the mobile filter row crams 拟议优先级 next to a full-width search box.
+K_MEAN: 8.72
+K_MIN: 8.5
+CANDIDATE M
+D1: 8.4 - The same queue-first structure and HOLD banner apply with an equally prominent 进入候选列表 CTA, but the wider default table row heights push the footer note off the bottom edge of the 1440x900 first screen, so slightly less of the queue context is visible.
+D2: 8.0 - Columns align and Latin/CJK mix is clean, but the 下一步核查 column is measurably narrower than K's (text cuts earlier, e.g. "每题最多1…"), and the mobile cards drop the 外部截止候选 / 资格 / 来源 field labels so the date-vs-status columns become ambiguous; the footer also mixes terminology, saying 资格 UNKNOWN while every table cell reads 资格待确认.
+D3: 8.5 - The detail page correctly separates 关键证据与资格 from a 核验阻断 side panel with an amber "不能认定可参赛或可执行 / 下一步核验建议（不是分流）" callout plus HOLD badge, and the empty state is clean with a 清除筛选 button and "尚未选中候选" preview; deductions come from the UNKNOWN/待确认 terminology mismatch and the detail left column ending in a large blank region that breaks the vertical evidence rhythm.
+D4: 8.5 - Visually consistent and un-placeholder-looking throughout, with stable tokens and a legible icon-rail collapse at 1024, but the single-column detail list leaves obvious dead space and the mobile filter block ends with an orphaned 重置 button on its own row.
+D5: 8.2 - The focus ring on FrontierOR Challenge and the boxed/tinted Huawei selected row are clearly visible, and the 390 filter grid (拟议优先级/领域/排序 in three columns) is tidier than K's; offsetting that, the mobile list cards lose the field labels and the 1024 preview column squeezes the 下一步核查 text hard ("团队须2–4名合格自然人…" cut).
+M_MEAN: 8.30
+M_MIN: 8.0

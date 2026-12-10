@@ -1,0 +1,50 @@
+{
+  "K_1440": {
+    "panelH": 453,
+    "mainColH": 298,
+    "mainSlack": 154,
+    "railColH": 453,
+    "railSlack": 0,
+    "railPanelH": 453,
+    "mainGridItems": 3,
+    "railGridItems": 9,
+    "outerCols": "737.578px 464.422px",
+    "innerCols": "342.781px 342.797px"
+  },
+  "K_1024": {
+    "panelH": 473,
+    "mainColH": 319,
+    "mainSlack": 154,
+    "railColH": 473,
+    "railSlack": 0,
+    "railPanelH": 473,
+    "mainGridItems": 3,
+    "railGridItems": 9,
+    "outerCols": "557.172px 350.828px",
+    "innerCols": "252.578px 252.594px"
+  },
+  "M_1440": {
+    "panelH": 526,
+    "mainColH": 442,
+    "mainSlack": 84,
+    "railColH": 463,
+    "railSlack": 64,
+    "railPanelH": 526,
+    "mainGridItems": 6,
+    "railGridItems": 7,
+    "outerCols": "735.125px 462.875px",
+    "innerCols": "none"
+  },
+  "M_1024": {
+    "panelH": 526,
+    "mainColH": 442,
+    "mainSlack": 84,
+    "railColH": 483,
+    "railSlack": 43,
+    "railPanelH": 526,
+    "mainGridItems": 6,
+    "railGridItems": 7,
+    "outerCols": "554.719px 349.281px",
+    "innerCols": "none"
+  }
+}

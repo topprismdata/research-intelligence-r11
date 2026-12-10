@@ -1,0 +1,1262 @@
+[
+  {
+    "test_id": "ROI-R11-R4-EXIT-01",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "ed84e92cf4fb3d41626618bc302d211b48f405daa23e865e9c4d4b3934b3eaa6",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-DISCOVERED",
+      "DEMO-EXPIRED"
+    ],
+    "expected": {
+      "state": "DEMO-EXPIRED",
+      "one_event_from": "DEMO-DISCOVERED",
+      "one_event_to": "DEMO-EXPIRED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-DISCOVERED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-DISCOVERED','DEMO-EXPIRED')",
+      "after_click": {
+        "state": "DEMO-EXPIRED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-DISCOVERED",
+            "to": "DEMO-EXPIRED",
+            "detail": "教学分支 DEMO-EXPIRED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-EXPIRED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-DISCOVERED",
+            "to": "DEMO-EXPIRED",
+            "detail": "教学分支 DEMO-EXPIRED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R11-R4-EXIT-01.json",
+    "raw_artifact_sha256": "143e778e846d7979c0f01909c65546beeaf25c596b0dcde2ed4f2fbf9582c978",
+    "time": "2026-12-05T02:32:45.511896+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R11-R4-EXIT-02",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "ed84e92cf4fb3d41626618bc302d211b48f405daa23e865e9c4d4b3934b3eaa6",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-SCREENED",
+      "DEMO-DECLINED"
+    ],
+    "expected": {
+      "state": "DEMO-DECLINED",
+      "one_event_from": "DEMO-SCREENED",
+      "one_event_to": "DEMO-DECLINED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-SCREENED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-SCREENED','DEMO-DECLINED')",
+      "after_click": {
+        "state": "DEMO-DECLINED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-SCREENED",
+            "to": "DEMO-DECLINED",
+            "detail": "教学分支 DEMO-DECLINED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-DECLINED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-SCREENED",
+            "to": "DEMO-DECLINED",
+            "detail": "教学分支 DEMO-DECLINED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R11-R4-EXIT-02.json",
+    "raw_artifact_sha256": "2d7a136e0ef101b47c9fe6d866d1569fa7930b60965a0a8d664cb64bf3e5479c",
+    "time": "2026-12-05T02:32:45.978057+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R11-R4-EXIT-03",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "ed84e92cf4fb3d41626618bc302d211b48f405daa23e865e9c4d4b3934b3eaa6",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-SCREENED",
+      "DEMO-EXPIRED"
+    ],
+    "expected": {
+      "state": "DEMO-EXPIRED",
+      "one_event_from": "DEMO-SCREENED",
+      "one_event_to": "DEMO-EXPIRED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-SCREENED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-SCREENED','DEMO-EXPIRED')",
+      "after_click": {
+        "state": "DEMO-EXPIRED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-SCREENED",
+            "to": "DEMO-EXPIRED",
+            "detail": "教学分支 DEMO-EXPIRED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-EXPIRED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-SCREENED",
+            "to": "DEMO-EXPIRED",
+            "detail": "教学分支 DEMO-EXPIRED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R11-R4-EXIT-03.json",
+    "raw_artifact_sha256": "9ba7f1cb44d6be4f407c5b188b3baf520930b51ab932052bb96fd1e8b08a4624",
+    "time": "2026-12-05T02:32:46.294290+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R11-R4-EXIT-04",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "ed84e92cf4fb3d41626618bc302d211b48f405daa23e865e9c4d4b3934b3eaa6",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-SELECTED",
+      "DEMO-EXPIRED"
+    ],
+    "expected": {
+      "state": "DEMO-EXPIRED",
+      "one_event_from": "DEMO-SELECTED",
+      "one_event_to": "DEMO-EXPIRED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-SELECTED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-SELECTED','DEMO-EXPIRED')",
+      "after_click": {
+        "state": "DEMO-EXPIRED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-SELECTED",
+            "to": "DEMO-EXPIRED",
+            "detail": "教学分支 DEMO-EXPIRED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-EXPIRED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-SELECTED",
+            "to": "DEMO-EXPIRED",
+            "detail": "教学分支 DEMO-EXPIRED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R11-R4-EXIT-04.json",
+    "raw_artifact_sha256": "00f64a58f4f34fc15fbc9914f2e5742952fb390bc1236b47e3ace0178bbe7597",
+    "time": "2026-12-05T02:32:46.575772+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R11-R4-EXIT-05",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "ed84e92cf4fb3d41626618bc302d211b48f405daa23e865e9c4d4b3934b3eaa6",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-AUTHORIZED",
+      "DEMO-TERMINATED"
+    ],
+    "expected": {
+      "state": "DEMO-TERMINATED",
+      "one_event_from": "DEMO-AUTHORIZED",
+      "one_event_to": "DEMO-TERMINATED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-AUTHORIZED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-AUTHORIZED','DEMO-TERMINATED')",
+      "after_click": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-AUTHORIZED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-AUTHORIZED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R11-R4-EXIT-05.json",
+    "raw_artifact_sha256": "fbb777291bc11c4c731e8a740e69de18021cf5b50ee415543f5d1bb49334fbe4",
+    "time": "2026-12-05T02:32:46.826012+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R11-R4-EXIT-06",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "ed84e92cf4fb3d41626618bc302d211b48f405daa23e865e9c4d4b3934b3eaa6",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-TEAM_CONFIRMED",
+      "DEMO-TERMINATED"
+    ],
+    "expected": {
+      "state": "DEMO-TERMINATED",
+      "one_event_from": "DEMO-TEAM_CONFIRMED",
+      "one_event_to": "DEMO-TERMINATED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-TEAM_CONFIRMED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-TEAM_CONFIRMED','DEMO-TERMINATED')",
+      "after_click": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-TEAM_CONFIRMED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-TEAM_CONFIRMED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R11-R4-EXIT-06.json",
+    "raw_artifact_sha256": "566827eb16b819a899d46425738f2e52a2fa4086db21f1e3c807a81bd47dabd7",
+    "time": "2026-12-05T02:32:47.055994+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R11-R4-EXIT-07",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "ed84e92cf4fb3d41626618bc302d211b48f405daa23e865e9c4d4b3934b3eaa6",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-ACTIVE",
+      "DEMO-TERMINATED"
+    ],
+    "expected": {
+      "state": "DEMO-TERMINATED",
+      "one_event_from": "DEMO-ACTIVE",
+      "one_event_to": "DEMO-TERMINATED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-ACTIVE",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-ACTIVE','DEMO-TERMINATED')",
+      "after_click": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-ACTIVE",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-ACTIVE",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R11-R4-EXIT-07.json",
+    "raw_artifact_sha256": "7e673e87b818177cc4988c419c645c26d4afe1ccae33a8eac160822216f1239c",
+    "time": "2026-12-05T02:32:47.305991+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R11-R4-EXIT-08",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "ed84e92cf4fb3d41626618bc302d211b48f405daa23e865e9c4d4b3934b3eaa6",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-DELIVERED",
+      "DEMO-TERMINATED"
+    ],
+    "expected": {
+      "state": "DEMO-TERMINATED",
+      "one_event_from": "DEMO-DELIVERED",
+      "one_event_to": "DEMO-TERMINATED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-DELIVERED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-DELIVERED','DEMO-TERMINATED')",
+      "after_click": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-DELIVERED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-DELIVERED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R11-R4-EXIT-08.json",
+    "raw_artifact_sha256": "6817761cba1002d899b8ce2f4e081625e82c4b39d2d672b35508cd27f3afa482",
+    "time": "2026-12-05T02:32:47.556158+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R11-R4-EXIT-09",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "ed84e92cf4fb3d41626618bc302d211b48f405daa23e865e9c4d4b3934b3eaa6",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-EVALUATED",
+      "DEMO-TERMINATED"
+    ],
+    "expected": {
+      "state": "DEMO-TERMINATED",
+      "one_event_from": "DEMO-EVALUATED",
+      "one_event_to": "DEMO-TERMINATED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-EVALUATED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-EVALUATED','DEMO-TERMINATED')",
+      "after_click": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-EVALUATED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-EVALUATED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R11-R4-EXIT-09.json",
+    "raw_artifact_sha256": "05132a383b69838586a8e4435120319355c4569d0e7f7c2462448a5d310429bb",
+    "time": "2026-12-05T02:32:47.807645+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R11-R4-EXIT-10",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "ed84e92cf4fb3d41626618bc302d211b48f405daa23e865e9c4d4b3934b3eaa6",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-REHEARSED",
+      "DEMO-TERMINATED"
+    ],
+    "expected": {
+      "state": "DEMO-TERMINATED",
+      "one_event_from": "DEMO-REHEARSED",
+      "one_event_to": "DEMO-TERMINATED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-REHEARSED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-REHEARSED','DEMO-TERMINATED')",
+      "after_click": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-REHEARSED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-REHEARSED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R11-R4-EXIT-10.json",
+    "raw_artifact_sha256": "7910521356e3fb8089af7a0ba1aa80aef54ccc646c7553fdbd7336b458ae4451",
+    "time": "2026-12-05T02:32:48.105208+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R12-R4-EXIT-01",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "3b2857dea18cb1ff549d92d9c4ce5f046b5f611ea41f1de57198aa5882141ac4",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-DISCOVERED",
+      "DEMO-EXPIRED"
+    ],
+    "expected": {
+      "state": "DEMO-EXPIRED",
+      "one_event_from": "DEMO-DISCOVERED",
+      "one_event_to": "DEMO-EXPIRED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-DISCOVERED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-DISCOVERED','DEMO-EXPIRED')",
+      "after_click": {
+        "state": "DEMO-EXPIRED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-DISCOVERED",
+            "to": "DEMO-EXPIRED",
+            "detail": "教学分支 DEMO-EXPIRED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-EXPIRED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-DISCOVERED",
+            "to": "DEMO-EXPIRED",
+            "detail": "教学分支 DEMO-EXPIRED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R12-R4-EXIT-01.json",
+    "raw_artifact_sha256": "0e66ff159741889fdab18dd28ea838a4feeab2c3c5e926c0cf91da4db2125502",
+    "time": "2026-12-05T02:32:48.382452+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R12-R4-EXIT-02",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "3b2857dea18cb1ff549d92d9c4ce5f046b5f611ea41f1de57198aa5882141ac4",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-SCREENED",
+      "DEMO-DECLINED"
+    ],
+    "expected": {
+      "state": "DEMO-DECLINED",
+      "one_event_from": "DEMO-SCREENED",
+      "one_event_to": "DEMO-DECLINED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-SCREENED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-SCREENED','DEMO-DECLINED')",
+      "after_click": {
+        "state": "DEMO-DECLINED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-SCREENED",
+            "to": "DEMO-DECLINED",
+            "detail": "教学分支 DEMO-DECLINED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-DECLINED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-SCREENED",
+            "to": "DEMO-DECLINED",
+            "detail": "教学分支 DEMO-DECLINED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R12-R4-EXIT-02.json",
+    "raw_artifact_sha256": "3b3ed9d087d6bec5597ed050cfe4ef37dbafc4ee7d587e8649ff09a23caa2327",
+    "time": "2026-12-05T02:32:48.665011+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R12-R4-EXIT-03",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "3b2857dea18cb1ff549d92d9c4ce5f046b5f611ea41f1de57198aa5882141ac4",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-SCREENED",
+      "DEMO-EXPIRED"
+    ],
+    "expected": {
+      "state": "DEMO-EXPIRED",
+      "one_event_from": "DEMO-SCREENED",
+      "one_event_to": "DEMO-EXPIRED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-SCREENED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-SCREENED','DEMO-EXPIRED')",
+      "after_click": {
+        "state": "DEMO-EXPIRED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-SCREENED",
+            "to": "DEMO-EXPIRED",
+            "detail": "教学分支 DEMO-EXPIRED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-EXPIRED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-SCREENED",
+            "to": "DEMO-EXPIRED",
+            "detail": "教学分支 DEMO-EXPIRED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R12-R4-EXIT-03.json",
+    "raw_artifact_sha256": "3f25eba1e2fded3f40513aaff2ed3e548d341e839b7eb96831cb1ac597eb44f0",
+    "time": "2026-12-05T02:32:48.906335+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R12-R4-EXIT-04",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "3b2857dea18cb1ff549d92d9c4ce5f046b5f611ea41f1de57198aa5882141ac4",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-SELECTED",
+      "DEMO-EXPIRED"
+    ],
+    "expected": {
+      "state": "DEMO-EXPIRED",
+      "one_event_from": "DEMO-SELECTED",
+      "one_event_to": "DEMO-EXPIRED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-SELECTED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-SELECTED','DEMO-EXPIRED')",
+      "after_click": {
+        "state": "DEMO-EXPIRED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-SELECTED",
+            "to": "DEMO-EXPIRED",
+            "detail": "教学分支 DEMO-EXPIRED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-EXPIRED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-SELECTED",
+            "to": "DEMO-EXPIRED",
+            "detail": "教学分支 DEMO-EXPIRED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R12-R4-EXIT-04.json",
+    "raw_artifact_sha256": "91318c708fb796d492dbf808bb05a8f8658dc5b0246f85323ac9bd0bb934240e",
+    "time": "2026-12-05T02:32:49.172053+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R12-R4-EXIT-05",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "3b2857dea18cb1ff549d92d9c4ce5f046b5f611ea41f1de57198aa5882141ac4",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-AUTHORIZED",
+      "DEMO-TERMINATED"
+    ],
+    "expected": {
+      "state": "DEMO-TERMINATED",
+      "one_event_from": "DEMO-AUTHORIZED",
+      "one_event_to": "DEMO-TERMINATED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-AUTHORIZED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-AUTHORIZED','DEMO-TERMINATED')",
+      "after_click": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-AUTHORIZED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-AUTHORIZED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R12-R4-EXIT-05.json",
+    "raw_artifact_sha256": "b87d89288bdfa1639eabc92b9ac042cc3cffd5cdad899f6fbda54bb87a36438b",
+    "time": "2026-12-05T02:32:49.438531+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R12-R4-EXIT-06",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "3b2857dea18cb1ff549d92d9c4ce5f046b5f611ea41f1de57198aa5882141ac4",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-TEAM_CONFIRMED",
+      "DEMO-TERMINATED"
+    ],
+    "expected": {
+      "state": "DEMO-TERMINATED",
+      "one_event_from": "DEMO-TEAM_CONFIRMED",
+      "one_event_to": "DEMO-TERMINATED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-TEAM_CONFIRMED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-TEAM_CONFIRMED','DEMO-TERMINATED')",
+      "after_click": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-TEAM_CONFIRMED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-TEAM_CONFIRMED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R12-R4-EXIT-06.json",
+    "raw_artifact_sha256": "22a071a9c1156d8a313633ded1e5cd998e8bd88080853bc892820142eb6a52ac",
+    "time": "2026-12-05T02:32:49.685007+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R12-R4-EXIT-07",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "3b2857dea18cb1ff549d92d9c4ce5f046b5f611ea41f1de57198aa5882141ac4",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-ACTIVE",
+      "DEMO-TERMINATED"
+    ],
+    "expected": {
+      "state": "DEMO-TERMINATED",
+      "one_event_from": "DEMO-ACTIVE",
+      "one_event_to": "DEMO-TERMINATED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-ACTIVE",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-ACTIVE','DEMO-TERMINATED')",
+      "after_click": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-ACTIVE",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-ACTIVE",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R12-R4-EXIT-07.json",
+    "raw_artifact_sha256": "9fc38ef7bcc6226c1abc43380a238bb05dc79713de204b3fbc8201c5eac63e3a",
+    "time": "2026-12-05T02:32:49.956930+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R12-R4-EXIT-08",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "3b2857dea18cb1ff549d92d9c4ce5f046b5f611ea41f1de57198aa5882141ac4",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-DELIVERED",
+      "DEMO-TERMINATED"
+    ],
+    "expected": {
+      "state": "DEMO-TERMINATED",
+      "one_event_from": "DEMO-DELIVERED",
+      "one_event_to": "DEMO-TERMINATED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-DELIVERED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-DELIVERED','DEMO-TERMINATED')",
+      "after_click": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-DELIVERED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-DELIVERED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R12-R4-EXIT-08.json",
+    "raw_artifact_sha256": "54550050d47d2774cefc4c620399c28b7202d9b759544722f0567dc3f0454736",
+    "time": "2026-12-05T02:32:50.257352+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R12-R4-EXIT-09",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "3b2857dea18cb1ff549d92d9c4ce5f046b5f611ea41f1de57198aa5882141ac4",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-EVALUATED",
+      "DEMO-TERMINATED"
+    ],
+    "expected": {
+      "state": "DEMO-TERMINATED",
+      "one_event_from": "DEMO-EVALUATED",
+      "one_event_to": "DEMO-TERMINATED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-EVALUATED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-EVALUATED','DEMO-TERMINATED')",
+      "after_click": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-EVALUATED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-EVALUATED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R12-R4-EXIT-09.json",
+    "raw_artifact_sha256": "d85d7ad7a23c6144075e7457bac7dd74bdc838a6fab140a3aebcd9f8ffd512f2",
+    "time": "2026-12-05T02:32:50.521813+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  },
+  {
+    "test_id": "ROI-R12-R4-EXIT-10",
+    "WP": "UNKNOWN (local prototype self-test; no authorized TRS WP binding)",
+    "protocol_version": "Round4 exit replay v1; D12 evidence field structure; not a D12 gate",
+    "source_revision": "3b2857dea18cb1ff549d92d9c4ce5f046b5f611ea41f1de57198aa5882141ac4",
+    "environment_identity": "Chromium 144.0.7559.96; Playwright set_content; 1536x1024; network aborted; current developer session",
+    "branch": [
+      "DEMO-REHEARSED",
+      "DEMO-TERMINATED"
+    ],
+    "expected": {
+      "state": "DEMO-TERMINATED",
+      "one_event_from": "DEMO-REHEARSED",
+      "one_event_to": "DEMO-TERMINATED",
+      "terminal_no_change": true,
+      "page_errors": []
+    },
+    "actual": {
+      "before": {
+        "state": "DEMO-REHEARSED",
+        "events": []
+      },
+      "selector_count": 1,
+      "onclick": "lcStep('DEMO-LC1','DEMO-REHEARSED','DEMO-TERMINATED')",
+      "after_click": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-REHEARSED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ],
+        "terminal_text": true
+      },
+      "after_next": {
+        "state": "DEMO-TERMINATED",
+        "events": [
+          {
+            "id": "LC-E1",
+            "from": "DEMO-REHEARSED",
+            "to": "DEMO-TERMINATED",
+            "detail": "教学分支 DEMO-TERMINATED；非 D07 权威迁移，无真实副作用",
+            "mode": "SIMULATED",
+            "object_id": "DEMO-LC1"
+          }
+        ]
+      },
+      "page_errors": [],
+      "exception": null
+    },
+    "exit_status": 0,
+    "raw_artifact": "ROI-R12-R4-EXIT-10.json",
+    "raw_artifact_sha256": "8ae6f34ffadfb5d5f304bb545530aa4b3159a4da2811cced42d34eb9fc8654f1",
+    "time": "2026-12-05T02:32:50.793507+00:00",
+    "limitations": "direct source-state injection; actual Playwright click; terminal NEXT direct JS; no full path, real authorization or production execution",
+    "executor": "current ChatGPT developer self-audit session; human identity not asserted",
+    "independent_reviewer": "UNASSIGNED",
+    "status": "PASS_REPORTED"
+  }
+]

@@ -1,0 +1,725 @@
+{
+ "K_A18@1440": {
+  "filter": {
+   "barRect": [
+    289,
+    358,
+    70
+   ],
+   "controls": [
+    {
+     "tag": "INPUT",
+     "type": "text",
+     "txt": "名称、ID、领域",
+     "top": 313,
+     "left": 230,
+     "w": 176,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "top": 314,
+     "left": 418,
+     "w": 176,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n运筹优化\n多Age",
+     "top": 314,
+     "left": 607,
+     "w": 176,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "按日期\n按名称",
+     "top": 314,
+     "left": 795,
+     "w": 176,
+     "border": "1px solid"
+    },
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "重置",
+     "top": 315,
+     "left": 983,
+     "w": 52,
+     "border": "1px solid"
+    }
+   ],
+   "modalTop": 314,
+   "orphanControls": [
+    {
+     "txt": "名称、ID、领域",
+     "top": 313,
+     "left": 230
+    },
+    {
+     "txt": "重置",
+     "top": 315,
+     "left": 983
+    }
+   ],
+   "rowsUsed": 3
+  },
+  "detail": {
+   "panelTop": 273,
+   "panelBottom": 728,
+   "panelHeight": 456,
+   "contentBottom": 631,
+   "contentHeight": 358,
+   "emptyBelowMainLine": 97,
+   "emptyFractionOfPanel": 0.213,
+   "emptyFractionOfContent": 0.271,
+   "mainBottom": 648,
+   "mainColumnHeight": 373
+  }
+ },
+ "K_A18@1024": {
+  "filter": {
+   "barRect": [
+    289,
+    415,
+    126
+   ],
+   "controls": [
+    {
+     "tag": "INPUT",
+     "type": "text",
+     "txt": "名称、ID、领域",
+     "top": 313,
+     "left": 108,
+     "w": 566,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "top": 371,
+     "left": 108,
+     "w": 159,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n运筹优化\n多Age",
+     "top": 371,
+     "left": 279,
+     "w": 159,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "按日期\n按名称",
+     "top": 371,
+     "left": 451,
+     "w": 159,
+     "border": "1px solid"
+    },
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "重置",
+     "top": 371,
+     "left": 622,
+     "w": 52,
+     "border": "1px solid"
+    }
+   ],
+   "modalTop": 371,
+   "orphanControls": [
+    {
+     "txt": "名称、ID、领域",
+     "top": 313,
+     "left": 108
+    }
+   ],
+   "rowsUsed": 2
+  },
+  "detail": {
+   "panelTop": 273,
+   "panelBottom": 748,
+   "panelHeight": 476,
+   "contentBottom": 651,
+   "contentHeight": 379,
+   "emptyBelowMainLine": 97,
+   "emptyFractionOfPanel": 0.204,
+   "emptyFractionOfContent": 0.256,
+   "mainBottom": 668,
+   "mainColumnHeight": 394
+  }
+ },
+ "K_A18@390": {
+  "filter": {
+   "barRect": [
+    312,
+    450,
+    138
+   ],
+   "controls": [
+    {
+     "tag": "INPUT",
+     "type": "text",
+     "txt": "名称、ID、领域",
+     "top": 340,
+     "left": 36,
+     "w": 220,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "top": 341,
+     "left": 264,
+     "w": 90,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n运筹优化\n多Age",
+     "top": 403,
+     "left": 36,
+     "w": 120,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "按日期\n按名称",
+     "top": 403,
+     "left": 164,
+     "w": 77,
+     "border": "1px solid"
+    },
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "重置",
+     "top": 403,
+     "left": 249,
+     "w": 52,
+     "border": "1px solid"
+    }
+   ],
+   "modalTop": 403,
+   "orphanControls": [
+    {
+     "txt": "名称、ID、领域",
+     "top": 340,
+     "left": 36
+    },
+    {
+     "txt": "全部\n重点\n储备\n观察\n",
+     "top": 341,
+     "left": 264
+    }
+   ],
+   "rowsUsed": 3
+  },
+  "detail": {
+   "panelTop": 324,
+   "panelBottom": 1332,
+   "panelHeight": 1008,
+   "contentBottom": 877,
+   "contentHeight": 553,
+   "emptyBelowMainLine": 456,
+   "emptyFractionOfPanel": 0.452,
+   "emptyFractionOfContent": 0.825,
+   "mainBottom": 887,
+   "mainColumnHeight": 561
+  }
+ },
+ "M_A7@1440": {
+  "filter": {
+   "barRect": [
+    325,
+    403,
+    78
+   ],
+   "controls": [
+    {
+     "tag": "INPUT",
+     "type": "text",
+     "txt": "名称、ID、领域",
+     "top": 354,
+     "left": 234,
+     "w": 386,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "top": 355,
+     "left": 628,
+     "w": 90,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n运筹优化\n多Age",
+     "top": 355,
+     "left": 726,
+     "w": 160,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "按日期\n按名称",
+     "top": 355,
+     "left": 894,
+     "w": 77,
+     "border": "1px solid"
+    },
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "重置",
+     "top": 355,
+     "left": 979,
+     "w": 52,
+     "border": "1px solid"
+    }
+   ],
+   "modalTop": 355,
+   "orphanControls": [
+    {
+     "txt": "名称、ID、领域",
+     "top": 354,
+     "left": 234
+    }
+   ],
+   "rowsUsed": 2
+  },
+  "detail": {
+   "panelTop": 303,
+   "panelBottom": 832,
+   "panelHeight": 529,
+   "contentBottom": 815,
+   "contentHeight": 512,
+   "emptyBelowMainLine": 17,
+   "emptyFractionOfPanel": 0.032,
+   "emptyFractionOfContent": 0.033,
+   "mainBottom": 831,
+   "mainColumnHeight": 526
+  }
+ },
+ "M_A7@1024": {
+  "filter": {
+   "barRect": [
+    325,
+    447,
+    122
+   ],
+   "controls": [
+    {
+     "tag": "INPUT",
+     "type": "text",
+     "txt": "名称、ID、领域",
+     "top": 354,
+     "left": 112,
+     "w": 207,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "top": 355,
+     "left": 327,
+     "w": 90,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n运筹优化\n多Age",
+     "top": 355,
+     "left": 425,
+     "w": 160,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "按日期\n按名称",
+     "top": 355,
+     "left": 593,
+     "w": 77,
+     "border": "1px solid"
+    },
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "重置",
+     "top": 399,
+     "left": 112,
+     "w": 52,
+     "border": "1px solid"
+    }
+   ],
+   "modalTop": 355,
+   "orphanControls": [
+    {
+     "txt": "名称、ID、领域",
+     "top": 354,
+     "left": 112
+    },
+    {
+     "txt": "重置",
+     "top": 399,
+     "left": 112
+    }
+   ],
+   "rowsUsed": 3
+  },
+  "detail": {
+   "panelTop": 303,
+   "panelBottom": 832,
+   "panelHeight": 529,
+   "contentBottom": 815,
+   "contentHeight": 512,
+   "emptyBelowMainLine": 17,
+   "emptyFractionOfPanel": 0.032,
+   "emptyFractionOfContent": 0.033,
+   "mainBottom": 831,
+   "mainColumnHeight": 526
+  }
+ },
+ "M_A7@390": {
+  "filter": {
+   "barRect": [
+    307,
+    489,
+    182
+   ],
+   "controls": [
+    {
+     "tag": "INPUT",
+     "type": "text",
+     "txt": "名称、ID、领域",
+     "top": 335,
+     "left": 24,
+     "w": 342,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "top": 398,
+     "left": 24,
+     "w": 90,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n运筹优化\n多Age",
+     "top": 398,
+     "left": 122,
+     "w": 120,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "按日期\n按名称",
+     "top": 398,
+     "left": 250,
+     "w": 77,
+     "border": "1px solid"
+    },
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "重置",
+     "top": 442,
+     "left": 24,
+     "w": 52,
+     "border": "1px solid"
+    }
+   ],
+   "modalTop": 398,
+   "orphanControls": [
+    {
+     "txt": "名称、ID、领域",
+     "top": 335,
+     "left": 24
+    },
+    {
+     "txt": "重置",
+     "top": 442,
+     "left": 24
+    }
+   ],
+   "rowsUsed": 3
+  },
+  "detail": {
+   "panelTop": 321,
+   "panelBottom": 1289,
+   "panelHeight": 968,
+   "contentBottom": 853,
+   "contentHeight": 533,
+   "emptyBelowMainLine": 436,
+   "emptyFractionOfPanel": 0.45,
+   "emptyFractionOfContent": 0.818,
+   "mainBottom": 863,
+   "mainColumnHeight": 541
+  }
+ },
+ "P_A16@1440": {
+  "filter": {
+   "barRect": [
+    289,
+    358,
+    70
+   ],
+   "controls": [
+    {
+     "tag": "INPUT",
+     "type": "text",
+     "txt": "名称、ID、领域",
+     "top": 313,
+     "left": 230,
+     "w": 176,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "top": 314,
+     "left": 418,
+     "w": 176,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n运筹优化\n多Age",
+     "top": 314,
+     "left": 607,
+     "w": 176,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "按日期\n按名称",
+     "top": 314,
+     "left": 795,
+     "w": 176,
+     "border": "1px solid"
+    },
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "重置",
+     "top": 315,
+     "left": 983,
+     "w": 52,
+     "border": "1px solid"
+    }
+   ],
+   "modalTop": 314,
+   "orphanControls": [
+    {
+     "txt": "名称、ID、领域",
+     "top": 313,
+     "left": 230
+    },
+    {
+     "txt": "重置",
+     "top": 315,
+     "left": 983
+    }
+   ],
+   "rowsUsed": 3
+  },
+  "detail": {
+   "panelTop": 273,
+   "panelBottom": 728,
+   "panelHeight": 456,
+   "contentBottom": 631,
+   "contentHeight": 358,
+   "emptyBelowMainLine": 97,
+   "emptyFractionOfPanel": 0.213,
+   "emptyFractionOfContent": 0.271,
+   "mainBottom": 727,
+   "mainColumnHeight": 453
+  }
+ },
+ "P_A16@1024": {
+  "filter": {
+   "barRect": [
+    289,
+    415,
+    126
+   ],
+   "controls": [
+    {
+     "tag": "INPUT",
+     "type": "text",
+     "txt": "名称、ID、领域",
+     "top": 313,
+     "left": 108,
+     "w": 566,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "top": 371,
+     "left": 108,
+     "w": 159,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n运筹优化\n多Age",
+     "top": 371,
+     "left": 279,
+     "w": 159,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "按日期\n按名称",
+     "top": 371,
+     "left": 451,
+     "w": 159,
+     "border": "1px solid"
+    },
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "重置",
+     "top": 371,
+     "left": 622,
+     "w": 52,
+     "border": "1px solid"
+    }
+   ],
+   "modalTop": 371,
+   "orphanControls": [
+    {
+     "txt": "名称、ID、领域",
+     "top": 313,
+     "left": 108
+    }
+   ],
+   "rowsUsed": 2
+  },
+  "detail": {
+   "panelTop": 273,
+   "panelBottom": 748,
+   "panelHeight": 476,
+   "contentBottom": 651,
+   "contentHeight": 379,
+   "emptyBelowMainLine": 97,
+   "emptyFractionOfPanel": 0.204,
+   "emptyFractionOfContent": 0.256,
+   "mainBottom": 747,
+   "mainColumnHeight": 473
+  }
+ },
+ "P_A16@390": {
+  "filter": {
+   "barRect": [
+    312,
+    450,
+    138
+   ],
+   "controls": [
+    {
+     "tag": "INPUT",
+     "type": "text",
+     "txt": "名称、ID、领域",
+     "top": 340,
+     "left": 36,
+     "w": 220,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n重点\n储备\n观察\n",
+     "top": 341,
+     "left": 264,
+     "w": 90,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "全部\n运筹优化\n多Age",
+     "top": 403,
+     "left": 36,
+     "w": 120,
+     "border": "1px solid"
+    },
+    {
+     "tag": "SELECT",
+     "type": "select-one",
+     "txt": "按日期\n按名称",
+     "top": 403,
+     "left": 164,
+     "w": 77,
+     "border": "1px solid"
+    },
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "txt": "重置",
+     "top": 403,
+     "left": 249,
+     "w": 52,
+     "border": "1px solid"
+    }
+   ],
+   "modalTop": 403,
+   "orphanControls": [
+    {
+     "txt": "名称、ID、领域",
+     "top": 340,
+     "left": 36
+    },
+    {
+     "txt": "全部\n重点\n储备\n观察\n",
+     "top": 341,
+     "left": 264
+    }
+   ],
+   "rowsUsed": 3
+  },
+  "detail": {
+   "panelTop": 324,
+   "panelBottom": 1332,
+   "panelHeight": 1008,
+   "contentBottom": 877,
+   "contentHeight": 553,
+   "emptyBelowMainLine": 456,
+   "emptyFractionOfPanel": 0.452,
+   "emptyFractionOfContent": 0.825,
+   "mainBottom": 887,
+   "mainColumnHeight": 561
+  }
+ }
+}

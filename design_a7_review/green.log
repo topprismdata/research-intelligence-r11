@@ -1,0 +1,39 @@
+144.0.7559.96
+390 home header Enter True
+390 home preview Enter True
+390 navigation Enter True
+390 explicit return True
+390 active tab close True
+390 empty clear True
+390 agent modal focus Escape True
+390 Agent close button trigger restoration True
+390 Agent Escape trigger restoration True
+390 close absent record fallback True
+390 geometry and 6 home rows True
+errors []
+1024 home header Enter True
+1024 home preview Enter True
+1024 navigation Enter True
+1024 explicit return True
+1024 active tab close True
+1024 empty clear True
+1024 agent modal focus Escape True
+1024 Agent close button trigger restoration True
+1024 Agent Escape trigger restoration True
+1024 close absent record fallback True
+1024 geometry and 6 home rows True
+errors []
+1440 home header Enter True
+1440 home preview Enter True
+1440 navigation Enter True
+1440 explicit return True
+1440 active tab close True
+1440 empty clear True
+1440 agent modal focus Escape True
+1440 Agent close button trigger restoration True
+1440 Agent Escape trigger restoration True
+1440 close absent record fallback True
+1440 nonzero scroll explicit return True
+1440 nonzero scroll active close True
+1440 geometry and 6 home rows True
+errors []

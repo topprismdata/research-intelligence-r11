@@ -1,0 +1,914 @@
+[
+  {
+    "test_id": "ROI-R10-LOCAL-01",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "initial page",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-02",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "focus filter 2",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-03",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "Agent scope 2",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-04",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "home drill 15",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-05",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "restore prior filter",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-06",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "map drill exact",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-07",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "tab memory",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-08",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "real proposal no approval",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-09",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "capacity overview sync",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-10",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "capacity comparison sync",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-11",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "demo plan receipt",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-12",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "stale proposal blocked",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-13",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "two projects",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-14",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "project B context and progress",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-15",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "demo teams",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-16",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "real mode isolation",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-17",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "original seed intact",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-18",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "no page errors",
+      "pass": true,
+      "errors": []
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-19",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "INCONCLUSIVE",
+    "field_count": 17,
+    "actual": {
+      "test": "file URL launch",
+      "pass": false,
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/Research_Intelligence_R10_Prototype.html\nCall log:\n  - navigating to \"file:///mnt/data/Research_Intelligence_R10_Prototype.html\", waiting until \"load\"\n"
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-20",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "click-driven simulated approval and receipt",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-21",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "portfolio click path",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-22",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "real route render smoke",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-23",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "demo route render smoke",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R10-LOCAL-24",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "740ed551d64ae8a70c890abba37b8474d9ef7ae5db128d96a4fd94ca6c6f488e",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "no UI page errors",
+      "pass": true
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-01",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "initial render and 15 seed opportunities",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-02",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "knowledge records 9",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-03",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "knowledge search",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-04",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "filtered knowledge agent scope",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-05",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "evidence details",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-06",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "knowledge agent bound",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-07",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "linked knowledge on opportunity",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-08",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "separate lifecycle scenario",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-09",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "premature action blocked",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-10",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "positive lifecycle closed with receipt",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-11",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "two independent candidates",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-12",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "failed candidate cannot rehearse",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-13",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "negative closure preserved",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-14",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "negative path marks rehearsal skipped",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-15",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "negative structured receipt excludes submission",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-16",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "real mode blocks demo operations",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-17",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "R10 capacity sync regression",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-18",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "existing metric dictionary retained",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-19",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "history route 4 cards",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-20",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "knowledge route resets to full library",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R11-LOCAL-21",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "6f7ab3ba21c0816450d648e60458c1298eb84ac730d43d8d168cbdc68b40d555",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "no page error",
+      "status": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-01",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "原始15条逐字段不变",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-02",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "原有来源及指标不变",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-03",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "演示数据原样保留",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-04",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "新候选唯一ID、共24条",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-05",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "资格全未知、无伪造项目/成本",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-06",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "16条线索9纳入7保留",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-07",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "现金池唯一方案及原币合计",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-08",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "所有新增都有证据和节点",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-09",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "地域证据覆盖3条，其余未知",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-10",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "独立JSON与内嵌数据一致",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-11",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "首页统计动态24",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-12",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "全量列表24",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-13",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "重点筛选保留2项",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-14",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "地图美国下钻消除旧筛选",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-15",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "地域现金图层仅2条",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-16",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "现金组成下钻恰好四项",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-17",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "量子赛三未来节点、排除旧节点",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-18",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "情报动态显示未纳入线索",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-19",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "详情显示完整节点及证据",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-20",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "未知地域下钻21项",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-21",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "Agent数据缺口跟随新计数",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-22",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "演示首页仍隔离",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-23",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "演示模式地图不读真实记录",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-24",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "13个工作视图渲染冒烟",
+      "result": "PASS"
+    }
+  },
+  {
+    "test_id": "ROI-R12-LOCAL-25",
+    "actual_equal_original": true,
+    "raw_digest_matches": true,
+    "original_sha256": "cb33761e48b37922cc5c6165d58719df083400ca1606bce7e70960af3abd668c",
+    "current_status": "NOT_RUN",
+    "historical_status": "PASS_REPORTED",
+    "field_count": 17,
+    "actual": {
+      "test": "浏览器未观察运行异常",
+      "result": "PASS"
+    }
+  }
+]

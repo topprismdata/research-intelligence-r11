@@ -1,0 +1,30 @@
+{
+ "ledger": "/Users/guohongbin/Downloads/Research_Intelligence_R11/design_a18_review/a18_ledger.md",
+ "enumerated_sub_claims": 40,
+ "bucket_members": {
+  "candidate-specific": 0,
+  "shared-K-and-M": 4,
+  "reference-side": 17,
+  "advisor-misread": 16,
+  "inherited-from-parent": 2,
+  "known-leftover": 1
+ },
+ "bucket_declared": {
+  "candidate-specific": 0,
+  "shared-K-and-M": 4,
+  "reference-side": 17,
+  "advisor-misread": 16,
+  "inherited-from-parent": 2,
+  "known-leftover": 1
+ },
+ "bucket_sum": 40,
+ "per_seat_counts": {
+  "A": 16,
+  "B": 16,
+  "C": 8
+ },
+ "seat_rows": 3,
+ "errors": [],
+ "score_problems": [],
+ "ok": true
+}

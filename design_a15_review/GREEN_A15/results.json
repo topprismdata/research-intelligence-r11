@@ -1,0 +1,1971 @@
+{
+  "source_sha256": "05147a80fcae4cfe8f80cc76373e60273c121a306da82b04e720f976dd56a916",
+  "browser": "Chromium via Playwright",
+  "entry": "page.set_content(actual HTML bytes)",
+  "results": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "P2_body118_table930_return",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "before": [
+          0,
+          930
+        ],
+        "saved_body": 0,
+        "after": [
+          0,
+          930
+        ],
+        "scrollIntoView_calls_after_return": 0,
+        "focus": {
+          "id": "a-search",
+          "tag": "INPUT",
+          "txt": "",
+          "rect": [
+            230,
+            313.140625,
+            176.25,
+            37.234375
+          ],
+          "visible": true,
+          "outline": "rgb(23, 101, 144) solid 2px",
+          "outlineWidth": "2px",
+          "outlineOffset": "-2px",
+          "wrap": null,
+          "thead": null,
+          "scroll": [
+            0,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "P2_body0_table0_return",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "before": [
+          0,
+          0
+        ],
+        "saved_body": 0,
+        "after": [
+          0,
+          0
+        ],
+        "scrollIntoView_calls_after_return": 0,
+        "focus": {
+          "id": "a-row-O002",
+          "tag": "BUTTON",
+          "txt": "Huawei ICPC Online Challenge 2",
+          "rect": [
+            227,
+            694.296875,
+            225.09375,
+            39.78125
+          ],
+          "visible": true,
+          "outline": "rgb(23, 101, 144) solid 2px",
+          "outlineWidth": "2px",
+          "outlineOffset": "-2px",
+          "wrap": [
+            358.375,
+            818.375
+          ],
+          "thead": [
+            358.375,
+            389.0625
+          ],
+          "scroll": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "P2_close_active_preserve_scroll",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "before": [
+          0,
+          930
+        ],
+        "saved_body": 0,
+        "after": [
+          0,
+          930
+        ],
+        "scrollIntoView_calls_after_return": 0,
+        "focus": {
+          "id": "a-search",
+          "tag": "INPUT",
+          "txt": "",
+          "rect": [
+            230,
+            313.140625,
+            176.25,
+            37.234375
+          ],
+          "visible": true,
+          "outline": "rgb(23, 101, 144) solid 2px",
+          "outlineWidth": "2px",
+          "outlineOffset": "-2px",
+          "wrap": null,
+          "thead": null,
+          "scroll": [
+            0,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "P3_sticky_header_fallback_no_scroll",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "saved_scroll": 327,
+        "restored_scroll": 327,
+        "row_thead_geometry_before_return": {
+          "row": [
+            367.296875,
+            407.078125
+          ],
+          "thead": [
+            358.375,
+            389.0625
+          ],
+          "center": 387.1875,
+          "center_occluded": true
+        },
+        "scrollIntoView_calls_after_return": 0,
+        "focus": {
+          "id": "a-search",
+          "tag": "INPUT",
+          "txt": "",
+          "rect": [
+            230,
+            313.140625,
+            176.25,
+            37.234375
+          ],
+          "visible": true,
+          "outline": "rgb(23, 101, 144) solid 2px",
+          "outlineWidth": "2px",
+          "outlineOffset": "-2px",
+          "wrap": null,
+          "thead": null,
+          "scroll": [
+            0,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "P3_full_focus_ring_inset",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "focus": {
+          "id": "a-row-O002",
+          "tag": "BUTTON",
+          "txt": "Huawei ICPC Online Challenge 2",
+          "rect": [
+            227,
+            694.296875,
+            225.09375,
+            39.78125
+          ],
+          "visible": true,
+          "outline": "rgb(23, 101, 144) solid 2px",
+          "outlineWidth": "2px",
+          "outlineOffset": "-2px",
+          "wrap": [
+            358.375,
+            818.375
+          ],
+          "thead": [
+            358.375,
+            389.0625
+          ],
+          "scroll": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "P3_empty_two_column_placeholder",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "columns": 2,
+        "expected_columns": 2,
+        "placeholder_shown": true,
+        "geometry": {
+          "cols": "837px 365px",
+          "rect": [
+            214,
+            230.75,
+            1202,
+            340.421875
+          ],
+          "previewDisplay": "block",
+          "previewText": "尚未选中候选\n\n请选择一条记录核对证据。",
+          "children": [
+            [
+              214,
+              232.75,
+              837,
+              338.421875
+            ],
+            [
+              1051,
+              232.75,
+              365,
+              81.140625
+            ]
+          ]
+        },
+        "clear_button_visible": true,
+        "clear_restores_24": true
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "FRAME_home_single_bottom_baseline",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "bottom_delta": 0.0,
+        "geometry": {
+          "shadow": "none",
+          "align": "stretch",
+          "containerBB": "1px",
+          "containerBottom": 812.69,
+          "kids": [
+            {
+              "id": "",
+              "bottom": 811.69,
+              "bb": "0px"
+            },
+            {
+              "id": "a-preview",
+              "bottom": 811.69,
+              "bb": "0px"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "FRAME_list_no_dangling_edge",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "shadow": "none",
+          "containerBB": "0px",
+          "kids": [
+            {
+              "id": "",
+              "bottom": 851.17,
+              "bb": "1px",
+              "br": "0px",
+              "bl": "0px"
+            },
+            {
+              "id": "a-preview",
+              "bottom": 763.36,
+              "bb": "1px",
+              "br": "0px",
+              "bl": "1px"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "selected_dual_columns_natural_close",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "bottom_delta": 87.8125,
+        "geometry": {
+          "grid": "837px 365px",
+          "align": "start",
+          "parent": [
+            214,
+            230.75,
+            1202,
+            620.421875
+          ],
+          "left": [
+            214,
+            232.75,
+            837,
+            618.421875
+          ],
+          "right": [
+            1051,
+            232.75,
+            365,
+            530.609375
+          ],
+          "leftBottom": "1px",
+          "rightBottom": "1px",
+          "rightLeft": "1px"
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_first_row_density",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "rowTop": 389.1,
+          "vh": 900,
+          "pct": 43.2
+        },
+        "limit_pct": 45.0
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_footer_never_half_clipped",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "footBottom": 850.171875,
+          "vh": 900,
+          "fullyBelow": false
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_footer_visible_1440",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "footBottom": 850.171875,
+          "vh": 900
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_filter_uniform_controls",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "widths": [
+            176.3,
+            176.3,
+            176.3
+          ],
+          "caps": [
+            {
+              "txt": "搜索候选",
+              "capBottom": 310.1,
+              "ctrlTop": 313.1
+            },
+            {
+              "txt": "拟议优先级",
+              "capBottom": 311.4,
+              "ctrlTop": 314.4
+            },
+            {
+              "txt": "领域",
+              "capBottom": 311.4,
+              "ctrlTop": 314.4
+            },
+            {
+              "txt": "排序",
+              "capBottom": 311.4,
+              "ctrlTop": 314.4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_next_step_clamped_3_lines",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "total": 24,
+          "clamped": 5,
+          "max": 36,
+          "heights": [
+            18,
+            36,
+            53
+          ],
+          "tooltip": 24
+        },
+        "rule": "3-line clamp active; clamped rows keep a title tooltip"
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_selected_row_fully_visible",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "row_fully_visible": true,
+        "geometry": {
+          "sel": "a-row-O002",
+          "scrollable": true,
+          "scrollTop": 0,
+          "wrap": [
+            358,
+            818
+          ],
+          "row": [
+            687,
+            761
+          ],
+          "headBottom": 389
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_col3_no_orphan_last_line",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "cells": 24,
+        "orphan_count": 0,
+        "sample": []
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_no_punct_line_start",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "violations": [],
+        "cells": {
+          "col4": 24,
+          "col3": 24
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_detail_reading_order_columnwise",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "items": [
+            {
+              "cls": "a-block",
+              "txt": "参赛主体资格资格待确",
+              "x": 232,
+              "y": 333
+            },
+            {
+              "cls": "a-block",
+              "txt": "外部截止候选2026",
+              "x": 232,
+              "y": 415
+            },
+            {
+              "cls": "a-block",
+              "txt": "日期口径公告所列结束",
+              "x": 232,
+              "y": 515
+            },
+            {
+              "cls": "a-block",
+              "txt": "官方 / 登记来源h",
+              "x": 591,
+              "y": 333
+            },
+            {
+              "cls": "a-block",
+              "txt": "本轮复核摘述本轮未重",
+              "x": 591,
+              "y": 415
+            },
+            {
+              "cls": "a-block",
+              "txt": "外部事件节点公告所列",
+              "x": 591,
+              "y": 515
+            }
+          ],
+          "cols": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "ordered": true,
+          "flow": "column",
+          "n": 6
+        },
+        "rule": "grid items must be ordered column-wise and exactly 6 items (2 facts + 4 blocks)"
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_detail_rail_single_column",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "cols": 1,
+          "display": "block",
+          "btn": {
+            "x": 971,
+            "y": 654,
+            "w": 145,
+            "prevBottom": 654,
+            "prevCls": "a-block",
+            "overflowRight": -300
+          },
+          "glued": false,
+          "railW": 463
+        },
+        "rule": "right rail is single-column; the CTA sits at the rail end"
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_title_no_leading_separator",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "count": 0,
+          "sample": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_no_cell_content_collision",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "count": 0,
+          "sample": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_no_ellipsis_clipping_in_source_cell",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "cells": 24,
+          "clipped": 0,
+          "sample": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_focus_row_clears_sticky_head",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "scrollPadTop": "42px",
+          "headH": 30.7
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_no_orphan_last_line",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "orphans": 0,
+          "total": 24
+        },
+        "limit": 0
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_detail_right_column_filled",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "contentW": 737.6,
+          "factsBottom": 0,
+          "rightLeaves": 9,
+          "belowFacts": 9
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_tab_active_distinct",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": [
+          {
+            "txt": "机会列表",
+            "active": false,
+            "bg": "rgb(221, 229, 235)",
+            "shadow": "none",
+            "fw": "400"
+          },
+          {
+            "txt": "Huawei ICPC ",
+            "active": true,
+            "bg": "rgb(255, 255, 255)",
+            "shadow": "rgb(36, 103, 141) 0px -2px 0px 0px inset",
+            "fw": "700"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_no_raw_tokens",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "tokens": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "CHROME_mode_toggle_affordance",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "bg": "rgb(255, 255, 255)",
+          "border": "1px",
+          "color": "rgb(35, 95, 128)"
+        }
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test_id": "page_errors_and_horizontal_overflow",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "errors": [],
+        "geometry": {
+          "doc": 1440,
+          "body": 1250,
+          "client": 1250
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "P3_empty_two_column_placeholder",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "columns": 2,
+        "expected_columns": 2,
+        "placeholder_shown": true,
+        "geometry": {
+          "cols": "598px 310px",
+          "rect": [
+            92,
+            230.75,
+            908,
+            396.71875
+          ],
+          "previewDisplay": "block",
+          "previewText": "尚未选中候选\n\n请选择一条记录核对证据。",
+          "children": [
+            [
+              92,
+              232.75,
+              598,
+              394.71875
+            ],
+            [
+              690,
+              232.75,
+              310,
+              81.140625
+            ]
+          ]
+        },
+        "clear_button_visible": true,
+        "clear_restores_24": true
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "FRAME_home_single_bottom_baseline",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "bottom_delta": 0.0,
+        "geometry": {
+          "shadow": "none",
+          "align": "stretch",
+          "containerBB": "1px",
+          "containerBottom": 823.47,
+          "kids": [
+            {
+              "id": "",
+              "bottom": 822.47,
+              "bb": "0px"
+            },
+            {
+              "id": "a-preview",
+              "bottom": 822.47,
+              "bb": "0px"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "FRAME_list_no_dangling_edge",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "shadow": "none",
+          "containerBB": "0px",
+          "kids": [
+            {
+              "id": "",
+              "bottom": 807.47,
+              "bb": "1px",
+              "br": "0px",
+              "bl": "0px"
+            },
+            {
+              "id": "a-preview",
+              "bottom": 790.23,
+              "bb": "1px",
+              "br": "0px",
+              "bl": "1px"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "selected_dual_columns_natural_close",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "bottom_delta": 17.234375,
+        "geometry": {
+          "grid": "598px 310px",
+          "align": "start",
+          "parent": [
+            92,
+            230.75,
+            908,
+            576.71875
+          ],
+          "left": [
+            92,
+            232.75,
+            598,
+            574.71875
+          ],
+          "right": [
+            690,
+            232.75,
+            310,
+            557.484375
+          ],
+          "leftBottom": "1px",
+          "rightBottom": "1px",
+          "rightLeft": "1px"
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_first_row_density",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "rowTop": 240.4,
+          "vh": 768,
+          "pct": 31.3
+        },
+        "limit_pct": 62.0
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_footer_never_half_clipped",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "footBottom": 806.46875,
+          "vh": 768,
+          "fullyBelow": true
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_filter_uniform_controls",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "widths": [
+            159.3,
+            159.3,
+            159.3
+          ],
+          "caps": [
+            {
+              "txt": "搜索候选",
+              "capBottom": 310.1,
+              "ctrlTop": 313.1
+            },
+            {
+              "txt": "拟议优先级",
+              "capBottom": 367.7,
+              "ctrlTop": 370.7
+            },
+            {
+              "txt": "领域",
+              "capBottom": 367.7,
+              "ctrlTop": 370.7
+            },
+            {
+              "txt": "排序",
+              "capBottom": 367.7,
+              "ctrlTop": 370.7
+            }
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_next_step_clamped_3_lines",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "total": 24,
+          "clamped": 9,
+          "max": 89,
+          "heights": [
+            36,
+            53
+          ],
+          "tooltip": 24
+        },
+        "rule": "3-line clamp active; clamped rows keep a title tooltip"
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_selected_row_fully_visible",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "row_fully_visible": true,
+        "geometry": {
+          "sel": "a-row-O002",
+          "scrollable": true,
+          "scrollTop": 205,
+          "wrap": [
+            415,
+            775
+          ],
+          "row": [
+            666,
+            767
+          ],
+          "headBottom": 445
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_col3_no_orphan_last_line",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "cells": 24,
+        "orphan_count": 0,
+        "sample": []
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_no_punct_line_start",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "violations": [],
+        "cells": {
+          "col4": 24,
+          "col3": 24
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_detail_reading_order_columnwise",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "items": [
+            {
+              "cls": "a-block",
+              "txt": "参赛主体资格资格待确",
+              "x": 110,
+              "y": 333
+            },
+            {
+              "cls": "a-block",
+              "txt": "外部截止候选2026",
+              "x": 110,
+              "y": 435
+            },
+            {
+              "cls": "a-block",
+              "txt": "日期口径公告所列结束",
+              "x": 110,
+              "y": 536
+            },
+            {
+              "cls": "a-block",
+              "txt": "官方 / 登记来源h",
+              "x": 379,
+              "y": 333
+            },
+            {
+              "cls": "a-block",
+              "txt": "本轮复核摘述本轮未重",
+              "x": 379,
+              "y": 435
+            },
+            {
+              "cls": "a-block",
+              "txt": "外部事件节点公告所列",
+              "x": 379,
+              "y": 536
+            }
+          ],
+          "cols": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "ordered": true,
+          "flow": "column",
+          "n": 6
+        },
+        "rule": "grid items must be ordered column-wise and exactly 6 items (2 facts + 4 blocks)"
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_detail_rail_single_column",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "cols": 1,
+          "display": "block",
+          "btn": {
+            "x": 668,
+            "y": 675,
+            "w": 145,
+            "prevBottom": 675,
+            "prevCls": "a-block",
+            "overflowRight": -186
+          },
+          "glued": false,
+          "railW": 350
+        },
+        "rule": "right rail is single-column; the CTA sits at the rail end"
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_title_no_leading_separator",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "count": 0,
+          "sample": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_no_cell_content_collision",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "count": 0,
+          "sample": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_no_ellipsis_clipping_in_source_cell",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "cells": 24,
+          "clipped": 0,
+          "sample": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_focus_row_clears_sticky_head",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "scrollPadTop": "42px",
+          "headH": 30.7
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_no_orphan_last_line",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "orphans": 2,
+          "total": 24
+        },
+        "limit": 3
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_no_raw_tokens",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "tokens": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_action_link_own_line",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "rows": 24,
+          "own": 24
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "CHROME_mode_toggle_affordance",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "bg": "rgb(255, 255, 255)",
+          "border": "1px",
+          "color": "rgb(35, 95, 128)"
+        }
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test_id": "page_errors_and_horizontal_overflow",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "errors": [],
+        "geometry": {
+          "doc": 1024,
+          "body": 956,
+          "client": 956
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "P2_mobile_body_scroll_return_no_second_scroll",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "saved_body": 4620,
+        "after": 4620,
+        "scrollIntoView_calls_after_return": 0,
+        "focus": {
+          "id": "",
+          "tag": "BUTTON",
+          "txt": "打开完整证据　→",
+          "rect": [
+            36,
+            658.125,
+            318,
+            38
+          ],
+          "visible": true,
+          "outline": "rgb(23, 101, 144) solid 2px",
+          "outlineWidth": "2px",
+          "outlineOffset": "-2px",
+          "wrap": null,
+          "thead": null,
+          "scroll": [
+            4620,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "P3_empty_two_column_placeholder",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "columns": 1,
+        "expected_columns": 1,
+        "placeholder_shown": true,
+        "geometry": {
+          "cols": "342px",
+          "rect": [
+            24,
+            255.6875,
+            342,
+            506.203125
+          ],
+          "previewDisplay": "block",
+          "previewText": "尚未选中候选\n\n请选择一条记录核对证据。",
+          "children": [
+            [
+              24,
+              257.6875,
+              342,
+              422.0625
+            ],
+            [
+              24,
+              679.75,
+              342,
+              82.140625
+            ]
+          ]
+        },
+        "clear_button_visible": true,
+        "clear_restores_24": true
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "mobile_single_column_no_overflow",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "columns": "342px"
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_first_row_density",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "rowTop": 450.2,
+          "vh": 844,
+          "pct": 53.3
+        },
+        "limit_pct": 56.0
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_footer_never_half_clipped",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "footBottom": 4943.765625,
+          "vh": 844,
+          "fullyBelow": true
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_selected_row_fully_visible",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "row_fully_visible": true,
+        "geometry": {
+          "sel": "a-row-O002",
+          "scrollable": false,
+          "scrollTop": 0,
+          "wrap": [
+            450,
+            4895
+          ],
+          "row": [
+            1240,
+            1409
+          ],
+          "headBottom": 1
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_col3_no_orphan_last_line",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "cells": 24,
+        "orphan_count": 0,
+        "sample": []
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_no_punct_line_start",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "violations": [],
+        "cells": {
+          "col4": 24,
+          "col3": 24
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_title_no_leading_separator",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "count": 0,
+          "sample": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_mobile_detail_h1_single_line",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "lines": [
+            "Huawei ICPC Online Challenge 2"
+          ],
+          "fontSize": "22px",
+          "text": "Huawei ICPC Online Challenge 2"
+        },
+        "rule": "mobile detail H1 must stay on one line at 22px (A7 parity)"
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_no_cell_content_collision",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "count": 0,
+          "sample": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_no_ellipsis_clipping_in_source_cell",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "cells": 24,
+          "clipped": 0,
+          "sample": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_focus_row_clears_sticky_head",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "scrollPadTop": "42px",
+          "headH": 1
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_no_orphan_last_line",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "orphans": 0,
+          "total": 24
+        },
+        "limit": 0
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_no_raw_tokens",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "tokens": []
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_mobile_field_captions",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "cells": 96,
+          "captions": [
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            },
+            {
+              "label": "候选机会",
+              "content": "\"候选机会\""
+            },
+            {
+              "label": "外部截止候选",
+              "content": "\"外部截止候选\""
+            },
+            {
+              "label": "资格 / 来源",
+              "content": "\"资格 / 来源\""
+            },
+            {
+              "label": "下一步核验",
+              "content": "\"下一步核验\""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "CHROME_mode_toggle_affordance",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "bg": "rgb(255, 255, 255)",
+          "border": "1px",
+          "color": "rgb(35, 95, 128)"
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "MOBILE_table_wrap_unbounded",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "geometry": {
+          "maxH": "none",
+          "wrapH": 4445,
+          "wrapScrollH": 4445
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test_id": "page_errors_and_horizontal_overflow",
+      "status": "PASS_REPORTED",
+      "actual": {
+        "errors": [],
+        "geometry": {
+          "doc": 390,
+          "body": 390,
+          "client": 390
+        }
+      }
+    }
+  ]
+}

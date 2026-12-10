@@ -1,0 +1,847 @@
+{
+  "tool": "verify_claims.py",
+  "base_dir": "/Users/guohongbin/Downloads/Research_Intelligence_R11/round3",
+  "artifact_facts": [
+    {
+      "id": "B.package",
+      "desc": "MANIFEST package: OK 数 / FAILED 数 / 自引用条数",
+      "value": {
+        "ok": 66,
+        "failed": 0,
+        "self_referencing_entries": 0
+      }
+    },
+    {
+      "id": "B.R11",
+      "desc": "MANIFEST R11: OK 数 / FAILED 数 / 自引用条数",
+      "value": {
+        "ok": 4,
+        "failed": 0,
+        "self_referencing_entries": 0
+      }
+    },
+    {
+      "id": "B.R12",
+      "desc": "MANIFEST R12: OK 数 / FAILED 数 / 自引用条数",
+      "value": {
+        "ok": 6,
+        "failed": 0,
+        "self_referencing_entries": 0
+      }
+    },
+    {
+      "id": "B.TRS_rc2",
+      "desc": "MANIFEST TRS_rc2: OK 数 / FAILED 数 / 自引用条数",
+      "value": {
+        "ok": 20,
+        "failed": 0,
+        "self_referencing_entries": 0
+      }
+    },
+    {
+      "id": "r11_original_zip_sha256",
+      "desc": "工件实算摘要 (original_R11_Review_Package.zip)",
+      "value": "61eb082ab17f1bc1c97bfc03b10c371bd1f185d1c0d2f471578d3d78d21772a9"
+    },
+    {
+      "id": "round2_zip_sha256",
+      "desc": "工件实算摘要 (ROI_R01_R12_Round2_Rectified.zip)",
+      "value": "2446fb6c9c954194a18b731fd16ad586a25a063c0d580041682f2dcbc0eb6e5e"
+    },
+    {
+      "id": "round3_zip_sha256",
+      "desc": "工件实算摘要 (ROI_R01_R12_Round3_Rectified.zip)",
+      "value": "bd200f80f8ebd2faba55d095d331d51fbb7174f68f84f21f92174a721853b3fe"
+    },
+    {
+      "id": "B.probe_bind.v11",
+      "desc": "第3轮探针 artifact_sha256 绑定到实际原型 (v11)",
+      "value": "ed84e92cf4fb3d41626618bc302d211b48f405daa23e865e9c4d4b3934b3eaa6"
+    },
+    {
+      "id": "B.probe_bind.v12",
+      "desc": "第3轮探针 artifact_sha256 绑定到实际原型 (v12)",
+      "value": "3b2857dea18cb1ff549d92d9c4ce5f046b5f611ea41f1de57198aa5882141ac4"
+    },
+    {
+      "id": "A.R10.ledger",
+      "desc": "R10 检查记录台账",
+      "value": {
+        "count": 24,
+        "status": {
+          "PASS_REPORTED": 23,
+          "INCONCLUSIVE": 1
+        },
+        "field_count": 17,
+        "field_sets_uniform": true,
+        "executor": [
+          "UNKNOWN"
+        ],
+        "independent_reviewer": [
+          "UNASSIGNED"
+        ],
+        "exit_status": [
+          "UNKNOWN"
+        ],
+        "current_revision_status": [
+          "NOT_RUN"
+        ],
+        "blocked": [
+          "True"
+        ],
+        "WP": [
+          "UNKNOWN（原检查未绑定TRS WP）"
+        ]
+      }
+    },
+    {
+      "id": "A.R11.ledger",
+      "desc": "R11 检查记录台账",
+      "value": {
+        "count": 21,
+        "status": {
+          "PASS_REPORTED": 21
+        },
+        "field_count": 17,
+        "field_sets_uniform": true,
+        "executor": [
+          "UNKNOWN"
+        ],
+        "independent_reviewer": [
+          "UNASSIGNED"
+        ],
+        "exit_status": [
+          "UNKNOWN"
+        ],
+        "current_revision_status": [
+          "NOT_RUN"
+        ],
+        "blocked": [
+          "True"
+        ],
+        "WP": [
+          "UNKNOWN（原检查未绑定TRS WP）"
+        ]
+      }
+    },
+    {
+      "id": "A.R12.ledger",
+      "desc": "R12 检查记录台账",
+      "value": {
+        "count": 25,
+        "status": {
+          "PASS_REPORTED": 25
+        },
+        "field_count": 17,
+        "field_sets_uniform": true,
+        "executor": [
+          "UNKNOWN"
+        ],
+        "independent_reviewer": [
+          "UNASSIGNED"
+        ],
+        "exit_status": [
+          "UNKNOWN"
+        ],
+        "current_revision_status": [
+          "NOT_RUN"
+        ],
+        "blocked": [
+          "True"
+        ],
+        "WP": [
+          "UNKNOWN（原检查未绑定TRS WP）"
+        ]
+      }
+    },
+    {
+      "id": "A.total",
+      "desc": "三轮检查记录汇总",
+      "value": {
+        "total_items": 70,
+        "status": {
+          "PASS_REPORTED": 69,
+          "INCONCLUSIVE": 1
+        }
+      }
+    },
+    {
+      "id": "C3.snapshot",
+      "desc": "ROI_R12_Snapshot 奖池字段",
+      "value": {
+        "nominal_cash_subset": null,
+        "cash_subset_ids": [],
+        "cash_subset_status": "RETRACTED"
+      }
+    },
+    {
+      "id": "C3.R12 原型.hits",
+      "desc": "R12 原型 内奖金头条数字命中数",
+      "value": 0
+    },
+    {
+      "id": "C3.R10 原型.hits",
+      "desc": "R10 原型 内奖金头条数字命中数",
+      "value": 0
+    },
+    {
+      "id": "C4.R11",
+      "desc": "R11 生命周期退出分支命名",
+      "value": {
+        "bare_name_hits": 0,
+        "prefixed_states": [
+          "DEMO-DECLINED",
+          "DEMO-EXPIRED",
+          "DEMO-TERMINATED"
+        ],
+        "next_assignments": [
+          "next=action;"
+        ]
+      }
+    },
+    {
+      "id": "C4.R12",
+      "desc": "R12 生命周期退出分支命名",
+      "value": {
+        "bare_name_hits": 0,
+        "prefixed_states": [
+          "DEMO-DECLINED",
+          "DEMO-EXPIRED",
+          "DEMO-TERMINATED"
+        ],
+        "next_assignments": [
+          "next=action;"
+        ]
+      }
+    },
+    {
+      "id": "C5.r07",
+      "desc": "R07『实际源文件存在』出现次数",
+      "value": 0
+    },
+    {
+      "id": "C5.r07.ia_t17_na",
+      "desc": "R07 含『NOT_APPLICABLE』",
+      "value": true
+    },
+    {
+      "id": "C5.r07.missing_stated",
+      "desc": "R07 含『未随包交付』",
+      "value": true
+    },
+    {
+      "id": "C5.r07.28_views",
+      "desc": "R07 含『28 个业务视图』",
+      "value": true
+    },
+    {
+      "id": "C5.r07.p0_19",
+      "desc": "R07 含『P0=19』",
+      "value": true
+    },
+    {
+      "id": "C5.r07.p1_10",
+      "desc": "R07 含『P1=10』",
+      "value": true
+    },
+    {
+      "id": "C5.r07.coverage_rule",
+      "desc": "R07 含『覆盖判定』",
+      "value": true
+    },
+    {
+      "id": "C6.ROI_Web_Agent_Integration_Design_v0.1.md",
+      "desc": "R08/R09 口径含 28/工具入口/P0",
+      "value": true
+    },
+    {
+      "id": "C6.ROI_R09_Product_Review.md",
+      "desc": "R08/R09 口径含 28/工具入口/P0",
+      "value": true
+    },
+    {
+      "id": "C7.R10",
+      "desc": "R10 裁决六字段",
+      "value": {
+        "verdict": true,
+        "approved_scope": true,
+        "blocked_scope": true,
+        "理由": true,
+        "证据": true,
+        "条件": true,
+        "复审点": true
+      }
+    },
+    {
+      "id": "C7.R11",
+      "desc": "R11 裁决六字段",
+      "value": {
+        "verdict": true,
+        "approved_scope": true,
+        "blocked_scope": true,
+        "理由": true,
+        "证据": true,
+        "条件": true,
+        "复审点": true
+      }
+    },
+    {
+      "id": "C7.R12",
+      "desc": "R12 裁决六字段",
+      "value": {
+        "verdict": true,
+        "approved_scope": true,
+        "blocked_scope": true,
+        "理由": true,
+        "证据": true,
+        "条件": true,
+        "复审点": true
+      }
+    },
+    {
+      "id": "C8.field_auth",
+      "desc": "R12 原型含 required_authorization",
+      "value": true
+    },
+    {
+      "id": "C8.field_expiry",
+      "desc": "R12 原型含 expiry",
+      "value": true
+    },
+    {
+      "id": "C8.unknown_value",
+      "desc": "R12 原型含 UNKNOWN",
+      "value": true
+    }
+  ],
+  "claim_checks": [
+    {
+      "id": "B.package.zero_failed",
+      "desc": "MANIFEST package 无 FAILED 条目",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "B.package.no_self_reference",
+      "desc": "MANIFEST package 不自引用",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "B.R11.zero_failed",
+      "desc": "MANIFEST R11 无 FAILED 条目",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "B.R11.no_self_reference",
+      "desc": "MANIFEST R11 不自引用",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "B.R12.zero_failed",
+      "desc": "MANIFEST R12 无 FAILED 条目",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "B.R12.no_self_reference",
+      "desc": "MANIFEST R12 不自引用",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "B.TRS_rc2.zero_failed",
+      "desc": "MANIFEST TRS_rc2 无 FAILED 条目",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "B.TRS_rc2.no_self_reference",
+      "desc": "MANIFEST TRS_rc2 不自引用",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "r11_original_zip_sha256",
+      "desc": "r11_original_zip_sha256 与声明一致",
+      "expected": "61eb082ab17f1bc1c97bfc03b10c371bd1f185d1c0d2f471578d3d78d21772a9",
+      "actual": "61eb082ab17f1bc1c97bfc03b10c371bd1f185d1c0d2f471578d3d78d21772a9",
+      "result": "PASS"
+    },
+    {
+      "id": "round2_zip_sha256",
+      "desc": "round2_zip_sha256 与声明一致",
+      "expected": "2446fb6c9c954194a18b731fd16ad586a25a063c0d580041682f2dcbc0eb6e5e",
+      "actual": "2446fb6c9c954194a18b731fd16ad586a25a063c0d580041682f2dcbc0eb6e5e",
+      "result": "PASS"
+    },
+    {
+      "id": "round3_zip_sha256",
+      "desc": "round3_zip_sha256 与声明一致",
+      "expected": "bd200f80f8ebd2faba55d095d331d51fbb7174f68f84f21f92174a721853b3fe",
+      "actual": "bd200f80f8ebd2faba55d095d331d51fbb7174f68f84f21f92174a721853b3fe",
+      "result": "PASS"
+    },
+    {
+      "id": "B.probe_bind.v11",
+      "desc": "探针 v11 声明的 artifact_sha256 与实际原型一致",
+      "expected": "ed84e92cf4fb3d41626618bc302d211b48f405daa23e865e9c4d4b3934b3eaa6",
+      "actual": "ed84e92cf4fb3d41626618bc302d211b48f405daa23e865e9c4d4b3934b3eaa6",
+      "result": "PASS"
+    },
+    {
+      "id": "B.probe_bind.v12",
+      "desc": "探针 v12 声明的 artifact_sha256 与实际原型一致",
+      "expected": "3b2857dea18cb1ff549d92d9c4ce5f046b5f611ea41f1de57198aa5882141ac4",
+      "actual": "3b2857dea18cb1ff549d92d9c4ce5f046b5f611ea41f1de57198aa5882141ac4",
+      "result": "PASS"
+    },
+    {
+      "id": "A.R10.count",
+      "desc": "R10 条目数",
+      "expected": 24,
+      "actual": 24,
+      "result": "PASS"
+    },
+    {
+      "id": "A.R10.status",
+      "desc": "R10 status 分布",
+      "expected": {
+        "PASS_REPORTED": 23,
+        "INCONCLUSIVE": 1
+      },
+      "actual": {
+        "PASS_REPORTED": 23,
+        "INCONCLUSIVE": 1
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "A.R10.uniform",
+      "desc": "R10 字段集统一",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "A.R10.reviewer_unassigned",
+      "desc": "R10 独立复核者仍为 UNASSIGNED（待本轮委任解除）",
+      "expected": [
+        "UNASSIGNED"
+      ],
+      "actual": [
+        "UNASSIGNED"
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "A.R10.not_run",
+      "desc": "R10 current_revision_status 全部 NOT_RUN",
+      "expected": [
+        "NOT_RUN"
+      ],
+      "actual": [
+        "NOT_RUN"
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "A.R10.wp_unbound",
+      "desc": "R10 WP 未绑定 TRS 工作包",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "A.R11.count",
+      "desc": "R11 条目数",
+      "expected": 21,
+      "actual": 21,
+      "result": "PASS"
+    },
+    {
+      "id": "A.R11.status",
+      "desc": "R11 status 分布",
+      "expected": {
+        "PASS_REPORTED": 21
+      },
+      "actual": {
+        "PASS_REPORTED": 21
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "A.R11.uniform",
+      "desc": "R11 字段集统一",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "A.R11.reviewer_unassigned",
+      "desc": "R11 独立复核者仍为 UNASSIGNED（待本轮委任解除）",
+      "expected": [
+        "UNASSIGNED"
+      ],
+      "actual": [
+        "UNASSIGNED"
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "A.R11.not_run",
+      "desc": "R11 current_revision_status 全部 NOT_RUN",
+      "expected": [
+        "NOT_RUN"
+      ],
+      "actual": [
+        "NOT_RUN"
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "A.R11.wp_unbound",
+      "desc": "R11 WP 未绑定 TRS 工作包",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "A.R12.count",
+      "desc": "R12 条目数",
+      "expected": 25,
+      "actual": 25,
+      "result": "PASS"
+    },
+    {
+      "id": "A.R12.status",
+      "desc": "R12 status 分布",
+      "expected": {
+        "PASS_REPORTED": 25
+      },
+      "actual": {
+        "PASS_REPORTED": 25
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "A.R12.uniform",
+      "desc": "R12 字段集统一",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "A.R12.reviewer_unassigned",
+      "desc": "R12 独立复核者仍为 UNASSIGNED（待本轮委任解除）",
+      "expected": [
+        "UNASSIGNED"
+      ],
+      "actual": [
+        "UNASSIGNED"
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "A.R12.not_run",
+      "desc": "R12 current_revision_status 全部 NOT_RUN",
+      "expected": [
+        "NOT_RUN"
+      ],
+      "actual": [
+        "NOT_RUN"
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "A.R12.wp_unbound",
+      "desc": "R12 WP 未绑定 TRS 工作包",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "A.total.no_verified_pass",
+      "desc": "现有记录中 VERIFIED_PASS 数量为 0",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "A.total.count",
+      "desc": "三轮条目合计 70",
+      "expected": 70,
+      "actual": 70,
+      "result": "PASS"
+    },
+    {
+      "id": "C3.snapshot.null",
+      "desc": "nominal_cash_subset 已置空",
+      "expected": null,
+      "actual": null,
+      "result": "PASS"
+    },
+    {
+      "id": "C3.snapshot.ids_empty",
+      "desc": "cash_subset_ids 已清空",
+      "expected": [],
+      "actual": [],
+      "result": "PASS"
+    },
+    {
+      "id": "C3.snapshot.retracted",
+      "desc": "cash_subset_status=RETRACTED",
+      "expected": "RETRACTED",
+      "actual": "RETRACTED",
+      "result": "PASS"
+    },
+    {
+      "id": "C3.R12 原型.zero",
+      "desc": "R12 原型 无残留 185000 聚合",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "C3.R10 原型.zero",
+      "desc": "R10 原型 无残留 185000 聚合",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "C4.R11.no_bare",
+      "desc": "R11 原型无裸 EXPIRED/DECLINED/TERMINATED 分支",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "C4.R11.three_states",
+      "desc": "R11 原型含三个 DEMO- 退出状态",
+      "expected": [
+        "DEMO-DECLINED",
+        "DEMO-EXPIRED",
+        "DEMO-TERMINATED"
+      ],
+      "actual": [
+        "DEMO-DECLINED",
+        "DEMO-EXPIRED",
+        "DEMO-TERMINATED"
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "C4.R12.no_bare",
+      "desc": "R12 原型无裸 EXPIRED/DECLINED/TERMINATED 分支",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "C4.R12.three_states",
+      "desc": "R12 原型含三个 DEMO- 退出状态",
+      "expected": [
+        "DEMO-DECLINED",
+        "DEMO-EXPIRED",
+        "DEMO-TERMINATED"
+      ],
+      "actual": [
+        "DEMO-DECLINED",
+        "DEMO-EXPIRED",
+        "DEMO-TERMINATED"
+      ],
+      "result": "PASS"
+    },
+    {
+      "id": "C5.r07.claim_removed",
+      "desc": "R07 无条件来源声明已撤销",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS"
+    },
+    {
+      "id": "C5.r07.ia_t17_na",
+      "desc": "R07 写入『NOT_APPLICABLE』",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "C5.r07.missing_stated",
+      "desc": "R07 写入『未随包交付』",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "C5.r07.28_views",
+      "desc": "R07 写入『28 个业务视图』",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "C5.r07.p0_19",
+      "desc": "R07 写入『P0=19』",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "C5.r07.p1_10",
+      "desc": "R07 写入『P1=10』",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "C5.r07.coverage_rule",
+      "desc": "R07 写入『覆盖判定』",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "C7.R10.fields",
+      "desc": "R10 裁决字段齐全",
+      "expected": [],
+      "actual": [],
+      "result": "PASS"
+    },
+    {
+      "id": "C7.R10.review_point",
+      "desc": "R10 复审点 2026-12-07",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "C7.R11.fields",
+      "desc": "R11 裁决字段齐全",
+      "expected": [],
+      "actual": [],
+      "result": "PASS"
+    },
+    {
+      "id": "C7.R11.review_point",
+      "desc": "R11 复审点 2026-12-07",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "C7.R12.fields",
+      "desc": "R12 裁决字段齐全",
+      "expected": [],
+      "actual": [],
+      "result": "PASS"
+    },
+    {
+      "id": "C7.R12.review_point",
+      "desc": "R12 复审点 2026-12-07",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "C8.field_auth",
+      "desc": "R12 原型含 required_authorization",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "C8.field_expiry",
+      "desc": "R12 原型含 expiry",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "C8.unknown_value",
+      "desc": "R12 原型含 UNKNOWN",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "id": "C8.status_hold",
+      "desc": "makeProposal 产出 status='HOLD'",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    }
+  ],
+  "judgment_items": [
+    {
+      "id": "J1",
+      "desc": "70 条 actual 是否忠实反映工件（抽查 ≥15 条，每轮 ≥5，含 R10-LOCAL-19）",
+      "why": "需要读工件内容比对，不能靠 grep 计数判定"
+    },
+    {
+      "id": "J2",
+      "desc": "第2/3轮回写每条整改是否真实落地（用 round2/round3_exact_changes.diff 逐条反查）",
+      "why": "差异文件共 3056 行，需按整改条目逐条对照"
+    },
+    {
+      "id": "J3",
+      "desc": "本轮 70 条中是否有任何一条可升 VERIFIED_PASS",
+      "why": "D12：仅凭开发自述不可升 VERIFIED_PASS；现有 executor/exit_status/WP 全 UNKNOWN 且未绑定当前修订"
+    },
+    {
+      "id": "J4",
+      "desc": "15 条未关闭项的状态表述是否准确、关闭证据为何",
+      "why": "F07/P010/P016/WP07/TrackB/原始工件缺失/Q4/A2-A4/R08契约/TRS专项覆盖/采集分母/奖励实体化等"
+    },
+    {
+      "id": "J5",
+      "desc": "项目裁决（APPROVE_WITH_CONDITIONS / HOLD / 复审点 2026-12-07）是否维持",
+      "why": "需独立裁决，不得默认沿用"
+    },
+    {
+      "id": "J6",
+      "desc": "IA-T17 限定降级（离线 NOT_APPLICABLE）理由是否成立、生产是否仍 HOLD",
+      "why": "需判断降级是否掩盖了应补实现的工作"
+    },
+    {
+      "id": "J7",
+      "desc": "复核者与开发者/PI 的关系能否证明独立（D08）",
+      "why": "无法证明独立性则 INVALID 或 HOLD"
+    },
+    {
+      "id": "J8",
+      "desc": "第3轮探针 round3_local_checks.json 无逐分支 pass/fail，是否构成证据形态问题",
+      "why": "该文件为汇总断言（10 条分支清单 + 3 个布尔量）"
+    },
+    {
+      "id": "J9",
+      "desc": "本脚本（verify_claims.py）的 59 项 CLAIM_CHECK 是否已被复核者独立复现",
+      "why": "本脚本由委托方一侧产出，不是独立证据。复核者须自行重跑并抽验，不得把本脚本的 PASS 当作复核结论转述（否则等于用委托方结论背书）"
+    }
+  ],
+  "raw_manifest_output": {
+    "package": "review/round3_exact_changes.diff: OK\nreview/round3_local_checks.json: OK\nreview/round3_rectification_report.md: OK",
+    "R11": "ROI_R11_Change_and_Acceptance.md: OK\nROI_R11_Knowledge_Seed.json: OK\nResearch_Intelligence_R11_Prototype.html: OK",
+    "R12": "ROI_R12_Opportunity_Registry.json: OK\nROI_R12_Snapshot.json: OK\nResearch_Intelligence_R12_Prototype.html: OK",
+    "TRS_rc2": "README.md: OK\nREQUIREMENTS.md: OK\nSOURCES.md: OK"
+  },
+  "summary": {
+    "artifact_facts": 33,
+    "claim_checks_total": 59,
+    "claim_checks_passed": 59,
+    "claim_checks_failed": 0,
+    "judgment_items": 9,
+    "all_claim_checks_passed": true
+  }
+}

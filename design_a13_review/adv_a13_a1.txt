@@ -1,0 +1,16 @@
+CANDIDATE K
+D1: 9.5 - The home view leads with the verification queue table (待核验队列, 6 rows visible) while a right-hand preview panel carries the single most important facts (资格待确认 / 外部截止候选 / 下一步阻断 / 只读核验), and the HOLD banner plus four compact stat figures keep attention on verification rather than decoration.
+D2: 9.0 - Clean four-column table with stable header baselines and consistent column alignment; the 查看证据 → link sits on a uniform own line in every row, CJK/Latin mixing is unbroken, and explanatory footnotes (日期冲突与未知时区需核验…) sit under the table; minor deductions for multi-line title wrapping and several 下一步核验 cells truncated with ellipsis.
+D3: 9.3 - Reading order is explicitly evidence → 核验阻断 (with HOLD badge, "不能认定可参赛或可执行") → what is still missing (下一步/阻断, 实际项目/团队/成本/收益), and the truthfulness boundary is stated in plain language (资格待确认不表示符合资格；奖励保留原币种及原口径，不加总); the empty state gives a clear cause ("候选台账未改变") plus a 清除筛选 recovery button and an explicit "尚未选中候选" right panel.
+D4: 9.0 - One coherent visual language (nav rail, tab strip with an active-tab underline, HOLD banner, amber/blue token semantics, source footer with R12 / 设计原型 markings); no placeholder-looking areas, though the right preview panel is text-dense and the bottom footnote line sits close to the fold.
+D5: 9.0 - Mobile cards reflow to a readable stacked block with visible 查看证据 links and 外部截止候选/资格/来源/下一步核验 sub-labels; the 1024 view wraps filters into a clean two-row bar without orphans; focus feedback is unmistakable — a 2px blue ring around the focused FrontierOR Challenge link on top of the tinted, left-bordered selected row.
+K_MEAN: 9.16
+K_MIN: 9.0
+CANDIDATE M
+D1: 9.2 - Same overall information architecture and a comparable right-hand preview (资格待确认, 外部截止候选, 下一步/阻断), with the HOLD banner and four-stat row kept secondary to the queue; slightly less polished because the taller rows push the footnote off the bottom of the 900px viewport.
+D2: 8.5 - The table reads cleanly, but the 查看证据 → link is inline and lands on different lines across rows (same line as the title in the Starlight Arena and Huawei rows, on the metadata line in others), breaking the vertical rhythm of the first column; the narrower table also wraps 下一步核验 text more heavily than needed.
+D3: 8.6 - Evidence → 核验阻断 → missing-information ordering and the HOLD/blocked boundary are clearly rendered, and the empty state is clean with 清除筛选 and a "尚未选中候选" panel; however the truthfulness copy leaks raw machine tokens into user-facing text ("资格 UNKNOWN 不表示符合资格", "未在R12重新查证", "台账 checked_on 2026-12-04"), which undercuts the boundary's clarity for a domain user.
+D4: 8.2 - Overall language is consistent, but finish is below K: the active tab has no visible underline/selected state, raw enum and version identifiers (UNKNOWN, R12, checked_on) appear verbatim in prose, the filter 重置 button is orphaned on a row of its own in both the 1024 and mobile layouts, and the list overflows the viewport with the closing qualification note cut off.
+D5: 8.5 - Mobile content is legible and the keyboard focus ring on FrontierOR Challenge is clearly visible against the tinted selected row, but the mobile filter block consumes three stacked rows with 重置 alone on the last one, and the 1024 layout repeats that orphan, reducing usable list height on narrow screens.
+M_MEAN: 8.60
+M_MIN: 8.2

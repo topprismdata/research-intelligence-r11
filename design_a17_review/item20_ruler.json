@@ -1,0 +1,110 @@
+{
+  "A7_1440": {
+    "main": {
+      "contentH": 442,
+      "padTop": 14,
+      "padBot": 16,
+      "cardH": 526,
+      "slack": 54
+    },
+    "rail": {
+      "contentH": 379,
+      "padTop": 14,
+      "padBot": 16,
+      "cardH": 526,
+      "slack": 118
+    },
+    "outer": "735.125px 462.875px",
+    "inner": "none"
+  },
+  "A7_1024": {
+    "main": {
+      "contentH": 442,
+      "padTop": 14,
+      "padBot": 16,
+      "cardH": 526,
+      "slack": 54
+    },
+    "rail": {
+      "contentH": 399,
+      "padTop": 14,
+      "padBot": 16,
+      "cardH": 526,
+      "slack": 97
+    },
+    "outer": "554.719px 349.281px",
+    "inner": "none"
+  },
+  "A15_1440": {
+    "main": {
+      "contentH": 298,
+      "padTop": 14,
+      "padBot": 16,
+      "cardH": 453,
+      "slack": 124
+    },
+    "rail": {
+      "contentH": 379,
+      "padTop": 14,
+      "padBot": 16,
+      "cardH": 453,
+      "slack": 44
+    },
+    "outer": "737.578px 464.422px",
+    "inner": "342.781px 342.797px"
+  },
+  "A15_1024": {
+    "main": {
+      "contentH": 319,
+      "padTop": 14,
+      "padBot": 16,
+      "cardH": 473,
+      "slack": 124
+    },
+    "rail": {
+      "contentH": 399,
+      "padTop": 14,
+      "padBot": 16,
+      "cardH": 473,
+      "slack": 44
+    },
+    "outer": "557.172px 350.828px",
+    "inner": "252.578px 252.594px"
+  },
+  "A16_1440": {
+    "main": {
+      "contentH": 298,
+      "padTop": 14,
+      "padBot": 16,
+      "cardH": 453,
+      "slack": 124
+    },
+    "rail": {
+      "contentH": 379,
+      "padTop": 14,
+      "padBot": 16,
+      "cardH": 453,
+      "slack": 44
+    },
+    "outer": "737.578px 464.422px",
+    "inner": "342.781px 342.797px"
+  },
+  "A16_1024": {
+    "main": {
+      "contentH": 319,
+      "padTop": 14,
+      "padBot": 16,
+      "cardH": 473,
+      "slack": 124
+    },
+    "rail": {
+      "contentH": 399,
+      "padTop": 14,
+      "padBot": 16,
+      "cardH": 473,
+      "slack": 44
+    },
+    "outer": "557.172px 350.828px",
+    "inner": "252.578px 252.594px"
+  }
+}

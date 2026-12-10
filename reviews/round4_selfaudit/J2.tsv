@@ -1,0 +1,58 @@
+change_id	file	claimed_effect	present_in_round3_bytes	evidence_locator	note
+R2-01	ROI_R12_package/ROI_R12_Snapshot.json	撤回奖金头条	YES	#/nominal_cash_subset; #/cash_subset_ids; #/cash_subset_status; #/cash_subset_scope	
+R2-02	ROI_R12_package/ROI_R12_Market_Evidence.json	撤回派生严格资格标记	YES	#/summary; #/new_opportunities/0..8	
+R2-03	ROI_R12_package/ROI_R12_Opportunity_Registry.json	保留逐条原始奖励事实	YES	#/opportunities/0..23 excluding only retraction fields	
+R2-04	ROI_R12_package/Research_Intelligence_R12_Prototype.html	HTML 驾驶舱/地图/趋势	YES	ROI_R12_package/Research_Intelligence_R12_Prototype.html:L6; ROI_R12_package/Research_Intelligence_R12_Prototype.html:L129; ROI_R12_package/Research_Intelligence_R12_Prototype.html:L132; ROI_R12_package/Research_Intelligence_R12_Prototype.html:L137	
+R2-05	ROI_R12_package/ROI_R12_Change_and_Acceptance.md	撤回奖金头条	YES	ROI_R12_package/ROI_R12_Change_and_Acceptance.md:L16	
+R2-C10	review/ROI_R10_Browser_Checks.json	每条17字段，独立复核者 UNASSIGNED	YES	#/checks/0..23	字段存在不等于事实齐备；历史运行绑定未知
+R2-V10	ROI_design_docs/ROI_R10_Change_and_Acceptance.md	项目裁决（评审意见，非执行授权）	YES	ROI_design_docs/ROI_R10_Change_and_Acceptance.md:L37; ROI_design_docs/ROI_R10_Change_and_Acceptance.md:L42	
+R3-C11	ROI_R11_package/ROI_R11_Browser_Checks.json	每条17字段，独立复核者 UNASSIGNED	YES	#/checks/0..20	字段存在不等于事实齐备；历史运行绑定未知
+R3-V11	ROI_R11_package/ROI_R11_Change_and_Acceptance.md	项目裁决（评审意见，非执行授权）	YES	ROI_R11_package/ROI_R11_Change_and_Acceptance.md:L33; ROI_R11_package/ROI_R11_Change_and_Acceptance.md:L38	
+R2-C12	ROI_R12_package/ROI_R12_Browser_Checks.json	每条17字段，独立复核者 UNASSIGNED	PARTIAL	#/checks/0..24	17字段及状态正确；raw_artifact 路径指向改写后JSON，sha却是原始JSON，需明确指向原始证据ZIP!路径（本轮不修）
+R2-V12	ROI_R12_package/ROI_R12_Change_and_Acceptance.md	项目裁决（评审意见，非执行授权）	YES	ROI_R12_package/ROI_R12_Change_and_Acceptance.md:L38; ROI_R12_package/ROI_R12_Change_and_Acceptance.md:L43	
+R3-L11a	ROI_R11_package/Research_Intelligence_R11_Prototype.html	分支表、按钮及事件详情仍使用裸名。本轮三者统一	YES	ROI_R11_package/Research_Intelligence_R11_Prototype.html:L92; ROI_R11_package/Research_Intelligence_R11_Prototype.html:L95; ROI_R11_package/Research_Intelligence_R11_Prototype.html:L100	
+R3-L11b	ROI_R11_package/Research_Intelligence_R11_Prototype.html	退出终态不可继续推进	YES	ROI_R11_package/Research_Intelligence_R11_Prototype.html:L99; ROI_R11_package/Research_Intelligence_R11_Prototype.html:L106; J8 j8_results.json (10 rows per version)	
+R3-L11c	ROI_R11_package/Research_Intelligence_R11_Prototype.html	非 D07 权威迁移，不构成 D08 职责分离验证	YES	ROI_R11_package/Research_Intelligence_R11_Prototype.html:L106; ROI_R11_package/Research_Intelligence_R11_Prototype.html:L107	
+R3-L12a	ROI_R12_package/Research_Intelligence_R12_Prototype.html	分支表、按钮及事件详情仍使用裸名。本轮三者统一	YES	ROI_R12_package/Research_Intelligence_R12_Prototype.html:L92; ROI_R12_package/Research_Intelligence_R12_Prototype.html:L95; ROI_R12_package/Research_Intelligence_R12_Prototype.html:L100	
+R3-L12b	ROI_R12_package/Research_Intelligence_R12_Prototype.html	退出终态不可继续推进	YES	ROI_R12_package/Research_Intelligence_R12_Prototype.html:L99; ROI_R12_package/Research_Intelligence_R12_Prototype.html:L106; J8 j8_results.json (10 rows per version)	
+R3-L12c	ROI_R12_package/Research_Intelligence_R12_Prototype.html	非 D07 权威迁移，不构成 D08 职责分离验证	YES	ROI_R12_package/Research_Intelligence_R12_Prototype.html:L106; ROI_R12_package/Research_Intelligence_R12_Prototype.html:L107	
+R2-P10a	ROI_design_docs/Research_Intelligence_R10_Prototype.html	status:HOLD,required_authorization:UNKNOWN,expiry:UNKNOWN	YES	ROI_design_docs/Research_Intelligence_R10_Prototype.html:L68	
+R2-P10b	ROI_design_docs/Research_Intelligence_R10_Prototype.html	原批准/应用入口增加 UNKNOWN 拒绝条件	YES	ROI_design_docs/Research_Intelligence_R10_Prototype.html:L69; ROI_design_docs/Research_Intelligence_R10_Prototype.html:L70	
+R2-P10c	ROI_design_docs/Research_Intelligence_R10_Prototype.html	UI 显示 R08 缺失字段及 UNKNOWN	YES	ROI_design_docs/Research_Intelligence_R10_Prototype.html:L71	
+R3-P11a	ROI_R11_package/Research_Intelligence_R11_Prototype.html	status:HOLD,required_authorization:UNKNOWN,expiry:UNKNOWN	YES	ROI_R11_package/Research_Intelligence_R11_Prototype.html:L68	
+R3-P11b	ROI_R11_package/Research_Intelligence_R11_Prototype.html	原批准/应用入口增加 UNKNOWN 拒绝条件	YES	ROI_R11_package/Research_Intelligence_R11_Prototype.html:L69; ROI_R11_package/Research_Intelligence_R11_Prototype.html:L70	
+R3-P11c	ROI_R11_package/Research_Intelligence_R11_Prototype.html	UI 显示 R08 缺失字段及 UNKNOWN	YES	ROI_R11_package/Research_Intelligence_R11_Prototype.html:L71	
+R2-P12a	ROI_R12_package/Research_Intelligence_R12_Prototype.html	status:HOLD,required_authorization:UNKNOWN,expiry:UNKNOWN	YES	ROI_R12_package/Research_Intelligence_R12_Prototype.html:L68	
+R2-P12b	ROI_R12_package/Research_Intelligence_R12_Prototype.html	原批准/应用入口增加 UNKNOWN 拒绝条件	YES	ROI_R12_package/Research_Intelligence_R12_Prototype.html:L69; ROI_R12_package/Research_Intelligence_R12_Prototype.html:L70	
+R2-P12c	ROI_R12_package/Research_Intelligence_R12_Prototype.html	UI 显示 R08 缺失字段及 UNKNOWN	YES	ROI_R12_package/Research_Intelligence_R12_Prototype.html:L71	
+R2-04R	review/round3_rectification_report.md	修正图示（教学投影，非 D07 权威迁移	YES	review/round3_rectification_report.md:L20-29	
+R3-02A	review/original_R11_Review_Package.zip	原包以原始字节存于 review/original_R11_Review_Package.zip	YES	SHA-256; current archive bytes == supplied archive	
+R3-02B	ROI_R11_package/Research_Intelligence_R11_Prototype.html	未修改其内嵌知识、机会等数据	YES	ROI_R11_package/Research_Intelligence_R11_Prototype.html:L6; ROI_R11_package/Research_Intelligence_R11_Prototype.html:L84	
+R3-A1	ROI_design_docs/ROI_Product_Information_Architecture_v0.1.md	原始快照/决策文件存在声明撤回	YES	ROI_design_docs/ROI_Product_Information_Architecture_v0.1.md:L7; ROI_design_docs/ROI_Product_Information_Architecture_v0.1.md:L140	
+R3-A2	ROI_design_docs/ROI_Product_Information_Architecture_v0.1.md	三个数不宣称为已核验指标	YES	ROI_design_docs/ROI_Product_Information_Architecture_v0.1.md:L73	
+R3-A3	ROI_design_docs/ROI_Product_Information_Architecture_v0.1.md	第7/138行及首屏声明逐字修改	YES	ROI_design_docs/ROI_Product_Information_Architecture_v0.1.md:L7; ROI_design_docs/ROI_Product_Information_Architecture_v0.1.md:L140	
+R3-B	ROI_design_docs/ROI_Product_Information_Architecture_v0.1.md	单文件离线原型范围 NOT_APPLICABLE，替代验收	YES	ROI_design_docs/ROI_Product_Information_Architecture_v0.1.md:L136	仅核对条款存在，不裁决降级合法性（J6）
+R3-C1	ROI_design_docs/ROI_Product_Information_Architecture_v0.1.md	28业务视图+IA29全局搜索工具。P0=19	YES	ROI_design_docs/ROI_Product_Information_Architecture_v0.1.md:L24; IA01–IA29 table L28-56; ROI_design_docs/ROI_Product_Information_Architecture_v0.1.md:L108	
+R3-C2	ROI_design_docs/ROI_Web_Agent_Integration_Design_v0.1.md	R08/R09原文引用已纠正	YES	ROI_design_docs/ROI_Web_Agent_Integration_Design_v0.1.md:L58	
+R3-C3	ROI_design_docs/ROI_R09_Product_Review.md	R08/R09原文引用已纠正	YES	ROI_design_docs/ROI_R09_Product_Review.md:L6	
+R3-C10	ROI_design_docs/ROI_R10_Change_and_Acceptance.md	R10/R11/R12验收附记统一分母	YES	ROI_design_docs/ROI_R10_Change_and_Acceptance.md:L46	
+R3-C11	ROI_R11_package/ROI_R11_Change_and_Acceptance.md	R10/R11/R12验收附记统一分母	YES	ROI_R11_package/ROI_R11_Change_and_Acceptance.md:L43	
+R3-C12	ROI_R12_package/ROI_R12_Change_and_Acceptance.md	R10/R11/R12验收附记统一分母	YES	ROI_R12_package/ROI_R12_Change_and_Acceptance.md:L47	
+R3-06	review/ROI_R10_Browser_Checks.json	R10 检查记录归位	YES	#/checks/0..23/raw_artifact; original nested R10 JSON sha256	
+R3-T	TRS_v0.9.0-rc2/	原始R11、TRS和历史截图字节不变	YES	21 files including MANIFEST; 20 payload files; byte compare against r1	
+R2-S1	review/historical_R12_previews/ROI_R12_Calendar_Preview.png	五张旧截图移至 review/historical_R12_previews，字节不变	YES	SHA-256 f1645a000a7c9250e7dc066da02354e7f94937985111c93c7f9835a1abc655fd	
+R2-S2	review/historical_R12_previews/ROI_R12_Changes_Preview.png	五张旧截图移至 review/historical_R12_previews，字节不变	YES	SHA-256 256753b464ac6815d513342123094f196987e68d12964c675ad214ffaeca1da1	
+R2-S3	review/historical_R12_previews/ROI_R12_Map_Preview.png	五张旧截图移至 review/historical_R12_previews，字节不变	YES	SHA-256 3492a57f3dc7f15850c11348c45016bb8bdefae98fd90f1b94b641600e6bc104	
+R2-S4	review/historical_R12_previews/ROI_R12_Opportunity_Preview.png	五张旧截图移至 review/historical_R12_previews，字节不变	YES	SHA-256 6cce35a2b08056ea4c7f31314bb9fb3ee93ed57b546d2c9835e99f9ba4ce36c9	
+R2-S5	review/historical_R12_previews/ROI_R12_Overview_Preview.png	五张旧截图移至 review/historical_R12_previews，字节不变	YES	SHA-256 011295f42d3a6633a88e3855d86cd5cb5bdb273c7e668903455fcfa7b7bf4b88	
+R3-S6	review/original_R11_Review_Package.zip	旧截图仅为历史证据	YES	embedded original R11 4 PNG; original R10 5 PNG nested inside immutable archive	
+R2-REPORT10	ROI_design_docs/ROI_R10_Change_and_Acceptance.md	旧模拟批准/应用测试只能作为历史申报	PARTIAL	ROI_design_docs/ROI_R10_Change_and_Acceptance.md:L9; ROI_design_docs/ROI_R10_Change_and_Acceptance.md:L25; ROI_design_docs/ROI_R10_Change_and_Acceptance.md:L40	F03表仍写“沙盒模拟批准/拒绝、应用计划及回执”；F04仍称改期回执已贯通；后文历史限定存在但局部没有明确历史版本标签，建议单独标旧路径已撤回
+R2-DIFF47	review/round2_exact_changes.diff	完整逐字前后	PARTIAL	L1216-1850; R2-H47	旧R10检查JSON无末尾换行，diff L1847 出现 -}+ 拼接；严格重放失败，内存拆分后可重建，不改原diff
+R3-LOG	review/round3_local_checks.json	每个版本10条退出边实际按钮点击	PARTIAL	#/0/actual/branches; #/1/actual/branches	汇总记录存在；缺逐条原日志与完整执行绑定，见J8；本轮补测不回填历史
+R2-Q5	review/round2_rectification_report.md	原评审稿实际为 FAIL_REPORTED，与 D12 一致	YES	review/round2_rectification_report.md:L6; review/round1_review.md byte equal	
+R2-Q4	review/round2_rectification_report.md	4项完全未映射 M04/M05/M09/M15；2项部分映射 M07	YES	review/round2_rectification_report.md:L7; ROI_design_docs/ROI_Metric_Dictionary_v0.1.csv byte equal	
+R3-02C	review/round3_rectification_report.md	R11工件缺失阻断从当前清单删除	YES	review/round3_rectification_report.md:L71; L94-101	核对当前清单文本，不裁决J4
+R3-M1	MANIFEST.sha256	新MANIFEST	YES	66 entries; SHA-256 731e2c53f2631d8b702c2032a848f43283ff74b8b0486ab0242e46226d8d4762	
+R3-M2	ROI_R11_package/ROI_R11_MANIFEST.sha256	新MANIFEST	YES	4 entries; SHA-256 826582c7c041f0c4d1851eb85894aa6fe1371b8a02f5f0d5b4a0e0b3f2553f55	
+R3-M3	ROI_R12_package/ROI_R12_MANIFEST.sha256	新MANIFEST	YES	6 entries; SHA-256 cc723aff18703e6208d24253c3fc7c66149fd64ba417e6dbe38cc36d985f6093	
+R3-M4	TRS_v0.9.0-rc2/MANIFEST.sha256	新MANIFEST	YES	20 entries; SHA-256 4916fc9a0343effe99d8acf44105b9ec2135f1ae3ae07d5a439e3c5211f7ea62	

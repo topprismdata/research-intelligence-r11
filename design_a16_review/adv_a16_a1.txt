@@ -1,0 +1,16 @@
+CANDIDATE K
+D1: 8.6 - The home view leads with a compact stat strip (24/24/35/2) and a HOLD banner, then the "待核验队列" table with the focused record (Huawei IPC) already previewed in a right panel; six rows plus two footnote lines are visible without scrolling, and attention is allocated to the queue rather than decoration.
+D2: 8.9 - Column headers, date formats, and Chinese/Latin mixing are consistent ("台账核验日期", "UTC (Z)", "EUR 12,000"), all filter controls share one height, and the four-column table scans cleanly with aligned date/qualification columns; only the last column truncates with "…" on long rules.
+D3: 8.8 - The persistent amber "Track B · HOLD" band plus the detail page's right rail ("不能认定可参赛或可执行 / 下一步核验建议（不是分流）") makes the unverified≠eligible boundary unmistakable, the footer states "资格待确认不表示符合资格", and the empty state offers a clear "清除筛选" recovery with a matching "尚未选中候选" panel.
+D4: 8.8 - One consistent visual language across home/list/detail/mobile: same navy sidebar, tab strip, hairline rules, amber HOLD band, and identical field-label/value rhythm on the detail page; reads as a finished prototype with no placeholder text.
+D5: 8.5 - At 390px rows collapse into readable stacked cards with a 2-up field grid and right-aligned "查看证据 →"; at 1024 the sidebar collapses to icons and the two-column layout holds, and the keyboard focus ring on "FrontierOR Challenge" is clearly visible alongside the selected row's blue left bar and tint.
+K_MEAN: 8.72
+K_MIN: 8.5
+CANDIDATE M
+D1: 8.3 - The same strong first-view structure (stats, HOLD banner, queue table, preview panel), but rows are noticeably taller so the 下一步核验 column truncates more aggressively ("…") and the footer line is clipped at the 900px fold, diluting the queue slightly.
+D2: 8.0 - Typography is otherwise clean, but raw tokens leak into Chinese copy: the empty-state footnote reads "资格 UNKNOWN 不表示符合资格", the detail/mobile show "台账 checked_on 2026-12-04", and the search field is visibly taller than the adjacent selects, breaking control alignment.
+D3: 8.5 - The HOLD band, the right-rail blocking panel, and the mobile "当前阻断" block placed first keep evidence→blocking→missing readable, and the empty state is recoverable via "清除筛选"; the UNKNOWN wording weakens the truthfulness statement slightly.
+D4: 8.2 - Layout, spacing, and the navy/amber visual language match the same system, but internal round identifiers ("未在R12重新查证") and mixed technical fields ("checked_on") make the copy feel unfinished, and the orphaned "重置" button at 1024 and on mobile breaks the filter-bar rhythm.
+D5: 8.0 - Mobile cards and the focus ring on "FrontierOR Challenge" are clearly legible and feedback is evident, but the 1024 layout shows only three rows before the fold and the "重置" control is pushed onto its own line, and mobile repeats that orphaned button.
+M_MEAN: 8.20
+M_MIN: 8.0

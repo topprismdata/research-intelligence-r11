@@ -1,0 +1,1533 @@
+{
+  "sha256": "62f412abb1d7c1b3d2b1a1e5f9addb7f40d33503a60e43c11170c602d5edf563",
+  "entry": "set_content",
+  "results": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "home header Enter",
+      "pass": false,
+      "focus": {
+        "id": "a-row-O002",
+        "tag": "BUTTON",
+        "text": "Huawei ICPC Online Challenge 2",
+        "rect": [
+          24,
+          1113.390625,
+          219.5625,
+          18.890625
+        ],
+        "visible": false,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "home preview Enter",
+      "pass": false,
+      "focus": {
+        "id": "a-row-O002",
+        "tag": "BUTTON",
+        "text": "Huawei ICPC Online Challenge 2",
+        "rect": [
+          24,
+          1113.390625,
+          219.5625,
+          18.890625
+        ],
+        "visible": false,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "navigation Enter",
+      "pass": false,
+      "focus": {
+        "id": "",
+        "tag": "BODY",
+        "text": "◈\n候选台账\n演示沙盒\n✦ Agent\n机会列表\nRESEARCH INTELLIGENCE / 02\n候选列表\n筛选并选择记录；核对证据不是批准参赛。\n← 今",
+        "rect": [
+          0,
+          0,
+          390,
+          844
+        ],
+        "visible": false,
+        "outline": "rgb(37, 55, 70) none 0px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "explicit return",
+      "pass": false,
+      "focus": {
+        "id": "a-row-O002",
+        "tag": "BUTTON",
+        "text": "Huawei ICPC Online Challenge 2",
+        "rect": [
+          24,
+          -20.921875,
+          219.5625,
+          18.890625
+        ],
+        "visible": false,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      },
+      "filter": "重点"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "active tab close",
+      "pass": false,
+      "focus": {
+        "id": "",
+        "tag": "BODY",
+        "text": "◈\n候选台账\n演示沙盒\n✦ Agent\n机会列表\nRESEARCH INTELLIGENCE / 02\n候选列表\n筛选并选择记录；核对证据不是批准参赛。\n← 今",
+        "rect": [
+          0,
+          0,
+          390,
+          844
+        ],
+        "visible": false,
+        "outline": "rgb(37, 55, 70) none 0px",
+        "agent": false
+      },
+      "filter": "重点"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "empty clear",
+      "pass": true,
+      "focus": {
+        "id": "a-search",
+        "tag": "INPUT",
+        "text": "",
+        "rect": [
+          24,
+          335.09375,
+          342,
+          37.234375
+        ],
+        "visible": true,
+        "outline": "rgb(32, 91, 129) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "agent modal focus Escape",
+      "pass": false,
+      "steps": [
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "×",
+          "rect": [
+            356.984375,
+            30.84375,
+            17.015625,
+            20.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看资格与阻断",
+          "rect": [
+            46,
+            198.015625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看日期与来源",
+          "rect": [
+            46,
+            245.15625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "prompt",
+          "tag": "TEXTAREA",
+          "text": "",
+          "rect": [
+            43,
+            716.265625,
+            335,
+            70
+          ],
+          "visible": true,
+          "outline": "rgb(16, 16, 16) auto 1px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "发送 ↗",
+          "rect": [
+            315.296875,
+            797.40625,
+            62.703125,
+            34.59375
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BODY",
+          "text": "◈\n候选台账\n演示沙盒\n✦ Agent\n机会列表\nHuawei ICPC Online Challeng\n×\n← 返回候选列表\nRESEARCH INTELLI",
+          "rect": [
+            0,
+            0,
+            390,
+            844
+          ],
+          "visible": false,
+          "outline": "rgb(37, 55, 70) none 0px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "",
+          "rect": [
+            33,
+            4,
+            37,
+            32
+          ],
+          "visible": false,
+          "outline": "rgb(196, 231, 242) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "",
+          "rect": [
+            71,
+            4,
+            37,
+            32
+          ],
+          "visible": false,
+          "outline": "rgb(196, 231, 242) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "",
+          "rect": [
+            109,
+            4,
+            37,
+            32
+          ],
+          "visible": false,
+          "outline": "rgb(196, 231, 242) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "",
+          "rect": [
+            147,
+            4,
+            37,
+            32
+          ],
+          "visible": false,
+          "outline": "rgb(196, 231, 242) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "",
+          "rect": [
+            185,
+            4,
+            37,
+            32
+          ],
+          "visible": false,
+          "outline": "rgb(196, 231, 242) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "",
+          "rect": [
+            223,
+            4,
+            37,
+            32
+          ],
+          "visible": false,
+          "outline": "rgb(196, 231, 242) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "",
+          "rect": [
+            261,
+            4,
+            37,
+            32
+          ],
+          "visible": false,
+          "outline": "rgb(196, 231, 242) solid 2px",
+          "agent": false
+        }
+      ],
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "✦ Agent",
+        "rect": [
+          317.875,
+          44,
+          63.125,
+          30.59375
+        ],
+        "visible": true,
+        "outline": "rgb(87, 154, 192) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "Agent close button trigger restoration",
+      "pass": false,
+      "before": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "打开本地记录查询 →",
+        "rect": [
+          24,
+          733.640625,
+          342,
+          36
+        ],
+        "visible": false,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      },
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "×",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "outline": "rgb(87, 154, 192) solid 2px",
+        "agent": true
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "Agent Escape trigger restoration",
+      "pass": false,
+      "before": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "打开本地记录查询 →",
+        "rect": [
+          24,
+          733.640625,
+          342,
+          36
+        ],
+        "visible": false,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      },
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "✦ Agent",
+        "rect": [
+          317.875,
+          44,
+          63.125,
+          30.59375
+        ],
+        "visible": true,
+        "outline": "rgb(87, 154, 192) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "close absent record fallback",
+      "pass": false,
+      "focus": {
+        "id": "",
+        "tag": "BODY",
+        "text": "◈\n候选台账\n演示沙盒\n✦ Agent\n机会列表\nRESEARCH INTELLIGENCE / 02\n候选列表\n筛选并选择记录；核对证据不是批准参赛。\n← 今",
+        "rect": [
+          0,
+          0,
+          390,
+          844
+        ],
+        "visible": false,
+        "outline": "rgb(37, 55, 70) none 0px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "geometry and 6 home rows",
+      "pass": true,
+      "home": {
+        "width": 390,
+        "doc": 390,
+        "body": 390,
+        "client": 390
+      },
+      "detail": {
+        "width": 390,
+        "doc": 390,
+        "body": 390,
+        "client": 390
+      },
+      "home_rows": [
+        [
+          418.828125,
+          552.3125
+        ],
+        [
+          552.3125,
+          685.796875
+        ],
+        [
+          685.796875,
+          854.875
+        ],
+        [
+          854.875,
+          1023.953125
+        ],
+        [
+          1023.953125,
+          1157.4375
+        ],
+        [
+          1157.4375,
+          1290.921875
+        ]
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "test": "page errors",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "home header Enter",
+      "pass": false,
+      "focus": {
+        "id": "a-row-O002",
+        "tag": "BUTTON",
+        "text": "Huawei ICPC Online Challenge 2",
+        "rect": [
+          112,
+          876.65625,
+          181.890625,
+          37.78125
+        ],
+        "visible": false,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "home preview Enter",
+      "pass": false,
+      "focus": {
+        "id": "a-row-O002",
+        "tag": "BUTTON",
+        "text": "Huawei ICPC Online Challenge 2",
+        "rect": [
+          112,
+          876.65625,
+          181.890625,
+          37.78125
+        ],
+        "visible": false,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "navigation Enter",
+      "pass": false,
+      "focus": {
+        "id": "",
+        "tag": "BODY",
+        "text": "◈\n候选台账\n演示沙盒\n✦ Agent\n机会列表\nRESEARCH INTELLIGENCE / 02\n候选列表\n筛选并选择记录；核对证据不是批准参赛。\n← 今",
+        "rect": [
+          0,
+          0,
+          1024,
+          768
+        ],
+        "visible": false,
+        "outline": "rgb(37, 55, 70) none 0px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "explicit return",
+      "pass": true,
+      "focus": {
+        "id": "a-row-O002",
+        "tag": "BUTTON",
+        "text": "Huawei ICPC Online Challenge 2",
+        "rect": [
+          112,
+          493.234375,
+          181.890625,
+          37.78125
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      },
+      "filter": "重点"
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "active tab close",
+      "pass": false,
+      "focus": {
+        "id": "",
+        "tag": "BODY",
+        "text": "◈\n候选台账\n演示沙盒\n✦ Agent\n机会列表\nRESEARCH INTELLIGENCE / 02\n候选列表\n筛选并选择记录；核对证据不是批准参赛。\n← 今",
+        "rect": [
+          0,
+          0,
+          1024,
+          768
+        ],
+        "visible": false,
+        "outline": "rgb(37, 55, 70) none 0px",
+        "agent": false
+      },
+      "filter": "重点"
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "empty clear",
+      "pass": true,
+      "focus": {
+        "id": "a-search",
+        "tag": "INPUT",
+        "text": "",
+        "rect": [
+          112,
+          354.921875,
+          197,
+          37.234375
+        ],
+        "visible": true,
+        "outline": "rgb(32, 91, 129) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "agent modal focus Escape",
+      "pass": false,
+      "steps": [
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "×",
+          "rect": [
+            990.984375,
+            30.84375,
+            17.015625,
+            20.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看资格与阻断",
+          "rect": [
+            680,
+            198.015625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看日期与来源",
+          "rect": [
+            680,
+            245.15625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "prompt",
+          "tag": "TEXTAREA",
+          "text": "",
+          "rect": [
+            677,
+            640.265625,
+            335,
+            70
+          ],
+          "visible": true,
+          "outline": "rgb(16, 16, 16) auto 1px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "发送 ↗",
+          "rect": [
+            949.296875,
+            721.40625,
+            62.703125,
+            34.59375
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BODY",
+          "text": "◈\n候选台账\n演示沙盒\n✦ Agent\n机会列表\nHuawei ICPC Online Challeng\n×\n← 返回候选列表\nRESEARCH INTELLI",
+          "rect": [
+            0,
+            0,
+            1024,
+            768
+          ],
+          "visible": false,
+          "outline": "rgb(37, 55, 70) none 0px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "",
+          "rect": [
+            7,
+            65,
+            54,
+            44
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "",
+          "rect": [
+            7,
+            109,
+            54,
+            44
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "",
+          "rect": [
+            7,
+            153,
+            54,
+            44
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "",
+          "rect": [
+            7,
+            197,
+            54,
+            44
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "",
+          "rect": [
+            7,
+            241,
+            54,
+            44
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "",
+          "rect": [
+            7,
+            285,
+            54,
+            44
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "",
+          "rect": [
+            7,
+            329,
+            54,
+            44
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": false
+        }
+      ],
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "✦ Agent",
+        "rect": [
+          942.875,
+          13.203125,
+          69.125,
+          34.59375
+        ],
+        "visible": true,
+        "outline": "rgb(87, 154, 192) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "Agent close button trigger restoration",
+      "pass": false,
+      "before": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "打开本地记录查询 →",
+        "rect": [
+          667.71875,
+          726.4375,
+          145.953125,
+          36
+        ],
+        "visible": false,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      },
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "×",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "outline": "rgb(87, 154, 192) solid 2px",
+        "agent": true
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "Agent Escape trigger restoration",
+      "pass": false,
+      "before": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "打开本地记录查询 →",
+        "rect": [
+          667.71875,
+          726.4375,
+          145.953125,
+          36
+        ],
+        "visible": false,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      },
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "✦ Agent",
+        "rect": [
+          942.875,
+          13.203125,
+          69.125,
+          34.59375
+        ],
+        "visible": true,
+        "outline": "rgb(87, 154, 192) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "close absent record fallback",
+      "pass": false,
+      "focus": {
+        "id": "",
+        "tag": "BODY",
+        "text": "◈\n候选台账\n演示沙盒\n✦ Agent\n机会列表\nRESEARCH INTELLIGENCE / 02\n候选列表\n筛选并选择记录；核对证据不是批准参赛。\n← 今",
+        "rect": [
+          0,
+          0,
+          1024,
+          768
+        ],
+        "visible": false,
+        "outline": "rgb(37, 55, 70) none 0px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "geometry and 6 home rows",
+      "pass": true,
+      "home": {
+        "width": 1024,
+        "doc": 1024,
+        "body": 956,
+        "client": 956
+      },
+      "detail": {
+        "width": 1024,
+        "doc": 1024,
+        "body": 956,
+        "client": 956
+      },
+      "home_rows": [
+        [
+          396.21875,
+          470
+        ],
+        [
+          470,
+          542.09375
+        ],
+        [
+          542.09375,
+          615.875
+        ],
+        [
+          615.875,
+          689.65625
+        ],
+        [
+          689.65625,
+          763.4375
+        ],
+        [
+          763.4375,
+          846.9375
+        ]
+      ]
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "test": "page errors",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "home header Enter",
+      "pass": true,
+      "focus": {
+        "id": "a-row-O002",
+        "tag": "BUTTON",
+        "text": "Huawei ICPC Online Challenge 2",
+        "rect": [
+          234,
+          743.234375,
+          219.5625,
+          18.890625
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "home preview Enter",
+      "pass": true,
+      "focus": {
+        "id": "a-row-O002",
+        "tag": "BUTTON",
+        "text": "Huawei ICPC Online Challenge 2",
+        "rect": [
+          234,
+          743.234375,
+          219.5625,
+          18.890625
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "navigation Enter",
+      "pass": false,
+      "focus": {
+        "id": "",
+        "tag": "BODY",
+        "text": "◈\nTOPPRISM\nRESEARCH INTELLIGENCE\nWORKSPACES\n总览\n市场洞察\n机会管理\n机会列表\n管线检查\n截止日历\n科研项目\n科研团",
+        "rect": [
+          0,
+          0,
+          1440,
+          900
+        ],
+        "visible": false,
+        "outline": "rgb(37, 55, 70) none 0px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "explicit return",
+      "pass": true,
+      "focus": {
+        "id": "a-row-O002",
+        "tag": "BUTTON",
+        "text": "Huawei ICPC Online Challenge 2",
+        "rect": [
+          234,
+          447.234375,
+          219.5625,
+          18.890625
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      },
+      "filter": "重点"
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "active tab close",
+      "pass": false,
+      "focus": {
+        "id": "",
+        "tag": "BODY",
+        "text": "◈\nTOPPRISM\nRESEARCH INTELLIGENCE\nWORKSPACES\n总览\n市场洞察\n机会管理\n机会列表\n管线检查\n截止日历\n科研项目\n科研团",
+        "rect": [
+          0,
+          0,
+          1440,
+          900
+        ],
+        "visible": false,
+        "outline": "rgb(37, 55, 70) none 0px",
+        "agent": false
+      },
+      "filter": "重点"
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "empty clear",
+      "pass": true,
+      "focus": {
+        "id": "a-search",
+        "tag": "INPUT",
+        "text": "",
+        "rect": [
+          234,
+          354.921875,
+          375.984375,
+          37.234375
+        ],
+        "visible": true,
+        "outline": "rgb(32, 91, 129) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "agent modal focus Escape",
+      "pass": false,
+      "steps": [
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "×",
+          "rect": [
+            1406.984375,
+            30.84375,
+            17.015625,
+            20.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看资格与阻断",
+          "rect": [
+            1096,
+            198.015625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "查看日期与来源",
+          "rect": [
+            1096,
+            245.15625,
+            329,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "prompt",
+          "tag": "TEXTAREA",
+          "text": "",
+          "rect": [
+            1093,
+            772.265625,
+            335,
+            70
+          ],
+          "visible": true,
+          "outline": "rgb(16, 16, 16) auto 1px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "发送 ↗",
+          "rect": [
+            1365.296875,
+            853.40625,
+            62.703125,
+            34.59375
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": true
+        },
+        {
+          "id": "",
+          "tag": "BODY",
+          "text": "◈\nTOPPRISM\nRESEARCH INTELLIGENCE\nWORKSPACES\n总览\n市场洞察\n机会管理\n机会列表\n管线检查\n截止日历\n科研项目\n科研团",
+          "rect": [
+            0,
+            0,
+            1440,
+            900
+          ],
+          "visible": false,
+          "outline": "rgb(37, 55, 70) none 0px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "总览",
+          "rect": [
+            12,
+            130.640625,
+            166,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "市场洞察",
+          "rect": [
+            12,
+            170.78125,
+            166,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "机会管理",
+          "rect": [
+            12,
+            210.921875,
+            166,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "机会列表",
+          "rect": [
+            41,
+            251.0625,
+            137,
+            32.59375
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "管线检查",
+          "rect": [
+            41,
+            283.65625,
+            137,
+            32.59375
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "截止日历",
+          "rect": [
+            41,
+            316.25,
+            137,
+            32.59375
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": false
+        },
+        {
+          "id": "",
+          "tag": "BUTTON",
+          "text": "科研项目",
+          "rect": [
+            12,
+            348.84375,
+            166,
+            40.140625
+          ],
+          "visible": true,
+          "outline": "rgb(87, 154, 192) solid 2px",
+          "agent": false
+        }
+      ],
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "✦ Agent",
+        "rect": [
+          1348.875,
+          13.203125,
+          69.125,
+          34.59375
+        ],
+        "visible": true,
+        "outline": "rgb(87, 154, 192) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "Agent close button trigger restoration",
+      "pass": false,
+      "before": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "打开本地记录查询 →",
+        "rect": [
+          970.125,
+          706.140625,
+          145.953125,
+          36
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      },
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "×",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "visible": false,
+        "outline": "rgb(87, 154, 192) solid 2px",
+        "agent": true
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "Agent Escape trigger restoration",
+      "pass": false,
+      "before": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "打开本地记录查询 →",
+        "rect": [
+          970.125,
+          706.140625,
+          145.953125,
+          36
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      },
+      "after": {
+        "id": "",
+        "tag": "BUTTON",
+        "text": "✦ Agent",
+        "rect": [
+          1348.875,
+          13.203125,
+          69.125,
+          34.59375
+        ],
+        "visible": true,
+        "outline": "rgb(87, 154, 192) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "close absent record fallback",
+      "pass": false,
+      "focus": {
+        "id": "",
+        "tag": "BODY",
+        "text": "◈\nTOPPRISM\nRESEARCH INTELLIGENCE\nWORKSPACES\n总览\n市场洞察\n机会管理\n机会列表\n管线检查\n截止日历\n科研项目\n科研团",
+        "rect": [
+          0,
+          0,
+          1440,
+          900
+        ],
+        "visible": false,
+        "outline": "rgb(37, 55, 70) none 0px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "nonzero scroll explicit return",
+      "pass": true,
+      "table_scroll": [
+        1276,
+        1276
+      ],
+      "body_scroll": [
+        0,
+        0
+      ],
+      "focus": {
+        "id": "a-row-O007",
+        "tag": "BUTTON",
+        "text": "AMD Global Physical AI Behavioral Safety Challenge",
+        "rect": [
+          234,
+          651.234375,
+          260.296875,
+          37.78125
+        ],
+        "visible": true,
+        "outline": "rgb(23, 101, 144) solid 2px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "nonzero scroll active close",
+      "pass": false,
+      "table_scroll": [
+        1276,
+        0
+      ],
+      "body_scroll": [
+        0,
+        0
+      ],
+      "focus": {
+        "id": "",
+        "tag": "BODY",
+        "text": "◈\nTOPPRISM\nRESEARCH INTELLIGENCE\nWORKSPACES\n总览\n市场洞察\n机会管理\n机会列表\n管线检查\n截止日历\n科研项目\n科研团",
+        "rect": [
+          0,
+          0,
+          1440,
+          900
+        ],
+        "visible": false,
+        "outline": "rgb(37, 55, 70) none 0px",
+        "agent": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "geometry and 6 home rows",
+      "pass": true,
+      "home": {
+        "width": 1440,
+        "doc": 1440,
+        "body": 1250,
+        "client": 1250
+      },
+      "detail": {
+        "width": 1440,
+        "doc": 1440,
+        "body": 1250,
+        "client": 1250
+      },
+      "home_rows": [
+        [
+          396.21875,
+          467
+        ],
+        [
+          467,
+          535
+        ],
+        [
+          535,
+          605.78125
+        ],
+        [
+          605.78125,
+          674.875
+        ],
+        [
+          674.875,
+          742.875
+        ],
+        [
+          742.875,
+          810.875
+        ]
+      ]
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "test": "page errors",
+      "pass": true,
+      "errors": []
+    }
+  ]
+}

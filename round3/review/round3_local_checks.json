@@ -1,0 +1,118 @@
+[
+  {
+    "version": 11,
+    "artifact_sha256": "ed84e92cf4fb3d41626618bc302d211b48f405daa23e865e9c4d4b3934b3eaa6",
+    "node_check": 0,
+    "browser": "144.0.7559.96",
+    "environment": "local Chromium set_content; network aborted; 1536x1024",
+    "time": "2026-12-05T02:14:42.394079+00:00",
+    "actual": {
+      "branches": [
+        [
+          "DEMO-DISCOVERED",
+          "DEMO-EXPIRED"
+        ],
+        [
+          "DEMO-SCREENED",
+          "DEMO-DECLINED"
+        ],
+        [
+          "DEMO-SCREENED",
+          "DEMO-EXPIRED"
+        ],
+        [
+          "DEMO-SELECTED",
+          "DEMO-EXPIRED"
+        ],
+        [
+          "DEMO-AUTHORIZED",
+          "DEMO-TERMINATED"
+        ],
+        [
+          "DEMO-TEAM_CONFIRMED",
+          "DEMO-TERMINATED"
+        ],
+        [
+          "DEMO-ACTIVE",
+          "DEMO-TERMINATED"
+        ],
+        [
+          "DEMO-DELIVERED",
+          "DEMO-TERMINATED"
+        ],
+        [
+          "DEMO-EVALUATED",
+          "DEMO-TERMINATED"
+        ],
+        [
+          "DEMO-REHEARSED",
+          "DEMO-TERMINATED"
+        ]
+      ],
+      "positive_negative": true,
+      "proposal_hold": true
+    },
+    "page_errors": [],
+    "status": "PASS_REPORTED",
+    "independent_reviewer": "UNASSIGNED",
+    "limitations": "targeted UI branch clicks and direct JS probes; not full regression, no actual authorization or external execution; IA-T17 substitute NOT_RUN"
+  },
+  {
+    "version": 12,
+    "artifact_sha256": "3b2857dea18cb1ff549d92d9c4ce5f046b5f611ea41f1de57198aa5882141ac4",
+    "node_check": 0,
+    "browser": "144.0.7559.96",
+    "environment": "local Chromium set_content; network aborted; 1536x1024",
+    "time": "2026-12-05T02:14:42.953677+00:00",
+    "actual": {
+      "branches": [
+        [
+          "DEMO-DISCOVERED",
+          "DEMO-EXPIRED"
+        ],
+        [
+          "DEMO-SCREENED",
+          "DEMO-DECLINED"
+        ],
+        [
+          "DEMO-SCREENED",
+          "DEMO-EXPIRED"
+        ],
+        [
+          "DEMO-SELECTED",
+          "DEMO-EXPIRED"
+        ],
+        [
+          "DEMO-AUTHORIZED",
+          "DEMO-TERMINATED"
+        ],
+        [
+          "DEMO-TEAM_CONFIRMED",
+          "DEMO-TERMINATED"
+        ],
+        [
+          "DEMO-ACTIVE",
+          "DEMO-TERMINATED"
+        ],
+        [
+          "DEMO-DELIVERED",
+          "DEMO-TERMINATED"
+        ],
+        [
+          "DEMO-EVALUATED",
+          "DEMO-TERMINATED"
+        ],
+        [
+          "DEMO-REHEARSED",
+          "DEMO-TERMINATED"
+        ]
+      ],
+      "positive_negative": true,
+      "proposal_hold": true
+    },
+    "page_errors": [],
+    "status": "PASS_REPORTED",
+    "independent_reviewer": "UNASSIGNED",
+    "limitations": "targeted UI branch clicks and direct JS probes; not full regression, no actual authorization or external execution; IA-T17 substitute NOT_RUN"
+  }
+]

@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="bridge-token" content="__BRIDGE_TOKEN__">
+<title>ROI R13 · 只读竖切片 · 真实 OMP 会话</title>
+<style>
+  :root{
+    --ink:#16232e; --muted:#6d8594; --line:#dde6ec; --bg:#f5f8fa; --card:#fff;
+    --accent:#176590; --teal:#4e8b7d; --warn:#a9701c; --danger:#a8322f;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+  header{background:var(--ink);color:#fff;padding:12px 20px;display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+  header h1{font-size:15px;margin:0;font-weight:650;letter-spacing:.02em}
+  header .sub{font-size:12px;color:#9fb6c4}
+  .badge{display:inline-block;padding:2px 8px;border-radius:10px;font-size:11px;border:1px solid var(--line);background:var(--card);color:var(--muted)}
+  .badge.live{border-color:var(--teal);color:var(--teal)}
+  .warnbar{background:#fdf6e8;border-bottom:1px solid #ecdcb8;color:var(--warn);padding:7px 20px;font-size:12px}
+  main{display:grid;grid-template-columns:340px 1fr;gap:16px;padding:16px 20px;align-items:start}
+  @media (max-width:900px){main{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:8px}
+  .card h2{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0;padding:11px 14px;border-bottom:1px solid var(--line)}
+  .card .body{padding:12px 14px}
+  #search{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:6px;font-size:13px;margin-bottom:8px}
+  .list{max-height:62vh;overflow:auto}
+  .item{padding:9px 10px;border-bottom:1px solid #eef3f6;cursor:pointer;display:grid;gap:2px}
+  .item:hover{background:#f2f7fa}
+  .item.sel{background:#e8f1f6;box-shadow:inset 3px 0 0 var(--accent)}
+  .item .id{font:11px var(--mono);color:var(--accent)}
+  .item .nm{font-size:13px;font-weight:600}
+  .item .mt{font-size:11px;color:var(--muted)}
+  table.kv{width:100%;border-collapse:collapse;font-size:13px}
+  table.kv th{text-align:left;font-weight:600;color:var(--muted);width:150px;padding:5px 8px 5px 0;vertical-align:top;white-space:nowrap}
+  table.kv td{padding:5px 0;vertical-align:top;word-break:break-word}
+  button{font:inherit;border-radius:6px;border:1px solid var(--line);background:var(--card);padding:7px 13px;cursor:pointer;color:var(--ink)}
+  button.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+  button:disabled{opacity:.5;cursor:not-allowed}
+  .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .status{font:12px var(--mono);color:var(--muted);padding:2px 0}
+  .status.ok{color:var(--teal)} .status.err{color:var(--danger)}
+  pre.frames{background:#101c26;color:#cfe0ea;font:12px/1.55 var(--mono);padding:12px;margin:0;max-height:46vh;overflow:auto;border-radius:6px;white-space:pre-wrap;word-break:break-word}
+  .answer{background:#f2f8f5;border:1px solid #d5e8df;border-radius:6px;padding:11px 13px;white-space:pre-wrap;font-size:13px}
+  .muted{color:var(--muted)} .small{font-size:12px}
+  a{color:var(--accent)}
+  .ledger{font:12px var(--mono);color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <h1>ROI R13 · 只读竖切片</h1>
+  <span class="sub">候选台账 → 页面 → 真实 OMP 受控只读会话 → 原始回执</span>
+  <span class="badge" id="modelBadge">模型加载中…</span>
+  <span class="badge" id="linkBadge">桥接未连接</span>
+</header>
+<div class="warnbar">只读切片：不生成提案、不授权、不执行、不写业务数据。每次点击会启动一次真实 OMP 会话并消耗正式模型额度（单会话上限 $0.50）；页面只显示原始帧，不做解读。子会话运行在独立 OMP profile（roi-slice）：正式模型凭据按最小权限只复制 zhipu 一条到该 profile，其 agent.db / sessions 全部落在 profile 内；默认 profile 实测零写入（agent.db 无新增、history.db 未变、子会话 id 不出现）。该 profile 同时镜像了默认库中 zhipu 凭据的停用记账（至 2026-12-11 03:55 UTC），实测不拦截调用——镜像后 GLM 仍正常完成。</div>
+
+<main>
+  <section class="card">
+    <h2>候选台账</h2>
+    <div class="body">
+      <input id="search" placeholder="搜索编号 / 名称 / 平台" aria-label="搜索机会">
+      <div class="list" id="list"></div>
+      <div class="small muted" id="listMeta"></div>
+    </div>
+  </section>
+
+  <section style="display:grid;gap:16px">
+    <div class="card">
+      <h2>机会对象</h2>
+      <div class="body" id="detail"><p class="muted">从左侧选择一条候选机会。</p></div>
+    </div>
+
+    <div class="card">
+      <h2>真实 OMP 只读会话</h2>
+      <div class="body" style="display:grid;gap:10px">
+        <div class="row">
+          <button class="primary" id="start" disabled>发起只读会话</button>
+          <button id="abort" disabled>取消会话</button>
+          <a id="dl" href="#" hidden>下载原始回执 JSONL</a>
+          <span class="status" id="status">未开始</span>
+        </div>
+        <div class="ledger" id="ledger">—</div>
+        <div id="answerWrap" hidden>
+          <div class="small muted" style="margin-bottom:4px">Agent 自述（原文，未编辑）</div>
+          <div class="answer" id="answer"></div>
+        </div>
+        <pre class="frames" id="frames">（原始 RPC 帧将在此逐条显示）</pre>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const TOKEN = document.querySelector('meta[name=bridge-token]').content;
+const AUTH = {'X-Bridge-Token': TOKEN};
+let REG = null, LIST = [], SELECTED = null, ES = null, SID = null;
+
+function esc(s){ return String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+async function boot(){
+  try{
+    const r = await fetch('/api/registry', {cache:'no-store', headers: AUTH});
+    REG = await r.json();
+    LIST = REG.opportunities;
+    $('modelBadge').textContent = '模型由桥接启动时指定（正式模型）';
+    $('linkBadge').textContent = '桥接已连接 · ' + (REG.as_of || '');
+    $('linkBadge').classList.add('live');
+    $('listMeta').textContent = `共 ${LIST.length} 条 · 数据 as_of ${REG.as_of || '未知'}`;
+    renderList();
+  }catch(e){
+    $('linkBadge').textContent = '桥接未连接：' + e.message;
+  }
+}
+
+function renderList(){
+  const q = $('search').value.trim().toLowerCase();
+  const rows = LIST.filter(o => !q || [o.opportunity_id,o.name,o.platform,o.domain].join(' ').toLowerCase().includes(q));
+  $('list').innerHTML = rows.map(o => `
+    <div class="item ${SELECTED && SELECTED.opportunity_id===o.opportunity_id ? 'sel':''}" data-oid="${esc(o.opportunity_id)}">
+      <div class="id">${esc(o.opportunity_id)}</div>
+      <div class="nm">${esc(o.name)}</div>
+      <div class="mt">${esc(o.platform||'')} · ${esc(o.priority_proposed||'')} · 截止 ${esc(o.deadline_candidate||'未知')}</div>
+    </div>`).join('');
+  [...$('list').querySelectorAll('.item')].forEach(el =>
+    el.onclick = () => { SELECTED = LIST.find(o => o.opportunity_id === el.dataset.oid); renderList(); renderDetail(); });
+}
+
+function renderDetail(){
+  if(!SELECTED){ $('detail').innerHTML = '<p class="muted">从左侧选择一条候选机会。</p>'; $('start').disabled = true; return; }
+  const o = SELECTED;
+  const fields = ['opportunity_id','name','domain','platform','priority_proposed','deadline_candidate','deadline_type','source_url','evidence_level','limitations','checked_on','eligibility'];
+  $('detail').innerHTML = `<table class="kv">${fields.map(f =>
+      `<tr><th>${esc(f)}</th><td>${f==='source_url' && o[f] ? `<a href="${esc(o[f])}" target="_blank" rel="noopener">${esc(o[f])}</a>` : esc(o[f] ?? '—')}</td></tr>`).join('')}</table>`;
+  $('start').disabled = false;
+}
+
+async function startSession(){
+  if(!SELECTED) return;
+  $('start').disabled = true; $('abort').disabled = false;
+  $('frames').textContent = ''; $('answerWrap').hidden = true; $('answer').textContent = '';
+  $('status').textContent = '启动中…'; $('status').className = 'status';
+  const r = await fetch('/api/session', {method:'POST', headers:{'Content-Type':'application/json', ...AUTH},
+    body: JSON.stringify({opportunity_id: SELECTED.opportunity_id})});
+  const data = await r.json();
+  if(!r.ok){ $('status').textContent = '启动失败：' + (data.error||r.status); $('status').className='status err';
+    $('start').disabled = false; $('abort').disabled = true; return; }
+  SID = data.session_id;
+  $('dl').href = `/api/session/${SID}/log?token=${encodeURIComponent(TOKEN)}`; $('dl').hidden = false;
+  $('ledger').textContent = `session ${SID} · model ${data.state.model} · cwd ${data.state.cwd}`;
+  ES = new EventSource(`/api/session/${SID}/events?token=${encodeURIComponent(TOKEN)}`);
+  ES.onmessage = ev => {
+    const msg = JSON.parse(ev.data);
+    const f = msg.frame || {};
+    $('frames').textContent += `[${f.type || '?'}] ${JSON.stringify(f).slice(0,600)}\n`;
+    $('frames').scrollTop = $('frames').scrollHeight;
+    const st = msg.state || {};
+    if(st.answer && st.answer !== $('answer').textContent){
+      $('answerWrap').hidden = false; $('answer').textContent = st.answer;
+    }
+    if(st.read_paths && st.read_paths.length){
+      $('ledger').textContent = `session ${SID} · model ${st.model} · 已读路径 ${st.read_paths.join(', ')}`;
+    }
+    if(f.type === 'prompt_result'){
+      $('status').textContent = `回执 status=${f.status} settled=${f.sessionSettled}`;
+      $('status').className = 'status ' + (f.status === 'completed' ? 'ok' : 'err');
+      $('start').disabled = false; $('abort').disabled = true;
+    }
+  };
+  ES.addEventListener('end', () => { ES.close(); ES = null; });
+  ES.onerror = () => { if(ES){ ES.close(); ES = null; $('start').disabled = false; $('abort').disabled = true; } };
+}
+
+$('start').onclick = startSession;
+$('abort').onclick = async () => {
+  if(!SID) return;
+  await fetch(`/api/session/${SID}/abort`, {method:'POST', headers:{'Content-Type':'application/json', ...AUTH}, body: '{}'});
+  $('status').textContent = '已发送 abort，等待回执…';
+};
+$('search').oninput = renderList;
+
+boot();
+</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+CANDIDATE K
+D1: 8.8 - The 今日经营 page puts the HOLD truthfulness banner immediately under the four headline counts, then a 待核验队列 table (queue + blocking + next-step verification) with a live 记录预览 panel; the primary review task is above the fold and attention is not diluted by decorative stats or charts.
+D2: 8.6 - Table columns (候选机会 / 外部截止候选 / 资格·来源 / 下一步核验) align consistently across rows with stable date and ID formatting, and CJK+Latin mix reads cleanly; small flaw is the codeforces URL breaking mid-path (".../blog/entry" / "/159049") and "台账校验日期 2026-12-04" orphaning "04" onto its own line on the detail page.
+D3: 8.8 - Detail page reads 关键证据与资格 (eligibility, deadline, date basis, source URL, recheck scope, external event) beside a 核验阻断 rail that states 不能认定可参赛或可执行, plus 非 LLM · 不请求外部工具 · 无授权入口; the empty state shows 候选台账 0 / 24, "没有符合筛选条件的记录" and a 清除筛选 recovery button, and the footer consistently says 资格待确认不表示符合资格 — unverified is never presented as eligible.
+D4: 8.7 - One coherent navy/amber system with consistent card, rule, chip, and callout language across all eight views, breadcrumb tab, HOLD badge and read-only footer stamp; no placeholder-looking fragments or leftover debug tokens in user-facing copy.
+D5: 8.6 - The 390px list degrades into readable cards with stacked metadata, filters wrap without collision, the1024px two-column layout keeps the preview panel intact, and the keyboard focus ring is an unmistakable rounded outline around the "FrontierOR Challenge" row title with the selected row additionally tinted and bordered.
+K_MEAN: 8.70
+K_MIN: 8.6
+CANDIDATE M
+D1: 8.7 - Visually near-identical to K on the home view: HOLD banner, headline counts, verification queue and record preview panel all sit in the first viewport with the same allocation of emphasis, so the review task is not diluted.
+D2: 8.2 - Column structure and row alignment are solid, but raw Latin field tokens leak into Chinese sentences (台账 checked_on 2026-12-04, 资格 UNKNOWN 不表示符合资格), which breaks the mixed CJK/Latin typographic cleanliness; the long codeforces URL itself does stay on one line.
+D3: 7.9 - Reading order and blocking callout are good (当前阻断 first, then evidence, then the non-authorizing 本地记录 button), and the empty state is clean and recoverable, but the truthfulness vocabulary is inconsistent between views — the list preview says 本轮未重新查证 while the detail says 未在 R12 重新查证, and the empty-state footnote speaks of "资格 UNKNOWN" while the list itself shows 资格待确认.
+D4: 7.3 - Internal implementation tokens (R12, checked_on, UNKNOWN) surface in user-facing body copy on the desktop detail and mobile detail, and the same recheck field renders differently between list preview and detail, so the prototype looks unfinished rather than polished.
+D5: 8.0 - Mobile cards and the 390px detail remain readable and the focus ring on "FrontierOR Challenge" is clearly visible, but the filter bar leaves 重置 orphaned on its own row at both 390 and 1024, and the leaked R12 / checked_on tokens add noise to the narrow-screen detail.
+M_MEAN: 8.04
+M_MIN: 7.3

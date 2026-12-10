@@ -1,0 +1,7861 @@
+{
+ "target": "/Users/guohongbin/Downloads/Research_Intelligence_R11/design_a18_review/A18.html",
+ "target_sha256": "9357eb42981a6e0eeeb2cecafed305f7831278097bb425bd458158a4772d7974",
+ "ruler_source": "design_a18_review/gate/gate_a18_file_nav.py :: MEASURE_FN",
+ "viewports": {
+  "1440x900": {
+   "F1": {
+    "crash": {
+     "threw": true,
+     "message": "Cannot read properties of undefined (reading 'title')",
+     "stack": [
+      "TypeError: Cannot read properties of undefined (reading 'title')",
+      "at renderAgent (file:///Users/guohongbin/Downloads/Research_Intelligence_R11/design_a18_review/A18.html:441:690)",
+      "at renderAgent (file:///Users/guohongbin/Downloads/Research_Intelligence_R11/design_a18_review/A18.html:565:46)",
+      "at render (file:///Users/guohongbin/Downloads/Research_Intelligence_R11/design_a18_review/A18.html:338:2202)"
+     ]
+    },
+    "legal": {
+     "id": "K001",
+     "threw": false,
+     "knowledgeIdAfter": "K001"
+    },
+    "goCalls": [
+     {
+      "route": "knowledge-record",
+      "knowledgeId": null
+     },
+     {
+      "route": "knowledge-record",
+      "knowledgeId": "K001"
+     }
+    ],
+    "knowledgeIdSeen": [],
+    "ui_reach": {
+     "routes": 31,
+     "clickables": 1015,
+     "calls": [
+      {
+       "route": "overview",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "map",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "sources",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "trends",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "changes",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "opportunities",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "pipeline",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "calendar",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "projects",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "project",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "schedule",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "exceptions",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "workforce",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "profiles",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "assignments",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "resources",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "runs",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "perfpipe",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "perfresearch",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "perfwork",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "economics",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "history",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "assets",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "capabilities",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "decisions",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "compare",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "decisionhistory",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "search",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "knowledge-record",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "metric-dictionary",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "lifecycle",
+       "knowledgeId": "K001"
+      }
+     ],
+     "threw": 0,
+     "krHandlers": [
+      {
+       "route": "history",
+       "tag": "button",
+       "onclick": "openKnowledge('K001')",
+       "text": "Kaggle Store Sales"
+      },
+      {
+       "route": "history",
+       "tag": "button",
+       "onclick": "openKnowledge('K002')",
+       "text": "Kaggle PS S6E4"
+      },
+      {
+       "route": "history",
+       "tag": "button",
+       "onclick": "openKnowledge('K003')",
+       "text": "DuckBench · Saucer K"
+      },
+      {
+       "route": "history",
+       "tag": "button",
+       "onclick": "openKnowledge('K004')",
+       "text": "DuckBench · Steps"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K001')",
+       "text": "Kaggle Store Sales"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K002')",
+       "text": "Kaggle PS S6E4"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K003')",
+       "text": "DuckBench · Saucer K"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K004')",
+       "text": "DuckBench · Steps"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K005')",
+       "text": "When Not to Reconfig"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K006')",
+       "text": "Prism Ontology"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K007')",
+       "text": "第二道棱镜"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K008')",
+       "text": "Agent Nurture Framew"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K009')",
+       "text": "TopPrism Knowledge G"
+      },
+      {
+       "route": "knowledge-record",
+       "tag": "button",
+       "onclick": "go('knowledge-record')",
+       "text": "知识证据"
+      }
+     ],
+     "kr_handler_count": 14,
+     "kr_direct_go_count": 1,
+     "openKnowledge_handler_count": 13,
+     "go_calls_with_kr_and_null_knowledgeId": 0
+    },
+    "click_test": {
+     "clicked": 2,
+     "errors": [
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM"
+     ],
+     "kr_calls": [
+      {
+       "route": "knowledge-record",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "knowledge-record",
+       "knowledgeId": "K001"
+      }
+     ],
+     "kr_calls_with_null_id": []
+    }
+   },
+   "per_route": [
+    {
+     "route": "overview",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "今日经营"
+      },
+      {
+       "lvl": 2,
+       "t": "待核验队列"
+      },
+      {
+       "lvl": 2,
+       "t": "Huawei ICPC Online Challenge 2"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 108,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        245,
+        247,
+        248
+       ],
+       "bgSrc": "div.body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 3,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>245|247|248"
+     ]
+    },
+    {
+     "route": "map",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "全球地图"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 43,
+     "contrastViolationsAll": 4,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "记录",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "sources",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "情报来源"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 324,
+     "contrastViolationsAll": 17,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "来源",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "登记来源",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "trends",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "市场趋势"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 34,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "changes",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "情报动态"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 108,
+     "contrastViolationsAll": 11,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "线索",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "本轮线索",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "opportunities",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "候选列表"
+      },
+      {
+       "lvl": 2,
+       "t": "候选台账 24 / 24"
+      },
+      {
+       "lvl": 2,
+       "t": "Huawei ICPC Online Challenge 2"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 275,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        245,
+        247,
+        248
+       ],
+       "bgSrc": "div.body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 3,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>245|247|248"
+     ]
+    },
+    {
+     "route": "pipeline",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "机会管线"
+      },
+      {
+       "lvl": 3,
+       "t": "重点"
+      },
+      {
+       "lvl": 3,
+       "t": "储备"
+      },
+      {
+       "lvl": 3,
+       "t": "观察"
+      },
+      {
+       "lvl": 3,
+       "t": "快速筛查"
+      },
+      {
+       "lvl": 3,
+       "t": "待核验"
+      }
+     ],
+     "headingJumps": [
+      "1->3 \"重点\""
+     ],
+     "contrastChecked": 86,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "calendar",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "截止日历"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 134,
+     "contrastViolationsAll": 5,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "日期 / 业务节点",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "projects",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "项目组合"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 29,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "project",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "项目工作区"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 29,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "schedule",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "组合计划"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 29,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "exceptions",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "异常事项"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 29,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "workforce",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "组织与团队"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 31,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "profiles",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "专业档案"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 31,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "assignments",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "分派与组队"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 31,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "resources",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "资源排程"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 31,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "runs",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "执行监控"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 31,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "perfpipe",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "机会管线"
+      },
+      {
+       "lvl": 3,
+       "t": "重点"
+      },
+      {
+       "lvl": 3,
+       "t": "储备"
+      },
+      {
+       "lvl": 3,
+       "t": "观察"
+      },
+      {
+       "lvl": 3,
+       "t": "快速筛查"
+      },
+      {
+       "lvl": 3,
+       "t": "待核验"
+      }
+     ],
+     "headingJumps": [
+      "1->3 \"重点\""
+     ],
+     "contrastChecked": 87,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "perfresearch",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研与交付"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 30,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "perfwork",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "团队与资源"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 30,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "economics",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "成本与收益"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 114,
+     "contrastViolationsAll": 13,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "机会",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "严格现金奖池",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "history",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研知识库"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 58,
+     "contrastViolationsAll": 11,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "知识资产 / 分类",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "知识证据卡",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "assets",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研知识库"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 83,
+     "contrastViolationsAll": 11,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "知识资产 / 分类",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "知识证据卡",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "capabilities",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "能力与迁移"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 28,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "decisions",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "待办与授权"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 72,
+     "contrastViolationsAll": 5,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "机会",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "compare",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "机会比较"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 69,
+     "contrastViolationsAll": 9,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "机会",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span.badge.warn",
+       "text": "UNKNOWN",
+       "fg": [
+        151,
+        99,
+        25
+       ],
+       "bg": [
+        251,
+        239,
+        218
+       ],
+       "bgSrc": "span.badge.warn",
+       "fontSize": 10,
+       "fontWeight": 600,
+       "ratio": 4.49,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "151|99|25>251|239|218",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "decisionhistory",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "决策历史"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 29,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "search",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "全局搜索"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 229,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "knowledge-record",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "Kaggle Store Sales"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 37,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "metric-dictionary",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研资产"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 241,
+     "contrastViolationsAll": 5,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "指标",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "lifecycle",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "生命周期演练"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 26,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "overview",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研组合 · 经营沙盒"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 66,
+     "contrastViolationsAll": 17,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "项目 / 状态",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "在研演示项目",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "map",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "全球地图"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 31,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "sources",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "情报来源"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 31,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "trends",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "市场趋势"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 31,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "changes",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "情报动态"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 31,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "opportunities",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "机会列表"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 30,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "pipeline",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "管线检查"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 30,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "calendar",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "截止日历"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 30,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "projects",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研项目组合"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 55,
+     "contrastViolationsAll": 9,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "项目 / 状态",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "project",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "虚构科研冲刺项目"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 84,
+     "contrastViolationsAll": 16,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "任务",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "计划应完成",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "schedule",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研项目组合"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 55,
+     "contrastViolationsAll": 9,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "项目 / 状态",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "exceptions",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "虚构科研冲刺项目"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 84,
+     "contrastViolationsAll": 16,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "任务",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "计划应完成",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "workforce",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "组织与团队"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 66,
+     "contrastViolationsAll": 6,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "项目",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "profiles",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "专业档案"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 66,
+     "contrastViolationsAll": 6,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "项目",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "assignments",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "分派与组队"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 66,
+     "contrastViolationsAll": 6,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "项目",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "resources",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "资源排程"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 63,
+     "contrastViolationsAll": 9,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "任务",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "runs",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "执行监控"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 66,
+     "contrastViolationsAll": 6,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "项目",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "perfpipe",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "机会与转化"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 31,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "perfresearch",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "虚构科研冲刺项目"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 85,
+     "contrastViolationsAll": 16,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "任务",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "计划应完成",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "perfwork",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "资源排程"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 62,
+     "contrastViolationsAll": 9,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "任务",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "economics",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "成本与收益"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 37,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "history",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研复盘"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 39,
+     "contrastViolationsAll": 5,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "机会",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "assets",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研复盘"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 28,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "capabilities",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "能力与迁移"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 30,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "decisions",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "提案与回执"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 30,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "compare",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "资源调整方案"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 43,
+     "contrastViolationsAll": 5,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "方案",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "decisionhistory",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "提案与回执"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 30,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "search",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "全局搜索"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 27,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "knowledge-record",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "知识证据"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 27,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "metric-dictionary",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "指标字典"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 27,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "lifecycle",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "虚构优化赛道 · A"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 53,
+     "contrastViolationsAll": 11,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "small",
+       "text": "02",
+       "fg": [
+        113,
+        135,
+        151
+       ],
+       "bg": [
+        237,
+        242,
+        245
+       ],
+       "bgSrc": "div.lcstage",
+       "fontSize": 10.8333,
+       "fontWeight": 400,
+       "ratio": 3.32,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "113|135|151>237|242|245",
+      "126|146|160>243|245|247"
+     ]
+    }
+   ],
+   "F3": {
+    "pipeline": {
+     "seq": [
+      {
+       "lvl": 1,
+       "t": "机会管线"
+      },
+      {
+       "lvl": 3,
+       "t": "重点"
+      },
+      {
+       "lvl": 3,
+       "t": "储备"
+      },
+      {
+       "lvl": 3,
+       "t": "观察"
+      },
+      {
+       "lvl": 3,
+       "t": "快速筛查"
+      },
+      {
+       "lvl": 3,
+       "t": "待核验"
+      }
+     ],
+     "jumps": [
+      "1->3 \"重点\""
+     ],
+     "h3s": [
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      },
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      },
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      },
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      },
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      }
+     ],
+     "h2_ref": null,
+     "h3_count": 5,
+     "h3_texts": [
+      "重点",
+      "储备",
+      "观察",
+      "快速筛查",
+      "待核验"
+     ],
+     "counterfactual": {
+      "aria_only": {
+       "patched": 5,
+       "px": {
+        "size": [
+         1440,
+         900
+        ],
+        "diff_px": 0,
+        "total_px": 1296000,
+        "pct": 0.0
+       },
+       "headingJumps_after": [
+        "1->3 \"重点\""
+       ]
+      },
+      "tag_swap": {
+       "patched": 5,
+       "px": {
+        "size": [
+         1440,
+         900
+        ],
+        "diff_px": 70600,
+        "total_px": 1296000,
+        "pct": 5.4475
+       },
+       "headingJumps_after": []
+      }
+     }
+    },
+    "perfpipe": {
+     "seq": [
+      {
+       "lvl": 1,
+       "t": "机会管线"
+      },
+      {
+       "lvl": 3,
+       "t": "重点"
+      },
+      {
+       "lvl": 3,
+       "t": "储备"
+      },
+      {
+       "lvl": 3,
+       "t": "观察"
+      },
+      {
+       "lvl": 3,
+       "t": "快速筛查"
+      },
+      {
+       "lvl": 3,
+       "t": "待核验"
+      }
+     ],
+     "jumps": [
+      "1->3 \"重点\""
+     ],
+     "h3s": [
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      },
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      },
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      },
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      },
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      }
+     ],
+     "h2_ref": null,
+     "h3_count": 5,
+     "h3_texts": [
+      "重点",
+      "储备",
+      "观察",
+      "快速筛查",
+      "待核验"
+     ],
+     "counterfactual": {
+      "aria_only": {
+       "patched": 5,
+       "px": {
+        "size": [
+         1440,
+         900
+        ],
+        "diff_px": 0,
+        "total_px": 1296000,
+        "pct": 0.0
+       },
+       "headingJumps_after": [
+        "1->3 \"重点\""
+       ]
+      },
+      "tag_swap": {
+       "patched": 5,
+       "px": {
+        "size": [
+         1440,
+         900
+        ],
+        "diff_px": 70600,
+        "total_px": 1296000,
+        "pct": 5.4475
+       },
+       "headingJumps_after": []
+      }
+     }
+    }
+   },
+   "F2": {
+    "wanted_fg_classes": {
+     "126,146,160": [
+      [
+       243,
+       245,
+       247
+      ],
+      [
+       245,
+       247,
+       248
+      ]
+     ],
+     "99,122,139": [
+      [
+       243,
+       246,
+       248
+      ]
+     ],
+     "101,124,139": [
+      [
+       255,
+       255,
+       255
+      ]
+     ],
+     "151,99,25": [
+      [
+       251,
+       239,
+       218
+      ]
+     ],
+     "113,135,151": [
+      [
+       237,
+       242,
+       245
+      ]
+     ]
+    },
+    "rule_map": {
+     "151,99,25": [
+      {
+       "selector": ".badge.warn",
+       "color": "rgb(151, 99, 25)"
+      }
+     ],
+     "101,124,139": [
+      {
+       "selector": ".kpi span",
+       "color": "rgb(101, 124, 139)"
+      }
+     ],
+     "99,122,139": [
+      {
+       "selector": "th",
+       "color": "rgb(99, 122, 139)"
+      }
+     ],
+     "126,146,160": [
+      {
+       "selector": ".footer",
+       "color": "rgb(126, 146, 160)"
+      }
+     ],
+     "113,135,151": [
+      {
+       "selector": ".lcstage small",
+       "color": "rgb(113, 135, 151)"
+      }
+     ]
+    },
+    "fix_plan": [
+     {
+      "from": "126,146,160",
+      "to": "62727d",
+      "css": "rgb(98,114,125)"
+     },
+     {
+      "from": "99,122,139",
+      "to": "5d7383",
+      "css": "rgb(93,115,131)"
+     },
+     {
+      "from": "101,124,139",
+      "to": "627887",
+      "css": "rgb(98,120,135)"
+     },
+     {
+      "from": "151,99,25",
+      "to": "956219",
+      "css": "rgb(149,98,25)"
+     },
+     {
+      "from": "113,135,151",
+      "to": "5e707d",
+      "css": "rgb(94,112,125)"
+     }
+    ],
+    "applied_css_len": 217,
+    "after_total_violations": 9,
+    "after_still_violating": [
+     {
+      "route": "overview",
+      "mode": "real",
+      "viol": 4,
+      "jumps": []
+     },
+     {
+      "route": "opportunities",
+      "mode": "real",
+      "viol": 4,
+      "jumps": []
+     },
+     {
+      "route": "lifecycle",
+      "mode": "demo",
+      "viol": 1,
+      "jumps": []
+     }
+    ],
+    "after_total_jumps": 2
+   }
+  },
+  "390x844": {
+   "F1": {
+    "crash": {
+     "threw": true,
+     "message": "Cannot read properties of undefined (reading 'title')",
+     "stack": [
+      "TypeError: Cannot read properties of undefined (reading 'title')",
+      "at renderAgent (file:///Users/guohongbin/Downloads/Research_Intelligence_R11/design_a18_review/A18.html:441:690)",
+      "at renderAgent (file:///Users/guohongbin/Downloads/Research_Intelligence_R11/design_a18_review/A18.html:565:46)",
+      "at render (file:///Users/guohongbin/Downloads/Research_Intelligence_R11/design_a18_review/A18.html:338:2202)"
+     ]
+    },
+    "legal": {
+     "id": "K001",
+     "threw": false,
+     "knowledgeIdAfter": "K001"
+    },
+    "goCalls": [
+     {
+      "route": "knowledge-record",
+      "knowledgeId": null
+     },
+     {
+      "route": "knowledge-record",
+      "knowledgeId": "K001"
+     }
+    ],
+    "knowledgeIdSeen": [],
+    "ui_reach": {
+     "routes": 31,
+     "clickables": 1015,
+     "calls": [
+      {
+       "route": "overview",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "map",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "sources",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "trends",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "changes",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "opportunities",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "pipeline",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "calendar",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "projects",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "project",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "schedule",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "exceptions",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "workforce",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "profiles",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "assignments",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "resources",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "runs",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "perfpipe",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "perfresearch",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "perfwork",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "economics",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "history",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "assets",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "capabilities",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "decisions",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "compare",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "decisionhistory",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "search",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "knowledge-record",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "metric-dictionary",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "lifecycle",
+       "knowledgeId": "K001"
+      }
+     ],
+     "threw": 0,
+     "krHandlers": [
+      {
+       "route": "history",
+       "tag": "button",
+       "onclick": "openKnowledge('K001')",
+       "text": "Kaggle Store Sales"
+      },
+      {
+       "route": "history",
+       "tag": "button",
+       "onclick": "openKnowledge('K002')",
+       "text": "Kaggle PS S6E4"
+      },
+      {
+       "route": "history",
+       "tag": "button",
+       "onclick": "openKnowledge('K003')",
+       "text": "DuckBench · Saucer K"
+      },
+      {
+       "route": "history",
+       "tag": "button",
+       "onclick": "openKnowledge('K004')",
+       "text": "DuckBench · Steps"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K001')",
+       "text": "Kaggle Store Sales"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K002')",
+       "text": "Kaggle PS S6E4"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K003')",
+       "text": "DuckBench · Saucer K"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K004')",
+       "text": "DuckBench · Steps"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K005')",
+       "text": "When Not to Reconfig"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K006')",
+       "text": "Prism Ontology"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K007')",
+       "text": "第二道棱镜"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K008')",
+       "text": "Agent Nurture Framew"
+      },
+      {
+       "route": "assets",
+       "tag": "button",
+       "onclick": "openKnowledge('K009')",
+       "text": "TopPrism Knowledge G"
+      },
+      {
+       "route": "knowledge-record",
+       "tag": "button",
+       "onclick": "go('knowledge-record')",
+       "text": "知识证据"
+      }
+     ],
+     "kr_handler_count": 14,
+     "kr_direct_go_count": 1,
+     "openKnowledge_handler_count": 13,
+     "go_calls_with_kr_and_null_knowledgeId": 0
+    },
+    "click_test": {
+     "clicked": 2,
+     "errors": [
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM",
+      "ElementHandle.click: Element is not attached to the DOM"
+     ],
+     "kr_calls": [
+      {
+       "route": "knowledge-record",
+       "knowledgeId": "K001"
+      },
+      {
+       "route": "knowledge-record",
+       "knowledgeId": "K001"
+      }
+     ],
+     "kr_calls_with_null_id": []
+    }
+   },
+   "per_route": [
+    {
+     "route": "overview",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "今日经营"
+      },
+      {
+       "lvl": 2,
+       "t": "待核验队列"
+      },
+      {
+       "lvl": 2,
+       "t": "Huawei ICPC Online Challenge 2"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 95,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        245,
+        247,
+        248
+       ],
+       "bgSrc": "div.body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 3,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>245|247|248"
+     ]
+    },
+    {
+     "route": "map",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "全球地图"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 26,
+     "contrastViolationsAll": 4,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "记录",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "sources",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "情报来源"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 307,
+     "contrastViolationsAll": 17,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "来源",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "登记来源",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "trends",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "市场趋势"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 17,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "changes",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "情报动态"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 91,
+     "contrastViolationsAll": 11,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "线索",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "本轮线索",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "opportunities",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "候选列表"
+      },
+      {
+       "lvl": 2,
+       "t": "候选台账 24 / 24"
+      },
+      {
+       "lvl": 2,
+       "t": "Huawei ICPC Online Challenge 2"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 259,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        245,
+        247,
+        248
+       ],
+       "bgSrc": "div.body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 3,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>245|247|248"
+     ]
+    },
+    {
+     "route": "pipeline",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "机会管线"
+      },
+      {
+       "lvl": 3,
+       "t": "重点"
+      },
+      {
+       "lvl": 3,
+       "t": "储备"
+      },
+      {
+       "lvl": 3,
+       "t": "观察"
+      },
+      {
+       "lvl": 3,
+       "t": "快速筛查"
+      },
+      {
+       "lvl": 3,
+       "t": "待核验"
+      }
+     ],
+     "headingJumps": [
+      "1->3 \"重点\""
+     ],
+     "contrastChecked": 70,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "calendar",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "截止日历"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 118,
+     "contrastViolationsAll": 5,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "日期 / 业务节点",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "projects",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "项目组合"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 13,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "project",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "项目工作区"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 13,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "schedule",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "组合计划"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 13,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "exceptions",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "异常事项"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 13,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "workforce",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "组织与团队"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 13,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "profiles",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "专业档案"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 13,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "assignments",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "分派与组队"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 13,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "resources",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "资源排程"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 13,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "runs",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "执行监控"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 13,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "perfpipe",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "机会管线"
+      },
+      {
+       "lvl": 3,
+       "t": "重点"
+      },
+      {
+       "lvl": 3,
+       "t": "储备"
+      },
+      {
+       "lvl": 3,
+       "t": "观察"
+      },
+      {
+       "lvl": 3,
+       "t": "快速筛查"
+      },
+      {
+       "lvl": 3,
+       "t": "待核验"
+      }
+     ],
+     "headingJumps": [
+      "1->3 \"重点\""
+     ],
+     "contrastChecked": 70,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "perfresearch",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研与交付"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 13,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "perfwork",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "团队与资源"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 13,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "economics",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "成本与收益"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 97,
+     "contrastViolationsAll": 13,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "机会",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "严格现金奖池",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "history",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研知识库"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 42,
+     "contrastViolationsAll": 11,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "知识资产 / 分类",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "知识证据卡",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "assets",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研知识库"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 67,
+     "contrastViolationsAll": 11,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "知识资产 / 分类",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "知识证据卡",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "capabilities",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "能力与迁移"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 12,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "decisions",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "待办与授权"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 56,
+     "contrastViolationsAll": 5,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "机会",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "compare",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "机会比较"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 53,
+     "contrastViolationsAll": 9,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "机会",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span.badge.warn",
+       "text": "UNKNOWN",
+       "fg": [
+        151,
+        99,
+        25
+       ],
+       "bg": [
+        251,
+        239,
+        218
+       ],
+       "bgSrc": "span.badge.warn",
+       "fontSize": 10,
+       "fontWeight": 600,
+       "ratio": 4.49,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "151|99|25>251|239|218",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "decisionhistory",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "决策历史"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 13,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "search",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "全局搜索"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 216,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "knowledge-record",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "Kaggle Store Sales"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 24,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "metric-dictionary",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研资产"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 228,
+     "contrastViolationsAll": 5,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "指标",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "lifecycle",
+     "mode": "real",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "生命周期演练"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 13,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "候选数据 · 截至 2026-12-05",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "overview",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研组合 · 经营沙盒"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 53,
+     "contrastViolationsAll": 17,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "项目 / 状态",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "在研演示项目",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "map",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "全球地图"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 14,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "sources",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "情报来源"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 14,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "trends",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "市场趋势"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 14,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "changes",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "情报动态"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 14,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "opportunities",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "机会列表"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 14,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "pipeline",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "管线检查"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 14,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "calendar",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "截止日历"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 14,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "projects",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研项目组合"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 39,
+     "contrastViolationsAll": 9,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "项目 / 状态",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "project",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "虚构科研冲刺项目"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 68,
+     "contrastViolationsAll": 16,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "任务",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "计划应完成",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "schedule",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研项目组合"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 39,
+     "contrastViolationsAll": 9,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "项目 / 状态",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "exceptions",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "虚构科研冲刺项目"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 68,
+     "contrastViolationsAll": 16,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "任务",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "计划应完成",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "workforce",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "组织与团队"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 48,
+     "contrastViolationsAll": 6,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "项目",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "profiles",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "专业档案"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 48,
+     "contrastViolationsAll": 6,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "项目",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "assignments",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "分派与组队"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 48,
+     "contrastViolationsAll": 6,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "项目",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "resources",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "资源排程"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 45,
+     "contrastViolationsAll": 9,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "任务",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "runs",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "执行监控"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 48,
+     "contrastViolationsAll": 6,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "项目",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "perfpipe",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "机会与转化"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 14,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "perfresearch",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "虚构科研冲刺项目"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 68,
+     "contrastViolationsAll": 16,
+     "contrastViolations": 3,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "任务",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "span",
+       "text": "计划应完成",
+       "fg": [
+        101,
+        124,
+        139
+       ],
+       "bg": [
+        255,
+        255,
+        255
+       ],
+       "bgSrc": "button.kpi",
+       "fontSize": 11,
+       "fontWeight": 400,
+       "ratio": 4.37,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "101|124|139>255|255|255",
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "perfwork",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "资源排程"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 45,
+     "contrastViolationsAll": 9,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "任务",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "economics",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "成本与收益"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 20,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "history",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研复盘"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 23,
+     "contrastViolationsAll": 5,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "机会",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "assets",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "科研复盘"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 12,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "capabilities",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "能力与迁移"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 14,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "decisions",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "提案与回执"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 14,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "compare",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "资源调整方案"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 27,
+     "contrastViolationsAll": 5,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "th",
+       "text": "方案",
+       "fg": [
+        99,
+        122,
+        139
+       ],
+       "bg": [
+        243,
+        246,
+        248
+       ],
+       "bgSrc": "th",
+       "fontSize": 11,
+       "fontWeight": 600,
+       "ratio": 4.13,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247",
+      "99|122|139>243|246|248"
+     ]
+    },
+    {
+     "route": "decisionhistory",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "提案与回执"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 14,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "search",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "全局搜索"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 14,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "knowledge-record",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "知识证据"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 14,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "metric-dictionary",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "指标字典"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 14,
+     "contrastViolationsAll": 2,
+     "contrastViolations": 1,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "126|146|160>243|245|247"
+     ]
+    },
+    {
+     "route": "lifecycle",
+     "mode": "demo",
+     "error": null,
+     "headings": [
+      {
+       "lvl": 1,
+       "t": "虚构优化赛道 · A"
+      }
+     ],
+     "headingJumps": [],
+     "contrastChecked": 40,
+     "contrastViolationsAll": 11,
+     "contrastViolations": 2,
+     "contrastWorst": [
+      {
+       "sel": "span",
+       "text": "演示命名空间 · 非实际执行",
+       "fg": [
+        126,
+        146,
+        160
+       ],
+       "bg": [
+        243,
+        245,
+        247
+       ],
+       "bgSrc": "body",
+       "fontSize": 10,
+       "fontWeight": 400,
+       "ratio": 2.95,
+       "need": 4.5,
+       "passes": false
+      },
+      {
+       "sel": "small",
+       "text": "02",
+       "fg": [
+        113,
+        135,
+        151
+       ],
+       "bg": [
+        237,
+        242,
+        245
+       ],
+       "bgSrc": "div.lcstage",
+       "fontSize": 10.8333,
+       "fontWeight": 400,
+       "ratio": 3.32,
+       "need": 4.5,
+       "passes": false
+      }
+     ],
+     "viol_classes": [
+      "113|135|151>237|242|245",
+      "126|146|160>243|245|247"
+     ]
+    }
+   ],
+   "F3": {
+    "pipeline": {
+     "seq": [
+      {
+       "lvl": 1,
+       "t": "机会管线"
+      },
+      {
+       "lvl": 3,
+       "t": "重点"
+      },
+      {
+       "lvl": 3,
+       "t": "储备"
+      },
+      {
+       "lvl": 3,
+       "t": "观察"
+      },
+      {
+       "lvl": 3,
+       "t": "快速筛查"
+      },
+      {
+       "lvl": 3,
+       "t": "待核验"
+      }
+     ],
+     "jumps": [
+      "1->3 \"重点\""
+     ],
+     "h3s": [
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      },
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      },
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      },
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      },
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      }
+     ],
+     "h2_ref": null,
+     "h3_count": 5,
+     "h3_texts": [
+      "重点",
+      "储备",
+      "观察",
+      "快速筛查",
+      "待核验"
+     ],
+     "counterfactual": {
+      "aria_only": {
+       "patched": 5,
+       "px": {
+        "size": [
+         390,
+         844
+        ],
+        "diff_px": 0,
+        "total_px": 329160,
+        "pct": 0.0
+       },
+       "headingJumps_after": [
+        "1->3 \"重点\""
+       ]
+      },
+      "tag_swap": {
+       "patched": 5,
+       "px": {
+        "size": [
+         390,
+         844
+        ],
+        "diff_px": 25894,
+        "total_px": 329160,
+        "pct": 7.8667
+       },
+       "headingJumps_after": []
+      }
+     }
+    },
+    "perfpipe": {
+     "seq": [
+      {
+       "lvl": 1,
+       "t": "机会管线"
+      },
+      {
+       "lvl": 3,
+       "t": "重点"
+      },
+      {
+       "lvl": 3,
+       "t": "储备"
+      },
+      {
+       "lvl": 3,
+       "t": "观察"
+      },
+      {
+       "lvl": 3,
+       "t": "快速筛查"
+      },
+      {
+       "lvl": 3,
+       "t": "待核验"
+      }
+     ],
+     "jumps": [
+      "1->3 \"重点\""
+     ],
+     "h3s": [
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      },
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      },
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      },
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      },
+      {
+       "tag": "h3",
+       "fontSize": "14px",
+       "fontWeight": "700",
+       "color": "rgb(37, 55, 70)",
+       "lineHeight": "21.7px",
+       "margin": "0px 0px 4px",
+       "role": null,
+       "ariaLevel": null
+      }
+     ],
+     "h2_ref": null,
+     "h3_count": 5,
+     "h3_texts": [
+      "重点",
+      "储备",
+      "观察",
+      "快速筛查",
+      "待核验"
+     ],
+     "counterfactual": {
+      "aria_only": {
+       "patched": 5,
+       "px": {
+        "size": [
+         390,
+         844
+        ],
+        "diff_px": 0,
+        "total_px": 329160,
+        "pct": 0.0
+       },
+       "headingJumps_after": [
+        "1->3 \"重点\""
+       ]
+      },
+      "tag_swap": {
+       "patched": 5,
+       "px": {
+        "size": [
+         390,
+         844
+        ],
+        "diff_px": 25894,
+        "total_px": 329160,
+        "pct": 7.8667
+       },
+       "headingJumps_after": []
+      }
+     }
+    }
+   },
+   "F2": {
+    "wanted_fg_classes": {
+     "126,146,160": [
+      [
+       243,
+       245,
+       247
+      ],
+      [
+       245,
+       247,
+       248
+      ]
+     ],
+     "99,122,139": [
+      [
+       243,
+       246,
+       248
+      ]
+     ],
+     "101,124,139": [
+      [
+       255,
+       255,
+       255
+      ]
+     ],
+     "151,99,25": [
+      [
+       251,
+       239,
+       218
+      ]
+     ],
+     "113,135,151": [
+      [
+       237,
+       242,
+       245
+      ]
+     ]
+    },
+    "rule_map": {
+     "151,99,25": [
+      {
+       "selector": ".badge.warn",
+       "color": "rgb(151, 99, 25)"
+      }
+     ],
+     "101,124,139": [
+      {
+       "selector": ".kpi span",
+       "color": "rgb(101, 124, 139)"
+      }
+     ],
+     "99,122,139": [
+      {
+       "selector": "th",
+       "color": "rgb(99, 122, 139)"
+      }
+     ],
+     "126,146,160": [
+      {
+       "selector": ".footer",
+       "color": "rgb(126, 146, 160)"
+      }
+     ],
+     "113,135,151": [
+      {
+       "selector": ".lcstage small",
+       "color": "rgb(113, 135, 151)"
+      }
+     ]
+    },
+    "fix_plan": [
+     {
+      "from": "126,146,160",
+      "to": "62727d",
+      "css": "rgb(98,114,125)"
+     },
+     {
+      "from": "99,122,139",
+      "to": "5d7383",
+      "css": "rgb(93,115,131)"
+     },
+     {
+      "from": "101,124,139",
+      "to": "627887",
+      "css": "rgb(98,120,135)"
+     },
+     {
+      "from": "151,99,25",
+      "to": "956219",
+      "css": "rgb(149,98,25)"
+     },
+     {
+      "from": "113,135,151",
+      "to": "5e707d",
+      "css": "rgb(94,112,125)"
+     }
+    ],
+    "applied_css_len": 217,
+    "after_total_violations": 9,
+    "after_still_violating": [
+     {
+      "route": "overview",
+      "mode": "real",
+      "viol": 4,
+      "jumps": []
+     },
+     {
+      "route": "opportunities",
+      "mode": "real",
+      "viol": 4,
+      "jumps": []
+     },
+     {
+      "route": "lifecycle",
+      "mode": "demo",
+      "viol": 1,
+      "jumps": []
+     }
+    ],
+    "after_total_jumps": 2
+   }
+  }
+ }
+}

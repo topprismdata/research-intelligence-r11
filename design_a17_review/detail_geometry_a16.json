@@ -1,0 +1,662 @@
+{
+  "K_1440": {
+    "container": {
+      "rect": {
+        "x": 214,
+        "y": 318.5,
+        "width": 737.578125,
+        "height": 328.4375,
+        "top": 318.5,
+        "right": 951.578125,
+        "bottom": 646.9375,
+        "left": 214
+      },
+      "display": "grid",
+      "gridTemplateColumns": "342.781px 342.797px",
+      "gridTemplateRows": "82.2812px 100.578px 115.578px",
+      "gap": "0px 16px",
+      "alignContent": "start",
+      "alignItems": "normal",
+      "justifyContent": "normal"
+    },
+    "children": [
+      {
+        "cls": "a-facts",
+        "tag": "DIV",
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "gridColumn": "auto",
+        "text": "参赛主体资格 资格待确认 未取得指定主体的资格裁决 外部截止候选 2026-12-22 10:59:00 UTC（Z）"
+      },
+      {
+        "cls": "a-mobile-detail a-callout",
+        "tag": "DIV",
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "gridColumn": "1 / -1",
+        "text": "当前阻断公告还存在不同阶段时间；资格、自动提交规则待核验"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 232,
+        "y": 515,
+        "w": 343,
+        "h": 116,
+        "gridColumn": "auto",
+        "text": "日期口径 公告所列结束时间（需核对阶段） 原始值：2026-12-22T10:59:00Z"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 591,
+        "y": 333,
+        "w": 343,
+        "h": 82,
+        "gridColumn": "auto",
+        "text": "官方 / 登记来源 https://codeforces.com/blog/entry/159049 ↗ 官方索引摘要 "
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 591,
+        "y": 415,
+        "w": 343,
+        "h": 101,
+        "gridColumn": "auto",
+        "text": "本轮复核摘述 本轮未重新查证；保留历史种子。"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DIV",
+        "x": 591,
+        "y": 515,
+        "w": 343,
+        "h": 116,
+        "gridColumn": "auto",
+        "text": "外部事件节点 公告所列结束时间（需核对阶段） 2026-12-22T10:59:00Z · UTC（Z） 节点来源 ↗"
+      }
+    ],
+    "left": {
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "bottom": 0
+      },
+      "contentBottom": 515,
+      "slackBottom": -515
+    },
+    "card": {
+      "x": 214,
+      "y": 275,
+      "w": 738,
+      "h": 453,
+      "padding": "0px",
+      "display": "block",
+      "gridTemplateColumns": "none"
+    },
+    "rail": {
+      "x": 591,
+      "w": 343,
+      "h": 116,
+      "gridColumn": "auto",
+      "display": "block"
+    }
+  },
+  "K_1024": {
+    "container": {
+      "rect": {
+        "x": 92,
+        "y": 318.5,
+        "width": 557.171875,
+        "height": 348.734375,
+        "top": 318.5,
+        "right": 649.171875,
+        "bottom": 667.234375,
+        "left": 92
+      },
+      "display": "grid",
+      "gridTemplateColumns": "252.578px 252.594px",
+      "gridTemplateRows": "102.578px 100.578px 115.578px",
+      "gap": "0px 16px",
+      "alignContent": "start",
+      "alignItems": "normal",
+      "justifyContent": "normal"
+    },
+    "children": [
+      {
+        "cls": "a-facts",
+        "tag": "DIV",
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "gridColumn": "auto",
+        "text": "参赛主体资格 资格待确认 未取得指定主体的资格裁决 外部截止候选 2026-12-22 10:59:00 UTC（Z）"
+      },
+      {
+        "cls": "a-mobile-detail a-callout",
+        "tag": "DIV",
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "gridColumn": "1 / -1",
+        "text": "当前阻断公告还存在不同阶段时间；资格、自动提交规则待核验"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 110,
+        "y": 536,
+        "w": 253,
+        "h": 116,
+        "gridColumn": "auto",
+        "text": "日期口径 公告所列结束时间（需核对阶段） 原始值：2026-12-22T10:59:00Z"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 379,
+        "y": 333,
+        "w": 253,
+        "h": 103,
+        "gridColumn": "auto",
+        "text": "官方 / 登记来源 https://codeforces.com/blog/entry/159049 ↗ 官方索引摘要 "
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 379,
+        "y": 435,
+        "w": 253,
+        "h": 101,
+        "gridColumn": "auto",
+        "text": "本轮复核摘述 本轮未重新查证；保留历史种子。"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DIV",
+        "x": 379,
+        "y": 536,
+        "w": 253,
+        "h": 116,
+        "gridColumn": "auto",
+        "text": "外部事件节点 公告所列结束时间（需核对阶段） 2026-12-22T10:59:00Z · UTC（Z） 节点来源 ↗"
+      }
+    ],
+    "left": {
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "bottom": 0
+      },
+      "contentBottom": 536,
+      "slackBottom": -536
+    },
+    "card": {
+      "x": 92,
+      "y": 275,
+      "w": 557,
+      "h": 473,
+      "padding": "0px",
+      "display": "block",
+      "gridTemplateColumns": "none"
+    },
+    "rail": {
+      "x": 379,
+      "w": 253,
+      "h": 116,
+      "gridColumn": "auto",
+      "display": "block"
+    }
+  },
+  "K_390": {
+    "container": {
+      "rect": {
+        "x": 24,
+        "y": 370.015625,
+        "width": 342,
+        "height": 516.6875,
+        "top": 370.015625,
+        "right": 366,
+        "bottom": 886.703125,
+        "left": 24
+      },
+      "display": "flex",
+      "gridTemplateColumns": "none",
+      "gridTemplateRows": "none",
+      "gap": "normal",
+      "alignContent": "normal",
+      "alignItems": "normal",
+      "justifyContent": "normal"
+    },
+    "children": [
+      {
+        "cls": "a-facts",
+        "tag": "DIV",
+        "x": 36,
+        "y": 461,
+        "w": 318,
+        "h": 94,
+        "gridColumn": "auto",
+        "text": "参赛主体资格 资格待确认 未取得指定主体的资格裁决 外部截止候选 2026-12-22 10:59:00 UTC（Z）"
+      },
+      {
+        "cls": "a-mobile-detail a-callout",
+        "tag": "DIV",
+        "x": 36,
+        "y": 380,
+        "w": 318,
+        "h": 76,
+        "gridColumn": "auto",
+        "text": "当前阻断 公告还存在不同阶段时间；资格、自动提交规则待核验"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 36,
+        "y": 554,
+        "w": 318,
+        "h": 77,
+        "gridColumn": "auto",
+        "text": "日期口径 公告所列结束时间（需核对阶段） 原始值：2026-12-22T10:59:00Z"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 36,
+        "y": 631,
+        "w": 318,
+        "h": 77,
+        "gridColumn": "auto",
+        "text": "官方 / 登记来源 https://codeforces.com/blog/entry/159049 ↗ 官方索引摘要 "
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 36,
+        "y": 708,
+        "w": 318,
+        "h": 57,
+        "gridColumn": "auto",
+        "text": "本轮复核摘述 本轮未重新查证；保留历史种子。"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DIV",
+        "x": 36,
+        "y": 765,
+        "w": 318,
+        "h": 112,
+        "gridColumn": "auto",
+        "text": "外部事件节点 公告所列结束时间（需核对阶段） 2026-12-22T10:59:00Z · UTC（Z） 节点来源 ↗"
+      }
+    ],
+    "left": {
+      "rect": {
+        "x": 36,
+        "y": 461,
+        "w": 318,
+        "h": 94,
+        "bottom": 554
+      },
+      "contentBottom": 1030,
+      "slackBottom": -476
+    },
+    "card": {
+      "x": 24,
+      "y": 326,
+      "w": 342,
+      "h": 561,
+      "padding": "0px",
+      "display": "block",
+      "gridTemplateColumns": "none"
+    },
+    "rail": {
+      "x": 36,
+      "w": 318,
+      "h": 112,
+      "gridColumn": "auto",
+      "display": "block"
+    }
+  },
+  "M_1440": {
+    "container": {
+      "rect": {
+        "x": 216,
+        "y": 358.953125,
+        "width": 735.125,
+        "height": 472.203125,
+        "top": 358.953125,
+        "right": 951.125,
+        "bottom": 831.15625,
+        "left": 216
+      },
+      "display": "block",
+      "gridTemplateColumns": "none",
+      "gridTemplateRows": "none",
+      "gap": "normal",
+      "alignContent": "normal",
+      "alignItems": "normal",
+      "justifyContent": "normal"
+    },
+    "children": [
+      {
+        "cls": "a-facts",
+        "tag": "DIV",
+        "x": 234,
+        "y": 373,
+        "w": 699,
+        "h": 101,
+        "gridColumn": "auto",
+        "text": "参赛主体资格 资格待确认 未取得指定主体的资格裁决 外部截止候选 2026-12-22 10:59:00 UTC（Z）"
+      },
+      {
+        "cls": "a-mobile-detail a-callout",
+        "tag": "DIV",
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "gridColumn": "auto",
+        "text": "当前阻断公告还存在不同阶段时间；资格、自动提交规则待核验"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 234,
+        "y": 474,
+        "w": 699,
+        "h": 82,
+        "gridColumn": "auto",
+        "text": "日期口径 公告所列结束时间（需核对阶段） 原始值：2026-12-22T10:59:00Z"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 234,
+        "y": 556,
+        "w": 699,
+        "h": 82,
+        "gridColumn": "auto",
+        "text": "官方 / 登记来源 https://codeforces.com/blog/entry/159049 ↗ 官方索引摘要 "
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 234,
+        "y": 638,
+        "w": 699,
+        "h": 61,
+        "gridColumn": "auto",
+        "text": "本轮复核摘述 未在 R12 重新查证；保留历史种子。"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DIV",
+        "x": 234,
+        "y": 700,
+        "w": 699,
+        "h": 116,
+        "gridColumn": "auto",
+        "text": "外部事件节点 公告所列结束时间（需核对阶段） 2026-12-22T10:59:00Z · UTC（Z） 节点来源 ↗"
+      }
+    ],
+    "left": {
+      "rect": {
+        "x": 234,
+        "y": 373,
+        "w": 699,
+        "h": 101,
+        "bottom": 474
+      },
+      "contentBottom": 474,
+      "slackBottom": 0
+    },
+    "card": {
+      "x": 216,
+      "y": 305,
+      "w": 735,
+      "h": 526,
+      "padding": "0px",
+      "display": "block",
+      "gridTemplateColumns": "none"
+    },
+    "rail": {
+      "x": 234,
+      "w": 699,
+      "h": 116,
+      "gridColumn": "auto",
+      "display": "block"
+    }
+  },
+  "M_1024": {
+    "container": {
+      "rect": {
+        "x": 94,
+        "y": 358.953125,
+        "width": 554.71875,
+        "height": 472.203125,
+        "top": 358.953125,
+        "right": 648.71875,
+        "bottom": 831.15625,
+        "left": 94
+      },
+      "display": "block",
+      "gridTemplateColumns": "none",
+      "gridTemplateRows": "none",
+      "gap": "normal",
+      "alignContent": "normal",
+      "alignItems": "normal",
+      "justifyContent": "normal"
+    },
+    "children": [
+      {
+        "cls": "a-facts",
+        "tag": "DIV",
+        "x": 112,
+        "y": 373,
+        "w": 519,
+        "h": 101,
+        "gridColumn": "auto",
+        "text": "参赛主体资格 资格待确认 未取得指定主体的资格裁决 外部截止候选 2026-12-22 10:59:00 UTC（Z）"
+      },
+      {
+        "cls": "a-mobile-detail a-callout",
+        "tag": "DIV",
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "gridColumn": "auto",
+        "text": "当前阻断公告还存在不同阶段时间；资格、自动提交规则待核验"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 112,
+        "y": 474,
+        "w": 519,
+        "h": 82,
+        "gridColumn": "auto",
+        "text": "日期口径 公告所列结束时间（需核对阶段） 原始值：2026-12-22T10:59:00Z"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 112,
+        "y": 556,
+        "w": 519,
+        "h": 82,
+        "gridColumn": "auto",
+        "text": "官方 / 登记来源 https://codeforces.com/blog/entry/159049 ↗ 官方索引摘要 "
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 112,
+        "y": 638,
+        "w": 519,
+        "h": 61,
+        "gridColumn": "auto",
+        "text": "本轮复核摘述 未在 R12 重新查证；保留历史种子。"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DIV",
+        "x": 112,
+        "y": 700,
+        "w": 519,
+        "h": 116,
+        "gridColumn": "auto",
+        "text": "外部事件节点 公告所列结束时间（需核对阶段） 2026-12-22T10:59:00Z · UTC（Z） 节点来源 ↗"
+      }
+    ],
+    "left": {
+      "rect": {
+        "x": 112,
+        "y": 373,
+        "w": 519,
+        "h": 101,
+        "bottom": 474
+      },
+      "contentBottom": 474,
+      "slackBottom": 0
+    },
+    "card": {
+      "x": 94,
+      "y": 305,
+      "w": 555,
+      "h": 526,
+      "padding": "0px",
+      "display": "block",
+      "gridTemplateColumns": "none"
+    },
+    "rail": {
+      "x": 112,
+      "w": 519,
+      "h": 116,
+      "gridColumn": "auto",
+      "display": "block"
+    }
+  },
+  "M_390": {
+    "container": {
+      "rect": {
+        "x": 12,
+        "y": 364.609375,
+        "width": 366,
+        "height": 498.75,
+        "top": 364.609375,
+        "right": 378,
+        "bottom": 863.359375,
+        "left": 12
+      },
+      "display": "flex",
+      "gridTemplateColumns": "none",
+      "gridTemplateRows": "none",
+      "gap": "normal",
+      "alignContent": "normal",
+      "alignItems": "normal",
+      "justifyContent": "normal"
+    },
+    "children": [
+      {
+        "cls": "a-facts",
+        "tag": "DIV",
+        "x": 24,
+        "y": 437,
+        "w": 342,
+        "h": 94,
+        "gridColumn": "auto",
+        "text": "参赛主体资格 资格待确认 未取得指定主体的资格裁决 外部截止候选 2026-12-22 10:59:00 UTC（Z）"
+      },
+      {
+        "cls": "a-mobile-detail a-callout",
+        "tag": "DIV",
+        "x": 24,
+        "y": 375,
+        "w": 342,
+        "h": 58,
+        "gridColumn": "auto",
+        "text": "当前阻断 公告还存在不同阶段时间；资格、自动提交规则待核验"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 24,
+        "y": 531,
+        "w": 342,
+        "h": 77,
+        "gridColumn": "auto",
+        "text": "日期口径 公告所列结束时间（需核对阶段） 原始值：2026-12-22T10:59:00Z"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 24,
+        "y": 608,
+        "w": 342,
+        "h": 77,
+        "gridColumn": "auto",
+        "text": "官方 / 登记来源 https://codeforces.com/blog/entry/159049 ↗ 官方索引摘要 "
+      },
+      {
+        "cls": "a-block",
+        "tag": "DL",
+        "x": 24,
+        "y": 684,
+        "w": 342,
+        "h": 57,
+        "gridColumn": "auto",
+        "text": "本轮复核摘述 未在 R12 重新查证；保留历史种子。"
+      },
+      {
+        "cls": "a-block",
+        "tag": "DIV",
+        "x": 24,
+        "y": 742,
+        "w": 342,
+        "h": 112,
+        "gridColumn": "auto",
+        "text": "外部事件节点 公告所列结束时间（需核对阶段） 2026-12-22T10:59:00Z · UTC（Z） 节点来源 ↗"
+      }
+    ],
+    "left": {
+      "rect": {
+        "x": 24,
+        "y": 437,
+        "w": 342,
+        "h": 94,
+        "bottom": 531
+      },
+      "contentBottom": 987,
+      "slackBottom": -456
+    },
+    "card": {
+      "x": 12,
+      "y": 323,
+      "w": 366,
+      "h": 541,
+      "padding": "0px",
+      "display": "block",
+      "gridTemplateColumns": "none"
+    },
+    "rail": {
+      "x": 24,
+      "w": 342,
+      "h": 112,
+      "gridColumn": "auto",
+      "display": "block"
+    }
+  }
+}

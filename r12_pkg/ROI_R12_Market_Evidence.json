@@ -1,0 +1,897 @@
+{
+  "summary": {
+    "as_of": "2026-12-05",
+    "old_count": 15,
+    "new_count": 9,
+    "candidate_count": 24,
+    "r12_leads": 16,
+    "not_admitted": 7,
+    "source_count": 35,
+    "surveyed_sources": 11,
+    "eligibility_unknown": 24,
+    "geography_known": 3,
+    "geography_unknown": 21,
+    "nominal_cash_subset": {
+      "USD": 185000,
+      "CNY": 50000
+    },
+    "cash_subset_ids": [
+      "O016",
+      "O017",
+      "O018",
+      "O021"
+    ],
+    "cash_subset_scope": "仅R12新增已明确现金奖池的四项；含已过阶段与未来节点；不代表当前可争取奖金。原币，不含条件资金/限制性计划/首奖/未知。",
+    "priority_counts": {
+      "重点": 2,
+      "储备": 1,
+      "观察": 13,
+      "快速筛查": 5,
+      "待核验": 3
+    }
+  },
+  "leads": [
+    {
+      "lead_id": "R12-L001",
+      "name": "Google Quantum AI · Verifiable Quantum Circuit Compilation",
+      "source_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/",
+      "decision": "ADMIT_CANDIDATE",
+      "opportunity_id": "O016",
+      "reason": "明确采用 Agent 与算法；评分约45分钟。须核验具体计算资源、参赛规则、公开 notebook 义务；11月20日阶段奖已过。"
+    },
+    {
+      "lead_id": "R12-L002",
+      "name": "国际工程智能大赛 · CAD2BIM",
+      "source_url": "https://tianchi.aliyun.com/competition/entrance/532538",
+      "decision": "ADMIT_CANDIDATE",
+      "opportunity_id": "O017",
+      "reason": "目录显示可报名；原始 DXF 到 IFC 的研究任务；须核实初赛完整赛程、实名、知识产权及工具规则。"
+    },
+    {
+      "lead_id": "R12-L003",
+      "name": "Twilio Voice AI Hackathon",
+      "source_url": "https://twilio.devpost.com/",
+      "decision": "ADMIT_CANDIDATE",
+      "opportunity_id": "O018",
+      "reason": "允许合格个人、团队或组织；需自然人代表、Twilio 账号、可测试作品及公开演示视频；条款含地域排除与知识产权许可。Agent 自身不是参赛主体。"
+    },
+    {
+      "lead_id": "R12-L004",
+      "name": "NFL Big Data Bowl 2027",
+      "source_url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/overview/timeline",
+      "decision": "ADMIT_CANDIDATE",
+      "opportunity_id": "O019",
+      "reason": "完整规则与报名日期待核验；比赛以数据分析和成果表达为主，不直接等同于优化基准。"
+    },
+    {
+      "lead_id": "R12-L005",
+      "name": "GenAI for Good · Cities Edition Phase 1",
+      "source_url": "https://zindi.world/competitions/GenAI-for-Good-Challenge",
+      "decision": "ADMIT_CANDIDATE",
+      "opportunity_id": "O020",
+      "reason": "团队须2–4名合格自然人，企业/组织不可参赛；单一生成模型≤3B（量化不改变参数量），每题最多15次调用及12000生成token；额外数据受限。不能把内部 Agent 当自然人队员。"
+    },
+    {
+      "lead_id": "R12-L006",
+      "name": "Underwater Vessel Noise Challenge",
+      "source_url": "https://zindi.world/competitions/french-embassy-underwater-vessel-noise-challenge",
+      "decision": "ADMIT_CANDIDATE",
+      "opportunity_id": "O021",
+      "reason": "可参加的自然人资格、研究用途及时间差异待核实。报告提交11:30 UTC，另页预测关闭23:25未标明时区，不能认定同一节点。"
+    },
+    {
+      "lead_id": "R12-L007",
+      "name": "知乎知学堂 · 复杂表格识别与内容理解",
+      "source_url": "https://tianchi.aliyun.com/competition/aillmList",
+      "decision": "ADMIT_CANDIDATE",
+      "opportunity_id": "O022",
+      "reason": "目录列为可报名；仅发现目录记录，单项规则链接及资格、模型政策待取证。输入为图像及PDF、输出结构化表格。"
+    },
+    {
+      "lead_id": "R12-L008",
+      "name": "NIH–NASA QuSAFE Challenge",
+      "source_url": "https://www.qusafechallenge.com/",
+      "decision": "ADMIT_CANDIDATE",
+      "opportunity_id": "O023",
+      "reason": "仅符合条件的美国公民、永久居民或美国实体可以领取奖金；非美国成员不能分取现金。NASA称12月15日开放，项目资源页称12月31日，保留冲突；周期超8周。"
+    },
+    {
+      "lead_id": "R12-L009",
+      "name": "MACHINE AGE · Global AI Building Competition",
+      "source_url": "https://machineage.devpost.com/",
+      "decision": "ADMIT_CANDIDATE",
+      "opportunity_id": "O024",
+      "reason": "2027年1月1日至3月31日；尚未到公布开始日。长周期、参赛资格和具体交付规则待核。"
+    },
+    {
+      "lead_id": "R12-L010",
+      "name": "Google Gemma 4 Developer Agent",
+      "source_url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/overview",
+      "decision": "CONFLICT_OR_EXPIRED",
+      "opportunity_id": null,
+      "reason": "较旧规则列12月2日终交，最新目录金额与旧规则不同；不作为新增可跟进候选。"
+    },
+    {
+      "lead_id": "R12-L011",
+      "name": "Google Gemma 4 Paper Track",
+      "source_url": "https://www.kaggle.com/competitions/gemma-4-developer-agent-paper",
+      "decision": "EXPIRED",
+      "opportunity_id": null,
+      "reason": "明确11月12日终交；历史知识入口。"
+    },
+    {
+      "lead_id": "R12-L012",
+      "name": "天池余震预测",
+      "source_url": "https://tianchi.aliyun.com/competition/entrance/532460",
+      "decision": "RESTRICTED_STAGE",
+      "opportunity_id": null,
+      "reason": "资格赛5月31日已结束；目录12月20日为全赛程节点，不表示开放新报名。"
+    },
+    {
+      "lead_id": "R12-L013",
+      "name": "JanHacks 2027",
+      "source_url": "https://janhacks-2027.devpost.com/",
+      "decision": "RULE_MISMATCH",
+      "opportunity_id": null,
+      "reason": "仅13–18岁、禁止AI。"
+    },
+    {
+      "lead_id": "R12-L014",
+      "name": "ForgeHacks December 2026",
+      "source_url": "https://forgehacks-december-2026.devpost.com/rules",
+      "decision": "RULE_REVIEW",
+      "opportunity_id": null,
+      "reason": "学生竞赛，主体不明且混合奖励需核查。"
+    },
+    {
+      "lead_id": "R12-L015",
+      "name": "SIGNATE 商业设施数据预测候选",
+      "source_url": "https://user.competition.signate.jp/ja/competition/detail/?competition=d97fc46b1b4841a090ce0d042c860e1d&tab=task&task=3f8360dfd6dc4f6685857b127a4452b3",
+      "decision": "UNRESOLVED",
+      "opportunity_id": null,
+      "reason": "索引出现商业设施及2027年1月12日日期，赛事正式名称、日期性质与金额未确认。"
+    },
+    {
+      "lead_id": "R12-L016",
+      "name": "Smart Buildings Competition",
+      "source_url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings/overview",
+      "decision": "RESTRICTED_STAGE",
+      "opportunity_id": null,
+      "reason": "1月15日为论文奖节点，是否允许新参赛主体待确认。"
+    }
+  ],
+  "source_surveys": [
+    {
+      "source_name": "Kaggle",
+      "method": "MANUAL_WEB_SEARCH",
+      "status": "RESULTS_REVIEWED",
+      "auto_collection": "NOT_RUN",
+      "checked_on": "2026-12-05",
+      "coverage": "抽样，非完整目录"
+    },
+    {
+      "source_name": "天池",
+      "method": "MANUAL_WEB_SEARCH",
+      "status": "RESULTS_REVIEWED",
+      "auto_collection": "NOT_RUN",
+      "checked_on": "2026-12-05",
+      "coverage": "抽样，非完整目录"
+    },
+    {
+      "source_name": "Devpost",
+      "method": "MANUAL_WEB_SEARCH",
+      "status": "RESULTS_REVIEWED",
+      "auto_collection": "NOT_RUN",
+      "checked_on": "2026-12-05",
+      "coverage": "抽样，非完整目录"
+    },
+    {
+      "source_name": "Zindi",
+      "method": "MANUAL_WEB_SEARCH",
+      "status": "RESULTS_REVIEWED",
+      "auto_collection": "NOT_RUN",
+      "checked_on": "2026-12-05",
+      "coverage": "抽样，非完整目录"
+    },
+    {
+      "source_name": "NASA",
+      "method": "MANUAL_WEB_SEARCH",
+      "status": "RESULTS_REVIEWED",
+      "auto_collection": "NOT_RUN",
+      "checked_on": "2026-12-05",
+      "coverage": "抽样，非完整目录"
+    },
+    {
+      "source_name": "SIGNATE",
+      "method": "MANUAL_WEB_SEARCH",
+      "status": "RESULTS_REVIEWED",
+      "auto_collection": "NOT_RUN",
+      "checked_on": "2026-12-05",
+      "coverage": "抽样，非完整目录"
+    },
+    {
+      "source_name": "FrontierOR",
+      "method": "MANUAL_WEB_SEARCH",
+      "status": "RESULTS_REVIEWED",
+      "auto_collection": "NOT_RUN",
+      "checked_on": "2026-12-05",
+      "coverage": "抽样，非完整目录"
+    },
+    {
+      "source_name": "DrivenData",
+      "method": "MANUAL_WEB_SEARCH",
+      "status": "RESULTS_REVIEWED",
+      "auto_collection": "NOT_RUN",
+      "checked_on": "2026-12-05",
+      "coverage": "抽样，非完整目录"
+    },
+    {
+      "source_name": "AtCoder",
+      "method": "MANUAL_WEB_SEARCH",
+      "status": "RESULTS_REVIEWED",
+      "auto_collection": "NOT_RUN",
+      "checked_on": "2026-12-05",
+      "coverage": "抽样，非完整目录"
+    },
+    {
+      "source_name": "AIcrowd",
+      "method": "MANUAL_WEB_SEARCH",
+      "status": "RESULTS_REVIEWED",
+      "auto_collection": "NOT_RUN",
+      "checked_on": "2026-12-05",
+      "coverage": "抽样，非完整目录"
+    },
+    {
+      "source_name": "HeroX",
+      "method": "MANUAL_WEB_SEARCH",
+      "status": "RESULTS_REVIEWED",
+      "auto_collection": "NOT_RUN",
+      "checked_on": "2026-12-05",
+      "coverage": "抽样，非完整目录"
+    }
+  ],
+  "rechecks": [
+    {
+      "opportunity_id": "O001",
+      "evidence": [
+        {
+          "url": "https://frontieror-challenge.com/docs",
+          "kind": "OFFICIAL_INDEX",
+          "summary": "报名12月27日；资格赛1月4日至31日；决赛2月8–14日。",
+          "checked_on": "2026-12-05"
+        },
+        {
+          "url": "https://frontieror-challenge.com/",
+          "kind": "OFFICIAL_INDEX",
+          "summary": "主赛道六名共享21000美元。",
+          "checked_on": "2026-12-05"
+        }
+      ],
+      "external_milestones": [
+        {
+          "date": "2026-12-27T23:59:00-05:00",
+          "type": "报名与组队",
+          "precision": "OFFSET",
+          "source_url": "https://frontieror-challenge.com/docs"
+        },
+        {
+          "date": "2027-01-04T00:00:00-05:00",
+          "type": "资格赛开始",
+          "precision": "OFFSET",
+          "source_url": "https://frontieror-challenge.com/docs"
+        },
+        {
+          "date": "2027-01-31T23:59:00-05:00",
+          "type": "资格赛结束",
+          "precision": "OFFSET",
+          "source_url": "https://frontieror-challenge.com/docs"
+        },
+        {
+          "date": "2027-02-08",
+          "type": "决赛开始",
+          "precision": "DATE_ONLY",
+          "source_url": "https://frontieror-challenge.com/faq"
+        },
+        {
+          "date": "2027-02-14",
+          "type": "决赛结束",
+          "precision": "DATE_ONLY",
+          "source_url": "https://frontieror-challenge.com/faq"
+        }
+      ],
+      "note": "报名已复核，整个赛程超过八周，另行分阶段授权。"
+    },
+    {
+      "opportunity_id": "O007",
+      "evidence": [
+        {
+          "url": "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge",
+          "kind": "OFFICIAL_INDEX",
+          "summary": "第一阶段2月14日结束；最多40支通过审查团队进入第二阶段，10000美元仅第二阶段争取。",
+          "checked_on": "2026-12-05"
+        }
+      ],
+      "external_milestones": [
+        {
+          "date": "2027-02-14",
+          "type": "第一阶段截止",
+          "precision": "DATE_ONLY",
+          "source_url": "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge"
+        }
+      ],
+      "note": "奖池属于后续晋级阶段，不是第一阶段现金奖。"
+    },
+    {
+      "opportunity_id": "O009",
+      "evidence": [
+        {
+          "url": "https://www.kaggle.com/competitions/squares-in-squares/overview",
+          "kind": "OFFICIAL_INDEX",
+          "summary": "1月17日第三月阶段奖5000美元，不是最终截止。",
+          "checked_on": "2026-12-05"
+        }
+      ],
+      "external_milestones": [
+        {
+          "date": "2027-01-17",
+          "type": "第三月阶段奖",
+          "precision": "DATE_ONLY",
+          "source_url": "https://www.kaggle.com/competitions/squares-in-squares/overview"
+        }
+      ],
+      "note": "不可重复累计总池及阶段奖。"
+    }
+  ],
+  "new_opportunities": [
+    {
+      "opportunity_id": "O016",
+      "name": "Google Quantum AI · Verifiable Quantum Circuit Compilation",
+      "domain": "量子电路与算法优化",
+      "platform": "Kaggle",
+      "priority_proposed": "快速筛查",
+      "deadline_candidate": "2027-01-13T23:59:00Z",
+      "deadline_type": "报名及合并截止（另有阶段奖）",
+      "award_amount": 150000,
+      "award_currency": "USD",
+      "award_scope": "总公布奖池：排行榜 $100,000 + 其他奖 $50,000（含已过节点）",
+      "source_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/",
+      "evidence_level": "官方赛事正文",
+      "limitations": "明确采用 Agent 与算法；评分约45分钟。须核验具体计算资源、参赛规则、公开 notebook 义务；11月20日阶段奖已过。",
+      "checked_on": "2026-12-05",
+      "eligibility": "UNKNOWN",
+      "project_id": null,
+      "team_id": null,
+      "actual_progress": null,
+      "actual_cost": null,
+      "actual_receipt": null,
+      "organizer_country": null,
+      "event_location": null,
+      "market_status": "FUTURE_ENTRY_NODE",
+      "award_kind": "CASH_POOL",
+      "strict_r12_cash_scheme": true,
+      "geography_evidence": null,
+      "external_milestones": [
+        {
+          "date": "2026-11-20T23:59:00Z",
+          "type": "阶段奖（已过）",
+          "precision": "OFFSET",
+          "source_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/"
+        },
+        {
+          "date": "2027-01-04T23:59:00Z",
+          "type": "最长领跑奖节点",
+          "precision": "OFFSET",
+          "source_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/"
+        },
+        {
+          "date": "2027-01-13T23:59:00Z",
+          "type": "报名与合并",
+          "precision": "OFFSET",
+          "source_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/"
+        },
+        {
+          "date": "2027-01-20T23:59:00Z",
+          "type": "最终提交",
+          "precision": "OFFSET",
+          "source_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/",
+          "kind": "OFFICIAL_TEXT",
+          "summary": "总奖励150000美元；报名1月13日、终交1月20日；阶段奖11月20日和1月4日。",
+          "checked_on": "2026-12-05"
+        }
+      ],
+      "source_origin": "R12",
+      "reward_scheme_id": "R12-RS-O016"
+    },
+    {
+      "opportunity_id": "O017",
+      "name": "国际工程智能大赛 · CAD2BIM",
+      "domain": "工程图纸与三维重建",
+      "platform": "天池",
+      "priority_proposed": "快速筛查",
+      "deadline_candidate": "2027-02-22",
+      "deadline_type": "入围代码包提交；初赛及报名截止待核验",
+      "award_amount": 50000,
+      "award_currency": "CNY",
+      "award_scope": "CAD2BIM 单题奖金池（税前）；CAD+ 全赛道100000元不可再计",
+      "source_url": "https://tianchi.aliyun.com/competition/entrance/532538",
+      "evidence_level": "官方规则索引及目录正文",
+      "limitations": "目录显示可报名；原始 DXF 到 IFC 的研究任务；须核实初赛完整赛程、实名、知识产权及工具规则。",
+      "checked_on": "2026-12-05",
+      "eligibility": "UNKNOWN",
+      "project_id": null,
+      "team_id": null,
+      "actual_progress": null,
+      "actual_cost": null,
+      "actual_receipt": null,
+      "organizer_country": "CN",
+      "event_location": null,
+      "market_status": "ENTRY_ADVERTISED",
+      "award_kind": "CASH_POOL",
+      "strict_r12_cash_scheme": true,
+      "geography_evidence": {
+        "country": "CN",
+        "label": "中国 · 华建集团登记地",
+        "role": "lead_organizer_address",
+        "urls": [
+          "https://tianchi.aliyun.com/competition",
+          "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12627914&stockid=600629"
+        ],
+        "note": "按主办方登记地；非举办地。"
+      },
+      "external_milestones": [
+        {
+          "date": "2027-02-22",
+          "type": "入围代码包提交",
+          "precision": "DATE_ONLY",
+          "source_url": "https://tianchi.aliyun.com/competition/entrance/532538"
+        },
+        {
+          "date": "2027-03-02",
+          "type": "复核结束",
+          "precision": "DATE_ONLY",
+          "source_url": "https://tianchi.aliyun.com/competition/entrance/532538"
+        },
+        {
+          "date": "2027-03-05",
+          "type": "结果公布",
+          "precision": "DATE_ONLY",
+          "source_url": "https://tianchi.aliyun.com/competition/entrance/532538"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://tianchi.aliyun.com/competition/entrance/532538",
+          "kind": "OFFICIAL_INDEX",
+          "summary": "单题奖池50000元；入围代码包2月22日前。",
+          "checked_on": "2026-12-05"
+        },
+        {
+          "url": "https://tianchi.aliyun.com/competition",
+          "kind": "OFFICIAL_TEXT",
+          "summary": "华建集团牵头；目录列为可报名。",
+          "checked_on": "2026-12-05"
+        },
+        {
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12627914&stockid=600629",
+          "kind": "ISSUER_DISCLOSURE_REPRINT",
+          "summary": "披露华东建筑集团注册地址上海。",
+          "checked_on": "2026-12-05"
+        }
+      ],
+      "source_origin": "R12",
+      "reward_scheme_id": "R12-RS-O017"
+    },
+    {
+      "opportunity_id": "O018",
+      "name": "Twilio Voice AI Hackathon",
+      "domain": "语音 Agent 与产品工程",
+      "platform": "Devpost",
+      "priority_proposed": "快速筛查",
+      "deadline_candidate": "2027-01-25T17:00:00-08:00",
+      "deadline_type": "报名及作品提交截止",
+      "award_amount": 30000,
+      "award_currency": "USD",
+      "award_scope": "两赛道及荣誉奖现金合计",
+      "source_url": "https://twilio.devpost.com/",
+      "evidence_level": "官方赛事及完整规则正文",
+      "limitations": "允许合格个人、团队或组织；需自然人代表、Twilio 账号、可测试作品及公开演示视频；条款含地域排除与知识产权许可。Agent 自身不是参赛主体。",
+      "checked_on": "2026-12-05",
+      "eligibility": "UNKNOWN",
+      "project_id": null,
+      "team_id": null,
+      "actual_progress": null,
+      "actual_cost": null,
+      "actual_receipt": null,
+      "organizer_country": "US",
+      "event_location": null,
+      "market_status": "FUTURE_ENTRY_NODE",
+      "award_kind": "CASH_POOL",
+      "strict_r12_cash_scheme": true,
+      "geography_evidence": {
+        "country": "US",
+        "label": "美国 · Twilio 赞助方地址",
+        "role": "sponsor_address",
+        "urls": [
+          "https://twilio.devpost.com/rules"
+        ],
+        "note": "不是举办地点，线上赛事。"
+      },
+      "external_milestones": [
+        {
+          "date": "2027-01-25T17:00:00-08:00",
+          "type": "报名与最终提交",
+          "precision": "OFFSET",
+          "source_url": "https://twilio.devpost.com/rules"
+        },
+        {
+          "date": "2027-02-19",
+          "type": "公布结果（时区冲突，日期级）",
+          "precision": "DATE_ONLY",
+          "source_url": "https://twilio.devpost.com/rules"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://twilio.devpost.com/",
+          "kind": "OFFICIAL_TEXT",
+          "summary": "公布现金总额30000美元；线上。",
+          "checked_on": "2026-12-05"
+        },
+        {
+          "url": "https://twilio.devpost.com/rules",
+          "kind": "OFFICIAL_TEXT",
+          "summary": "报名提交1月25日17:00 PT；赞助方地址美国旧金山；奖励分项。",
+          "checked_on": "2026-12-05"
+        }
+      ],
+      "source_origin": "R12",
+      "reward_scheme_id": "R12-RS-O018"
+    },
+    {
+      "opportunity_id": "O019",
+      "name": "NFL Big Data Bowl 2027",
+      "domain": "运动数据与统计分析",
+      "platform": "Kaggle",
+      "priority_proposed": "观察",
+      "deadline_candidate": "2027-01-06",
+      "deadline_type": "最终提交日期（时区待核验）",
+      "award_amount": 10000,
+      "award_currency": "USD",
+      "award_scope": "Grand Prize；不是总奖池",
+      "source_url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/overview/timeline",
+      "evidence_level": "官方赛程索引",
+      "limitations": "完整规则与报名日期待核验；比赛以数据分析和成果表达为主，不直接等同于优化基准。",
+      "checked_on": "2026-12-05",
+      "eligibility": "UNKNOWN",
+      "project_id": null,
+      "team_id": null,
+      "actual_progress": null,
+      "actual_cost": null,
+      "actual_receipt": null,
+      "organizer_country": null,
+      "event_location": null,
+      "market_status": "FUTURE_SUBMISSION_NODE",
+      "award_kind": "SINGLE_PRIZE",
+      "strict_r12_cash_scheme": false,
+      "geography_evidence": null,
+      "external_milestones": [
+        {
+          "date": "2027-01-06",
+          "type": "最终提交",
+          "precision": "DATE_ONLY",
+          "source_url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/overview/timeline"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/overview/timeline",
+          "kind": "OFFICIAL_INDEX",
+          "summary": "1月6日最终提交；Grand Prize 10000美元。",
+          "checked_on": "2026-12-05"
+        }
+      ],
+      "source_origin": "R12",
+      "reward_scheme_id": "R12-RS-O019"
+    },
+    {
+      "opportunity_id": "O020",
+      "name": "GenAI for Good · Cities Edition Phase 1",
+      "domain": "空间知识与证据问答",
+      "platform": "Zindi",
+      "priority_proposed": "待核验",
+      "deadline_candidate": "2026-12-13",
+      "deadline_type": "技术评估结束（时区待核验）",
+      "award_amount": 40000,
+      "award_currency": "USD",
+      "award_scope": "后续最高资助：原型10000+试点最高30000；本阶段无现金奖",
+      "source_url": "https://zindi.world/competitions/GenAI-for-Good-Challenge",
+      "evidence_level": "官方规则正文",
+      "limitations": "团队须2–4名合格自然人，企业/组织不可参赛；单一生成模型≤3B（量化不改变参数量），每题最多15次调用及12000生成token；额外数据受限。不能把内部 Agent 当自然人队员。",
+      "checked_on": "2026-12-05",
+      "eligibility": "UNKNOWN",
+      "project_id": null,
+      "team_id": null,
+      "actual_progress": null,
+      "actual_cost": null,
+      "actual_receipt": null,
+      "organizer_country": null,
+      "event_location": null,
+      "market_status": "RESTRICTED_FUNDING",
+      "award_kind": "CONDITIONAL_FUNDING",
+      "strict_r12_cash_scheme": false,
+      "geography_evidence": null,
+      "external_milestones": [
+        {
+          "date": "2026-12-13",
+          "type": "技术评估结束",
+          "precision": "DATE_ONLY",
+          "source_url": "https://zindi.world/competitions/GenAI-for-Good-Challenge"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://zindi.world/competitions/GenAI-for-Good-Challenge",
+          "kind": "OFFICIAL_TEXT",
+          "summary": "阶段无现金奖；后续附条件资金；地域、团队和模型限制。",
+          "checked_on": "2026-12-05"
+        }
+      ],
+      "source_origin": "R12",
+      "reward_scheme_id": "R12-RS-O020"
+    },
+    {
+      "opportunity_id": "O021",
+      "name": "Underwater Vessel Noise Challenge",
+      "domain": "声学时序与数据分析",
+      "platform": "Zindi",
+      "priority_proposed": "观察",
+      "deadline_candidate": "2026-12-13",
+      "deadline_type": "投稿及预测截止日期；精确时间冲突",
+      "award_amount": 5000,
+      "award_currency": "USD",
+      "award_scope": "分项现金合计5000美元；另有邀请权益（不计入）",
+      "source_url": "https://zindi.world/competitions/french-embassy-underwater-vessel-noise-challenge",
+      "evidence_level": "官方平台正文（讨论页含规则）",
+      "limitations": "可参加的自然人资格、研究用途及时间差异待核实。报告提交11:30 UTC，另页预测关闭23:25未标明时区，不能认定同一节点。",
+      "checked_on": "2026-12-05",
+      "eligibility": "UNKNOWN",
+      "project_id": null,
+      "team_id": null,
+      "actual_progress": null,
+      "actual_cost": null,
+      "actual_receipt": null,
+      "organizer_country": null,
+      "event_location": null,
+      "market_status": "FUTURE_SUBMISSION_NODE",
+      "award_kind": "CASH_POOL",
+      "strict_r12_cash_scheme": true,
+      "geography_evidence": null,
+      "external_milestones": [
+        {
+          "date": "2026-12-13T11:30:00Z",
+          "type": "研究报告节点",
+          "precision": "OFFSET",
+          "source_url": "https://zindi.world/competitions/french-embassy-underwater-vessel-noise-challenge/discussions/35816"
+        },
+        {
+          "date": "2026-12-13",
+          "type": "预测提交（精确时间冲突）",
+          "precision": "DATE_ONLY",
+          "source_url": "https://zindi.world/competitions/french-embassy-underwater-vessel-noise-challenge/discussions/35678"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://zindi.world/competitions/french-embassy-underwater-vessel-noise-challenge/discussions/35816",
+          "kind": "OFFICIAL_PLATFORM_TEXT",
+          "summary": "现金分项1500+1000+500+2×1000；论文与预测日期。",
+          "checked_on": "2026-12-05"
+        },
+        {
+          "url": "https://zindi.world/competitions/french-embassy-underwater-vessel-noise-challenge/discussions/35678",
+          "kind": "OFFICIAL_PLATFORM_TEXT",
+          "summary": "预测关闭及选择时间不同；时区待核验。",
+          "checked_on": "2026-12-05"
+        }
+      ],
+      "source_origin": "R12",
+      "reward_scheme_id": "R12-RS-O021"
+    },
+    {
+      "opportunity_id": "O022",
+      "name": "知乎知学堂 · 复杂表格识别与内容理解",
+      "domain": "文档智能与结构化数据",
+      "platform": "天池",
+      "priority_proposed": "快速筛查",
+      "deadline_candidate": "2026-12-31",
+      "deadline_type": "目录所列赛程结束；报名及正式提交节点待核",
+      "award_amount": 20000,
+      "award_currency": "CNY",
+      "award_scope": "目录公布奖金；细项及现金属性待确认",
+      "source_url": "https://tianchi.aliyun.com/competition/aillmList",
+      "evidence_level": "官方目录正文",
+      "limitations": "目录列为可报名；仅发现目录记录，单项规则链接及资格、模型政策待取证。输入为图像及PDF、输出结构化表格。",
+      "checked_on": "2026-12-05",
+      "eligibility": "UNKNOWN",
+      "project_id": null,
+      "team_id": null,
+      "actual_progress": null,
+      "actual_cost": null,
+      "actual_receipt": null,
+      "organizer_country": null,
+      "event_location": null,
+      "market_status": "ENTRY_ADVERTISED",
+      "award_kind": "ADVERTISED_UNRESOLVED",
+      "strict_r12_cash_scheme": false,
+      "geography_evidence": null,
+      "external_milestones": [
+        {
+          "date": "2026-12-31",
+          "type": "目录赛程结束",
+          "precision": "DATE_ONLY",
+          "source_url": "https://tianchi.aliyun.com/competition/aillmList"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://tianchi.aliyun.com/competition/aillmList",
+          "kind": "OFFICIAL_CATALOG",
+          "summary": "奖金20000元，赛程至12月31日，可报名。",
+          "checked_on": "2026-12-05"
+        }
+      ],
+      "source_origin": "R12",
+      "reward_scheme_id": "R12-RS-O022"
+    },
+    {
+      "opportunity_id": "O023",
+      "name": "NIH–NASA QuSAFE Challenge",
+      "domain": "量子技术与临床前安全研究",
+      "platform": "NASA",
+      "priority_proposed": "待核验",
+      "deadline_candidate": "2027-07-27",
+      "deadline_type": "NASA 公布提交关闭日；开赛日期冲突",
+      "award_amount": 7100000,
+      "award_currency": "USD",
+      "award_scope": "整个计划公布奖池；受资格及多阶段约束",
+      "source_url": "https://www.qusafechallenge.com/",
+      "evidence_level": "官方项目摘要与 FAQ",
+      "limitations": "仅符合条件的美国公民、永久居民或美国实体可以领取奖金；非美国成员不能分取现金。NASA称12月15日开放，项目资源页称12月31日，保留冲突；周期超8周。",
+      "checked_on": "2026-12-05",
+      "eligibility": "UNKNOWN",
+      "project_id": null,
+      "team_id": null,
+      "actual_progress": null,
+      "actual_cost": null,
+      "actual_receipt": null,
+      "organizer_country": "US",
+      "event_location": null,
+      "market_status": "RESTRICTED_LONG_HORIZON",
+      "award_kind": "RESTRICTED_POOL",
+      "strict_r12_cash_scheme": false,
+      "geography_evidence": {
+        "country": "US",
+        "label": "美国 · NIH/NASA 联邦机构",
+        "role": "organizer_country",
+        "urls": [
+          "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nih-nasa-qusafe-challenge/",
+          "https://www.qusafechallenge.com/faqs"
+        ],
+        "note": "国家级机构归属；非举办地点。"
+      },
+      "external_milestones": [
+        {
+          "date": "2026-12-15",
+          "type": "NASA所列开放日（待调和）",
+          "precision": "DATE_ONLY",
+          "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nih-nasa-qusafe-challenge/"
+        },
+        {
+          "date": "2026-12-31",
+          "type": "资源页所列阶段1开放（待调和）",
+          "precision": "DATE_ONLY",
+          "source_url": "https://www.qusafechallenge.com/resources"
+        },
+        {
+          "date": "2027-07-27",
+          "type": "NASA所列提交关闭日",
+          "precision": "DATE_ONLY",
+          "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nih-nasa-qusafe-challenge/"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.qusafechallenge.com/",
+          "kind": "OFFICIAL_INDEX",
+          "summary": "总奖池710万美元；领取奖金主体受限。",
+          "checked_on": "2026-12-05"
+        },
+        {
+          "url": "https://www.qusafechallenge.com/faqs",
+          "kind": "OFFICIAL_INDEX",
+          "summary": "非美国公民/永久居民不能取得现金奖份额。",
+          "checked_on": "2026-12-05"
+        },
+        {
+          "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nih-nasa-qusafe-challenge/",
+          "kind": "OFFICIAL_INDEX",
+          "summary": "提交关闭7月27日；开放12月15日。",
+          "checked_on": "2026-12-05"
+        },
+        {
+          "url": "https://www.qusafechallenge.com/resources",
+          "kind": "OFFICIAL_INDEX",
+          "summary": "阶段1申请开放12月31日，与NASA日期需区分或复核。",
+          "checked_on": "2026-12-05"
+        }
+      ],
+      "source_origin": "R12",
+      "reward_scheme_id": "R12-RS-O023"
+    },
+    {
+      "opportunity_id": "O024",
+      "name": "MACHINE AGE · Global AI Building Competition",
+      "domain": "Agent 应用与工程创新",
+      "platform": "Devpost",
+      "priority_proposed": "观察",
+      "deadline_candidate": "2027-03-31",
+      "deadline_type": "公布比赛区间终点；时区及报名节点待核",
+      "award_amount": null,
+      "award_currency": null,
+      "award_scope": "索引见5000美元现金项，奖项层级未明确，不录金额",
+      "source_url": "https://machineage.devpost.com/",
+      "evidence_level": "官方赛事及规则索引",
+      "limitations": "2027年1月1日至3月31日；尚未到公布开始日。长周期、参赛资格和具体交付规则待核。",
+      "checked_on": "2026-12-05",
+      "eligibility": "UNKNOWN",
+      "project_id": null,
+      "team_id": null,
+      "actual_progress": null,
+      "actual_cost": null,
+      "actual_receipt": null,
+      "organizer_country": null,
+      "event_location": null,
+      "market_status": "ANNOUNCED_FUTURE",
+      "award_kind": "UNRESOLVED",
+      "strict_r12_cash_scheme": false,
+      "geography_evidence": null,
+      "external_milestones": [
+        {
+          "date": "2027-01-01",
+          "type": "公布开始日期",
+          "precision": "DATE_ONLY",
+          "source_url": "https://machineage.devpost.com/"
+        },
+        {
+          "date": "2027-03-31",
+          "type": "公布结束日期",
+          "precision": "DATE_ONLY",
+          "source_url": "https://machineage.devpost.com/"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://machineage.devpost.com/",
+          "kind": "OFFICIAL_INDEX",
+          "summary": "公布1月1日–3月31日；存在5000美元现金项，奖项层级待核。",
+          "checked_on": "2026-12-05"
+        },
+        {
+          "url": "https://machineage.devpost.com/rules",
+          "kind": "OFFICIAL_INDEX",
+          "summary": "规则页要求身份、支付及税务信息。",
+          "checked_on": "2026-12-05"
+        }
+      ],
+      "source_origin": "R12",
+      "reward_scheme_id": "R12-RS-O024"
+    }
+  ],
+  "geo_scope": "主办/赞助机构地址与国家归属，非物理赛场。每条仅一个代表国家；其他不推断。",
+  "method": "官方规则正文优先；官方目录/索引仅支持已显示字段；保存URL、摘述及查阅日期，不冒充原始字节存档。"
+}

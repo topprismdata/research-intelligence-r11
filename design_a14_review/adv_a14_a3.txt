@@ -1,0 +1,16 @@
+CANDIDATE K
+D1: 8.5 - The 1440 home view puts the task in one glance: HOLD boundary banner ("无执行授权,不代表可参赛") above a 6-row 待核验队列, with a persistent right-hand preview showing 资格待确认, the 2026-12-22 deadline, 阻断 text and the 进入候选列表 CTA; stat chips (24/24/35/2) are compact and do not dilute the queue.
+D2: 8.3 - Columns are evenly weighted, titles wrap cleanly with no mid-word breaks, dates and 资格待确认 chips align consistently, and the 详情 view uses a uniform 2×3 block grid (参赛主体资格|官方/登记来源 / 外部截止候选|本轮复核概述 / 日期口径|外部事件节点); metadata reads as Chinese prose ("台账 核验日期 2026-12-04") with no raw field tokens.
+D3: 8.8 - Reading order is explicit and truthful: banner → per-record 资格待确认 → 核验阻断 panel ("不能认定可参赛或可执行 / 下一步核验建议(不是分流)"), with the missing-evidence item named (公告还存在不同阶段时间;资格、自动提交规则待核验); the empty state ("没有符合筛选条件的记录" + 清除筛选) and the right-panel "尚未选中候选" are clean and recoverable.
+D4: 8.6 - One coherent navy/teal system: consistent card, table, chip and callout styling across list/detail/mobile, tab bar and footer metadata ("只读核验 · 无业务状态写入"), nothing placeholder-like; the mobile segmented control shows a clear active chip.
+D5: 8.4 - Mobile cards stack title → meta → 查看证据 link → deadline/status → 下一步核验 legibly at 390 with no clipped text, filter controls fit two tidy rows, and the keyboard focus ring is unmistakably drawn around the FrontierOR Challenge link while the selected row carries a left accent bar and tint.
+K_MEAN: 8.52
+K_MIN: 8.3
+CANDIDATE M
+D1: 8.4 - The home view carries the same HOLD banner, 6-row queue and record preview with 资格待确认 / 2026-12-22 / 下一步·阻断, so the first-view task is obvious; slightly less breathing room than K, and the footer line is clipped at the viewport edge.
+D2: 7.9 - The list table itself scans well, but the detail view mixes a side-by-side first row (参赛主体资格|外部截止候选) with full-width stacked rows below, so field alignment is ragged rather than a uniform grid; the search box is disproportionately wide in the filter rows (and the 重置 button is orphaned onto its own row at 1024 and 390), and M's detail copy leaks a raw field token, "台账 checked_on 2026-12-04".
+D3: 8.2 - Evidence, blocking and missing-evidence are all present and the truthfulness boundary is stated ("不能认定可参赛或可执行", "非 LLM · 不请求外部工具", "只读核验 · 无业务状态写入"), and the empty state with 清除筛选 plus the "尚未选中候选" prompt is fine; however the ragged field order in the detail page (qualification and deadline first, source and revision later) makes the evidence→blocking→missing sequence less linear than a uniform grid.
+D4: 7.9 - Typography, colors and the HOLD/阻断 callouts are consistent, but the mixed grid layout in the detail view and the flat, state-ambiguous 候选台账/演示沙盒 segmented control on the 390 view (no visible active chip) read as unfinished details rather than a single polished system.
+D5: 8.0 - Mobile list cards are readable and reasonably compact, and the desktop focus ring around FrontierOR Challenge plus the accent-bar selected row are clearly visible; deductions come from the orphan 重置 button on its own row and the cramped mobile filter block, which cost polish versus K.
+M_MEAN: 8.08
+M_MIN: 7.9

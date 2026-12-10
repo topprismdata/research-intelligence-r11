@@ -1,0 +1,104 @@
+{
+  "method": "Chromium Playwright set_content; mixture of UI clicks and JS state probes, not production test; added file URL launch, click-driven path and route smoke tests",
+  "checks": [
+    {
+      "test": "initial page",
+      "pass": true
+    },
+    {
+      "test": "focus filter 2",
+      "pass": true
+    },
+    {
+      "test": "Agent scope 2",
+      "pass": true
+    },
+    {
+      "test": "home drill 15",
+      "pass": true
+    },
+    {
+      "test": "restore prior filter",
+      "pass": true
+    },
+    {
+      "test": "map drill exact",
+      "pass": true
+    },
+    {
+      "test": "tab memory",
+      "pass": true
+    },
+    {
+      "test": "real proposal no approval",
+      "pass": true
+    },
+    {
+      "test": "capacity overview sync",
+      "pass": true
+    },
+    {
+      "test": "capacity comparison sync",
+      "pass": true
+    },
+    {
+      "test": "demo plan receipt",
+      "pass": true
+    },
+    {
+      "test": "stale proposal blocked",
+      "pass": true
+    },
+    {
+      "test": "two projects",
+      "pass": true
+    },
+    {
+      "test": "project B context and progress",
+      "pass": true
+    },
+    {
+      "test": "demo teams",
+      "pass": true
+    },
+    {
+      "test": "real mode isolation",
+      "pass": true
+    },
+    {
+      "test": "original seed intact",
+      "pass": true
+    },
+    {
+      "test": "no page errors",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "test": "file URL launch",
+      "pass": false,
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/Research_Intelligence_R10_Prototype.html\nCall log:\n  - navigating to \"file:///mnt/data/Research_Intelligence_R10_Prototype.html\", waiting until \"load\"\n"
+    },
+    {
+      "test": "click-driven simulated approval and receipt",
+      "pass": true
+    },
+    {
+      "test": "portfolio click path",
+      "pass": true
+    },
+    {
+      "test": "real route render smoke",
+      "pass": true
+    },
+    {
+      "test": "demo route render smoke",
+      "pass": true
+    },
+    {
+      "test": "no UI page errors",
+      "pass": true
+    }
+  ],
+  "page_errors_extended": []
+}

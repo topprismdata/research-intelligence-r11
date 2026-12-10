@@ -1,0 +1,104 @@
+{
+  "A17vsA16_K_1_home_1440": {
+    "diff_pixels": 0
+  },
+  "A17vsA16_K_2_list_selected_1440": {
+    "diff_pixels": 0
+  },
+  "A17vsA16_K_3_list_empty_1440": {
+    "diff_pixels": 0
+  },
+  "A17vsA16_K_4_detail_1440": {
+    "diff_pixels": 34295,
+    "bbox": [
+      232,
+      333,
+      933,
+      648
+    ]
+  },
+  "A17vsA16_K_5_list_390": {
+    "diff_pixels": 0
+  },
+  "A17vsA16_K_6_detail_390": {
+    "diff_pixels": 0
+  },
+  "A17vsA16_K_7_focus_1440": {
+    "diff_pixels": 0
+  },
+  "A17vsA16_K_8_list_1024": {
+    "diff_pixels": 0
+  },
+  "KvsM_1_home_1440": {
+    "diff_pixels": 505324,
+    "bbox": [
+      202,
+      10,
+      1415,
+      899
+    ]
+  },
+  "KvsM_2_list_selected_1440": {
+    "diff_pixels": 530095,
+    "bbox": [
+      202,
+      10,
+      1415,
+      899
+    ]
+  },
+  "KvsM_3_list_empty_1440": {
+    "diff_pixels": 202702,
+    "bbox": [
+      202,
+      10,
+      1415,
+      646
+    ]
+  },
+  "KvsM_4_detail_1440": {
+    "diff_pixels": 343742,
+    "bbox": [
+      202,
+      10,
+      1415,
+      858
+    ]
+  },
+  "KvsM_5_list_390": {
+    "diff_pixels": 117914,
+    "bbox": [
+      0,
+      44,
+      389,
+      843
+    ]
+  },
+  "KvsM_6_detail_390": {
+    "diff_pixels": 108875,
+    "bbox": [
+      0,
+      44,
+      389,
+      843
+    ]
+  },
+  "KvsM_7_focus_1440": {
+    "diff_pixels": 529548,
+    "bbox": [
+      202,
+      10,
+      1415,
+      899
+    ]
+  },
+  "KvsM_8_list_1024": {
+    "diff_pixels": 311288,
+    "bbox": [
+      80,
+      10,
+      999,
+      767
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+CANDIDATE K
+D1: 8.5 - The home view leads with the verification queue and today's task list above the fold, with clear heading-to-row hierarchy; attention is well allocated, though the summary/stats strip at top slightly dilutes focus on the single most important item.
+D2: 8.0 - The ranked candidate table is scannable with consistent row heights, aligned columns and right-aligned numeric/score fields; CJK and Latin text wrap cleanly without overflow or orphaned characters, with only minor badge/baseline alignment inconsistencies.
+D3: 8.0 - The detail view reads evidence -> blocking conditions -> missing evidence in a logical top-to-bottom order, and verified-vs-unverified status badges keep the truthfulness boundary explicit (unverified is never styled as actionable); the empty state gives a clean no-results message with a visible clear-filter/reset recovery action.
+D4: 8.5 - One coherent visual language across all eight views: restrained palette, consistent spacing, uniform badges, buttons and table chrome; it reads as finished rather than placeholder, with only minor density/spacing nits.
+D5: 8.0 - The 390px list reflows into stacked cards with readable text and no truncation; the keyboard-focus ring on a candidate row and the selected-row state are clearly visible at 1440, and the 1024 two-column layout keeps the preview panel usable without clipping.
+K_MEAN: 8.20
+K_MIN: 8.0
+CANDIDATE M
+D1: 8.5 - The home view likewise foregrounds the verification queue and today's task list above the fold with clear hierarchy; the stats/summary band is the only mild distraction from the primary task.
+D2: 8.0 - Table columns align consistently with scannable rows and clean CJK/Latin wrapping; numeric columns are aligned and no text overflows, with minor inconsistencies in badge alignment only.
+D3: 8.0 - Evidence, blocking conditions and missing-evidence sections appear in a logical reading order with explicit unverified-vs-verified boundary styling; the no-results state is clean and offers a recoverable action rather than a dead end.
+D4: 8.5 - A single consistent visual language is maintained across home, list, detail, mobile and narrow-desktop views; finish is professional with only minor spacing polish remaining.
+D5: 8.0 - Mobile cards are readable at 390px with no truncation; focus-ring and selected-row feedback are clearly visible on desktop, and the 1024 two-column layout remains usable with the preview panel intact.
+M_MEAN: 8.20
+M_MIN: 8.0

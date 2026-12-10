@@ -1,0 +1,11 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import json,hashlib
+root=Path(__file__).resolve().parent; out=root/'GREEN';src=root/'A7.html'; results={}
+with sync_playwright() as pw:
+ b=pw.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']); c=b.new_context(viewport={'width':1440,'height':900});c.route('http**',lambda r:r.abort());p=c.new_page();p.set_default_timeout(5000)
+ try:p.goto(src.as_uri(),wait_until='load',timeout=5000);p.locator('#a-title').wait_for(timeout=3000);results['file_url']={'status':'PASS_REPORTED'}
+ except Exception as e:results['file_url']={'status':'INCONCLUSIVE','error':str(e)};p.close();p=c.new_page();p.set_content(src.read_text(),wait_until='load')
+ errors=[];p.on('pageerror',lambda e:errors.append(str(e)));p.locator('.a-topline button').click();assert p.locator('#a-count').inner_text()=='24 / 24';p.screenshot(path=str(out/'all_1440x900.png'))
+ p.locator('#a-row-O002').click();p.locator('.a-preview .a-primary').click();assert 'https://codeforces.com/blog/entry/159049' in p.locator('.a-detail-content a').first.get_attribute('href');assert '资格待确认' in p.locator('.a-detail-grid').inner_text();assert 'UTC（Z）' in p.locator('.a-detail-grid').inner_text();assert 'HOLD' in p.locator('.a-hold').inner_text();assert p.locator('.agent').is_hidden();p.get_by_role('button',name='询问当前记录').click();assert 'O002' in p.locator('#ctx').inner_text();p.get_by_role('button',name='查看资格与阻断').click();assert 'UNKNOWN' in p.locator('#a-agent-answer').inner_text();assert '非 LLM' in p.locator('#ctx').inner_text();p.screenshot(path=str(out/'agent_1440x900.png'));p.keyboard.press('Escape');p.locator('#demo').click();assert 'DEMO' in p.locator('#body').inner_text();p.locator('#real').click();assert p.locator('#a-title').inner_text()=='今日经营';assert '24' in p.locator('.a-summary').inner_text();results['checks']={'status':'PASS_REPORTED','observed':['24 records','O002 source href','qualification unknown','UTC Z','HOLD','Agent default closed','O002 local rule query UNKNOWN / non-LLM','demo notice then candidate overview'],'page_errors':errors};c.close();b.close()
+(out/'supplement.json').write_text(json.dumps(results,ensure_ascii=False,indent=2));print(json.dumps(results,ensure_ascii=False))

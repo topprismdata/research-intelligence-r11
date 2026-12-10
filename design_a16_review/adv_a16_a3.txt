@@ -1,0 +1,16 @@
+CANDIDATE K
+D1: 8.6 - The home view leads with 今日经营 title, a single HOLD truthfulness banner, then the 待核验队列 table as the dominant block, with the tracked candidate's preview in the right rail; the four-number stat strip (24/24/35/2) adds mild decoration but the queue stays the primary focus.
+D2: 8.5 - Four clean columns (候选机会/外部截止候选/资格·来源/下一步核验) with a consistent header rule and aligned baselines; CJK/Latin mixed strings wrap cleanly in every row and the date column stays vertically consistent, though a few 下一步核验 cells truncate with an ellipsis.
+D3: 9.0 - Reading order is explicit: HOLD banner → 关键证据与资格 grid (资格/来源/截止/日期口径/复核/事件节点) → 核验阻断 panel with 不能认定可参赛或可执行, and the footer states 资格待确认不表示符合资格；不公开外部执行权限 — the unverified≠eligible boundary is stated in plain language; the empty state (候选台账 0/24, 没有符合筛选条件的记录, 清除筛选 button, plus 尚未选中候选 on the right) is clean and recoverable.
+D4: 8.8 - One coherent visual language: consistent navy/amber accent, unified card, rule and label styles across home, list, empty, detail and mobile, with a coherent eyebrow numbering (RESEARCH INTELLIGENCE / 01–03); the only rough edge is unused whitespace at the bottom of the detail page's left evidence column.
+D5: 8.7 - Mobile 390 cards reflow the four columns into a readable two-column block with 查看证据 → kept in-flow, and the keyboard-focus screenshot shows an unambiguous blue focus ring around the focused FrontierOR link distinct from the selected-row tint; at 1024 the filter row and 重置 stay on one line with no orphaned control.
+K_MEAN: 8.72
+K_MIN: 8.6
+CANDIDATE M
+D1: 8.4 - The home view mirrors K's hierarchy — HOLD banner, 待核验队列, right preview of 跟踪重点 — and the queue dominates, but the stat strip and the compact header search add slightly more chrome than needed above the fold.
+D2: 8.3 - Columns and headers are equally scannable and CJK/Latin wrapping is clean, but the filter bar is unbalanced (very wide 搜索候选 field against narrow selects), the 重置 control orphans onto its own line at 1024, and the last table row is clipped mid-height at the 1440 fold.
+D3: 8.5 - The evidence→blocking→missing order is clear and the HOLD panel plus 不能认定可参赛或可执行 callout communicate the boundary well, and the empty state with 清除筛选 is clean; however user-facing copy leaks internal identifiers ("未在 R12 重新查证", "资格 UNKNOWN 不表示符合资格") instead of the plain-language status label used elsewhere, blurring the boundary's consistency.
+D4: 8.2 - Visually the same finished system with consistent cards, rules and accent colors, but the detail page is denser than K's only because its evidence fields are stacked single-column, and the untranslated raw tokens R12/UNKNOWN in user-facing strings read as unfinished copy next to the otherwise polished "R12 / 设计原型" prototype stamp.
+D5: 8.2 - Focus evidence is good (a crisp blue ring around the focused FrontierOR link, separate from the selected-row tint), but on 390 the three selects (拟议优先级/领域/排序) are squeezed into one row and the first mobile card drops the 下一步核验 line that its sibling cards show, making the narrow-screen hierarchy inconsistent.
+M_MEAN: 8.32
+M_MIN: 8.2

@@ -1,0 +1,108 @@
+{
+  "scope": "R12 targeted static and Chromium checks; set_content; not production or full R11 regression",
+  "checks": [
+    {
+      "test": "原始15条逐字段不变",
+      "result": "PASS"
+    },
+    {
+      "test": "原有来源及指标不变",
+      "result": "PASS"
+    },
+    {
+      "test": "演示数据原样保留",
+      "result": "PASS"
+    },
+    {
+      "test": "新候选唯一ID、共24条",
+      "result": "PASS"
+    },
+    {
+      "test": "资格全未知、无伪造项目/成本",
+      "result": "PASS"
+    },
+    {
+      "test": "16条线索9纳入7保留",
+      "result": "PASS"
+    },
+    {
+      "test": "现金池唯一方案及原币合计",
+      "result": "PASS"
+    },
+    {
+      "test": "所有新增都有证据和节点",
+      "result": "PASS"
+    },
+    {
+      "test": "地域证据覆盖3条，其余未知",
+      "result": "PASS"
+    },
+    {
+      "test": "独立JSON与内嵌数据一致",
+      "result": "PASS"
+    },
+    {
+      "test": "首页统计动态24",
+      "result": "PASS"
+    },
+    {
+      "test": "全量列表24",
+      "result": "PASS"
+    },
+    {
+      "test": "重点筛选保留2项",
+      "result": "PASS"
+    },
+    {
+      "test": "地图美国下钻消除旧筛选",
+      "result": "PASS"
+    },
+    {
+      "test": "地域现金图层仅2条",
+      "result": "PASS"
+    },
+    {
+      "test": "现金组成下钻恰好四项",
+      "result": "PASS"
+    },
+    {
+      "test": "量子赛三未来节点、排除旧节点",
+      "result": "PASS"
+    },
+    {
+      "test": "情报动态显示未纳入线索",
+      "result": "PASS"
+    },
+    {
+      "test": "详情显示完整节点及证据",
+      "result": "PASS"
+    },
+    {
+      "test": "未知地域下钻21项",
+      "result": "PASS"
+    },
+    {
+      "test": "Agent数据缺口跟随新计数",
+      "result": "PASS"
+    },
+    {
+      "test": "演示首页仍隔离",
+      "result": "PASS"
+    },
+    {
+      "test": "演示模式地图不读真实记录",
+      "result": "PASS"
+    },
+    {
+      "test": "13个工作视图渲染冒烟",
+      "result": "PASS"
+    },
+    {
+      "test": "浏览器未观察运行异常",
+      "result": "PASS"
+    }
+  ],
+  "pass": 25,
+  "fail": 0,
+  "page_errors": []
+}

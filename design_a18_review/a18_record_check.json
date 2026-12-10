@@ -1,0 +1,18 @@
+{
+ "errors": [],
+ "notes": [
+  "A16 sha 894e4e6e6fc2a131 / A18 sha 9357eb42981a6e0e",
+  "three-phase counts match a18_check.json",
+  "C1/C2/C3 pixel-identity numbers match a18_identity.json",
+  "per-view diff numbers match a18_packet_diffs.json",
+  "ledger totals match a18_ledger_check.json",
+  "seat scores in both records == the archived seat files",
+  "the ledger prose per-seat counts == the ledger check",
+  "mutation-test result matches a18_ledger_mutation.json",
+  "bucket counts == their member lists",
+  "band/slack/colour numbers match a18_geometry.json + a18_detail_contrast.json",
+  "the geometry table in Review.md == the artifacts",
+  "the package carries the packet, the raw per-phase results and the parent/reference"
+ ],
+ "ok": true
+}

@@ -1,0 +1,16 @@
+CANDIDATE K
+D1: 8.5 - The home view puts a compact stat strip (24/24/35/2), the Track B · HOLD boundary banner, and the verification queue with a live record preview directly in the first viewport; attention flows to the ranked queue rather than to decoration, and the 1440 detail view fits evidence + blocking without scrolling.
+D2: 8.5 - Column structure (候选机会/外部截止候选/资格·来源/下一步核验) is consistent across list, preview and detail, with CJK/Latin mixing handled cleanly and labeled sub-blocks (日期口径, 官方/登记来源, 外部事件节点); only blemish is the ragged inline 查看证据 links inside the first column and ellipsis truncation in 下一步核验.
+D3: 8.8 - Evidence (关键证据与资格) sits left, blocking (核验阻断 · HOLD) right with an explicit 不能认定可参赛或可执行 callout, and the footer states 资格待确认不表示符合资格；the empty state is clean and recoverable (没有符合筛选条件的记录 + 清除筛选 button, with 尚未选中候选 in the side panel).
+D4: 8.7 - One coherent language: consistent card borders, HOLD banner, tab underline on the active tab, and a tidy page footer; no clipped or half-rendered rows anywhere in the packet, so it reads as a finished internal product.
+D5: 8.6 - The 390 list degrades into labeled cards (外部截止候选 / 资格·来源 / 下一步核验) with no horizontal scroll, the 390 detail leads with 当前阻断, and the keyboard focus ring on FrontierOR Challenge is a crisp blue outline distinct from the selected-row accent bar and tint.
+K_MEAN: 8.62
+K_MIN: 8.5
+CANDIDATE M
+D1: 8.3 - Same overall structure and hold-boundary emphasis, but the 1440 detail page stacks every fact in a single vertical column so the evidence card runs past the fold, and the mobile card drops the 下一步核验 label, making "what to verify next" less scannable on first view.
+D2: 8.0 - The 1440 table aligns the 查看证据 links consistently at the right of each first cell, but the Chinese footer leaks a raw enum token (资格 UNKNOWN 不表示符合资格), and the 重置 control is orphaned onto its own line both at 1024 and at 390; a mid-row clip of the next record appears at the viewport fold.
+D3: 8.2 - The evidence → blocking → next-check ordering and the HOLD callout are present and clearly labelled, but the truthfulness sentence renders an untranslated English status value, and the empty state uses a tinted block without K's bounded card, making the "clear filters" recovery step slightly less crisp.
+D4: 7.7 - Visually coherent in palette and components, but the active tab (今日经营 / 机会列表) carries no underline or active indicator on any view, the filter row breaks inconsistently between viewports, and list views end with a partially rendered row — several small finish gaps.
+D5: 8.1 - The 390 list and detail are legible with no horizontal scrolling and the focus ring on FrontierOR Challenge is clearly visible, but the orphaned 重置 row adds scroll and the card rows omit the 下一步核验 label present elsewhere, slightly weakening narrow-screen orientation.
+M_MEAN: 8.06
+M_MIN: 7.7

@@ -1,0 +1,1505 @@
+[
+  {
+    "variant": "A1",
+    "entry": "set_content",
+    "file_attempt_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/ROI_R12_Design_A_Prototype.html\nCall log:\n  - navigating to \"file:///mnt/data/ROI_R12_Design_A_Prototype.html\", waiting until \"load\"\n",
+    "home": [
+      {
+        "selector": "#a-title",
+        "text": "今日经营",
+        "fg": "rgb(37, 55, 70)",
+        "bg": "rgb(243, 245, 247)",
+        "ratio": 11.213370684948297,
+        "font": "28px",
+        "weight": "650",
+        "rect": {
+          "x": 216,
+          "y": 147.046875,
+          "w": 405.9375,
+          "h": 35
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-hold",
+        "text": "Track B · HOLD　仅查看候选与历史证据；尚无执行授权，不代表可参赛。正式实施交接 HOLD。",
+        "fg": "rgb(120, 80, 24)",
+        "bg": "rgb(251, 246, 237)",
+        "ratio": 6.591846013339928,
+        "font": "12px",
+        "weight": "400",
+        "rect": {
+          "x": 216,
+          "y": 286.625,
+          "w": 1198,
+          "h": 40.59375
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-hold b",
+        "text": "Track B · HOLD",
+        "fg": "rgb(120, 80, 24)",
+        "bg": "rgb(251, 246, 237)",
+        "ratio": 6.591846013339928,
+        "font": "12px",
+        "weight": "700",
+        "rect": {
+          "x": 255,
+          "y": 297.625,
+          "w": 94.609375,
+          "h": 17
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-table .a-name",
+        "text": "Dis-Chem Product Data Enrichment Challenge",
+        "fg": "rgb(35, 91, 124)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.345363362655739,
+        "font": "13px",
+        "weight": "650",
+        "rect": {
+          "x": 229,
+          "y": 466.203125,
+          "w": 286.359375,
+          "h": 37.6875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-table .a-status",
+        "text": "资格待确认",
+        "fg": "rgb(128, 87, 28)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.36771762448209,
+        "font": "12px",
+        "weight": "600",
+        "rect": {
+          "x": 734.078125,
+          "y": 468.40625,
+          "w": 72.015625,
+          "h": 18.59375
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-table .a-sub",
+        "text": "O008 · Zindi · 快速筛查",
+        "fg": "rgb(82, 103, 119)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.890192191475954,
+        "font": "12px",
+        "weight": "400",
+        "rect": {
+          "x": 229,
+          "y": 508.1875,
+          "w": 286.359375,
+          "h": 17.9375
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-table .a-date",
+        "text": "2026-12-13",
+        "fg": "rgb(37, 55, 70)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 12.25506237511562,
+        "font": "13px",
+        "weight": "650",
+        "rect": {
+          "x": 535.359375,
+          "y": 466.203125,
+          "w": 178.71875,
+          "h": 20.140625
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-row-next",
+        "text": "外部API规则有澄清，待核验",
+        "fg": "rgb(82, 103, 119)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.890192191475954,
+        "font": "12px",
+        "weight": "400",
+        "rect": {
+          "x": 891.390625,
+          "y": 466.203125,
+          "w": 141.609375,
+          "h": 37.1875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-preview h2",
+        "text": "Huawei ICPC Online Challenge 2",
+        "fg": "rgb(37, 55, 70)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 12.25506237511562,
+        "font": "19px",
+        "weight": "650",
+        "rect": {
+          "x": 1083,
+          "y": 383.265625,
+          "w": 312,
+          "h": 26.59375
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-preview .a-primary",
+        "text": "进入候选列表　→",
+        "fg": "rgb(255, 255, 255)",
+        "bg": "rgb(40, 101, 138)",
+        "ratio": 6.327796073913538,
+        "font": "13px",
+        "weight": "600",
+        "rect": {
+          "x": 1083,
+          "y": 717.625,
+          "w": 312,
+          "h": 40.140625
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-foot",
+        "text": "日期冲突与未知时区需核验，不计算精确倒计时。",
+        "fg": "rgb(82, 103, 119)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.890192191475954,
+        "font": "12px",
+        "weight": "400",
+        "rect": {
+          "x": 217,
+          "y": 925.390625,
+          "w": 828,
+          "h": 41.59375
+        },
+        "visible": false
+      }
+    ],
+    "detail": [
+      {
+        "selector": "#a-title",
+        "text": "Huawei ICPC Online Challenge 2",
+        "fg": "rgb(37, 55, 70)",
+        "bg": "rgb(243, 245, 247)",
+        "ratio": 11.213370684948297,
+        "font": "28px",
+        "weight": "650",
+        "rect": {
+          "x": 216,
+          "y": 200.1875,
+          "w": 418.109375,
+          "h": 35
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-status",
+        "text": "资格待确认",
+        "fg": "rgb(128, 87, 28)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.36771762448209,
+        "font": "12px",
+        "weight": "600",
+        "rect": {
+          "x": 237,
+          "y": 440.515625,
+          "w": 72.015625,
+          "h": 18.59375
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-date",
+        "text": "2026-12-22",
+        "fg": "rgb(37, 55, 70)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 12.25506237511562,
+        "font": "18px",
+        "weight": "650",
+        "rect": {
+          "x": 586.03125,
+          "y": 437.3125,
+          "w": 333.046875,
+          "h": 27.890625
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content a",
+        "text": "https://codeforces.com/blog/entry/159049 ↗",
+        "fg": "rgb(40, 101, 138)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.327796073913538,
+        "font": "14px",
+        "weight": "400",
+        "rect": {
+          "x": 237,
+          "y": 662.25,
+          "w": 295.28125,
+          "h": 20
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-callout b",
+        "text": "当前阻断",
+        "fg": "rgb(120, 80, 24)",
+        "bg": "rgb(251, 246, 237)",
+        "ratio": 6.591846013339928,
+        "font": "13px",
+        "weight": "700",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-callout p",
+        "text": "公告还存在不同阶段时间；资格、自动提交规则待核验",
+        "fg": "rgb(120, 80, 24)",
+        "bg": "rgb(251, 246, 237)",
+        "ratio": 6.591846013339928,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content dd",
+        "text": "资格待确认\n未取得指定主体的资格裁决",
+        "fg": "rgb(37, 55, 70)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 12.25506237511562,
+        "font": "14px",
+        "weight": "400",
+        "rect": {
+          "x": 237,
+          "y": 437.3125,
+          "w": 333.03125,
+          "h": 43.1875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-sub",
+        "text": "未取得指定主体的资格裁决",
+        "fg": "rgb(82, 103, 119)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 5.890192191475954,
+        "font": "12px",
+        "weight": "400",
+        "rect": {
+          "x": 237,
+          "y": 463.109375,
+          "w": 333.03125,
+          "h": 17.390625
+        },
+        "visible": true
+      }
+    ],
+    "mobile": [
+      {
+        "selector": "nav",
+        "text": "◈",
+        "fg": "rgb(211, 224, 233)",
+        "bg": "rgb(19, 45, 59)",
+        "ratio": 10.645687163699106,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 50
+        },
+        "visible": true
+      },
+      {
+        "selector": ".top",
+        "text": "候选台账\n演示沙盒\n✦ Agent",
+        "fg": "rgb(37, 55, 70)",
+        "bg": "rgb(253, 254, 254)",
+        "ratio": 12.129246749105878,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 0,
+          "y": 50,
+          "w": 390,
+          "h": 49.59375
+        },
+        "visible": true
+      },
+      {
+        "selector": ".tabs",
+        "text": "机会列表\nHuawei ICPC Online Challeng\n×",
+        "fg": "rgb(37, 55, 70)",
+        "bg": "rgb(231, 237, 242)",
+        "ratio": 10.38390140223955,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 0,
+          "y": 99.59375,
+          "w": 390,
+          "h": 31
+        },
+        "visible": true
+      },
+      {
+        "selector": "#a-title",
+        "text": "Huawei ICPC Online Challenge 2",
+        "fg": "rgb(37, 55, 70)",
+        "bg": "rgb(243, 245, 247)",
+        "ratio": 11.213370684948297,
+        "font": "23px",
+        "weight": "650",
+        "rect": {
+          "x": 12,
+          "y": 220.78125,
+          "w": 339.6875,
+          "h": 28.75
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-hold",
+        "text": "Track B · HOLD　仅查看候选与历史证据；尚无执行授权，不代表可参赛。正式实施交接 HOLD。",
+        "fg": "rgb(120, 80, 24)",
+        "bg": "rgb(251, 246, 237)",
+        "ratio": 6.591846013339928,
+        "font": "12px",
+        "weight": "400",
+        "rect": {
+          "x": 12,
+          "y": 334.8125,
+          "w": 366,
+          "h": 57.1875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-mobile-detail",
+        "text": "当前阻断\n\n公告还存在不同阶段时间；资格、自动提交规则待核验",
+        "fg": "rgb(120, 80, 24)",
+        "bg": "rgb(251, 246, 237)",
+        "ratio": 6.591846013339928,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 26,
+          "y": 678.84375,
+          "w": 338,
+          "h": 89.421875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-status",
+        "text": "资格待确认",
+        "fg": "rgb(128, 87, 28)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.36771762448209,
+        "font": "12px",
+        "weight": "600",
+        "rect": {
+          "x": 26,
+          "y": 498.59375,
+          "w": 72.015625,
+          "h": 18.59375
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-date",
+        "text": "2026-12-22",
+        "fg": "rgb(37, 55, 70)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 12.25506237511562,
+        "font": "18px",
+        "weight": "650",
+        "rect": {
+          "x": 26,
+          "y": 586.171875,
+          "w": 338,
+          "h": 27.890625
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content a",
+        "text": "https://codeforces.com/blog/entry/159049 ↗",
+        "fg": "rgb(40, 101, 138)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.327796073913538,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 26,
+          "y": 903.984375,
+          "w": 274.1875,
+          "h": 19
+        },
+        "visible": false
+      }
+    ],
+    "home_row_heights": [
+      78.921875,
+      77.921875,
+      77.921875,
+      78.578125,
+      77.921875,
+      77.421875
+    ],
+    "all_row_heights": [
+      101.515625,
+      83.671875,
+      83.671875,
+      83.671875,
+      83.671875,
+      83.671875,
+      83.671875,
+      83.671875,
+      83.671875,
+      83.671875,
+      83.671875,
+      83.671875,
+      101.515625,
+      83.671875,
+      83.671875,
+      83.671875,
+      83.671875,
+      83.671875,
+      83.671875,
+      101.515625,
+      101.515625,
+      83.671875,
+      101.515625,
+      83.171875
+    ],
+    "focus": {
+      "id": "a-row-O002",
+      "outline": "rgb(40, 101, 138) solid 2px",
+      "focusVisible": true
+    },
+    "agent_default_closed": true,
+    "errors": [],
+    "time": "2026-12-05T04:06:43.984896+00:00"
+  },
+  {
+    "variant": "A3",
+    "entry": "set_content",
+    "file_attempt_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/roi_a4_review/A3_baseline.html\nCall log:\n  - navigating to \"file:///mnt/data/roi_a4_review/A3_baseline.html\", waiting until \"load\"\n",
+    "home": [
+      {
+        "selector": "#a-title",
+        "text": "今日经营",
+        "fg": "rgb(23, 46, 62)",
+        "bg": "rgb(243, 245, 247)",
+        "ratio": 12.837460711016982,
+        "font": "29px",
+        "weight": "720",
+        "rect": {
+          "x": 216,
+          "y": 143.9375,
+          "w": 405.9375,
+          "h": 35.953125
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-hold",
+        "text": "Track B · HOLD　仅查看候选与历史证据；尚无执行授权，不代表可参赛。正式实施交接 HOLD。",
+        "fg": "rgb(105, 69, 15)",
+        "bg": "rgb(252, 246, 234)",
+        "ratio": 7.9345669733519175,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 216,
+          "y": 260.28125,
+          "w": 1198,
+          "h": 37.5
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-hold b",
+        "text": "Track B · HOLD",
+        "fg": "rgb(105, 69, 15)",
+        "bg": "rgb(252, 246, 234)",
+        "ratio": 7.9345669733519175,
+        "font": "13px",
+        "weight": "800",
+        "rect": {
+          "x": 256,
+          "y": 269.28125,
+          "w": 106,
+          "h": 19
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-table .a-name",
+        "text": "Dis-Chem Product Data Enrichment Challenge",
+        "fg": "rgb(21, 76, 107)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 9.218734995920178,
+        "font": "14px",
+        "weight": "700",
+        "rect": {
+          "x": 226,
+          "y": 414.359375,
+          "w": 276.125,
+          "h": 36.375
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-table .a-status",
+        "text": "资格待确认",
+        "fg": "rgb(117, 75, 21)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.571275566689424,
+        "font": "13px",
+        "weight": "700",
+        "rect": {
+          "x": 683.515625,
+          "y": 417.59375,
+          "w": 76.015625,
+          "h": 17.546875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-table .a-sub",
+        "text": "O008 · Zindi · 快速筛查",
+        "fg": "rgb(80, 99, 113)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.242045769938027,
+        "font": "12px",
+        "weight": "400",
+        "rect": {
+          "x": 226,
+          "y": 453.734375,
+          "w": 276.125,
+          "h": 15.59375
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-table .a-date",
+        "text": "2026-12-13",
+        "fg": "rgb(32, 55, 70)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 12.379667738872202,
+        "font": "14px",
+        "weight": "700",
+        "rect": {
+          "x": 520.125,
+          "y": 414.359375,
+          "w": 145.390625,
+          "h": 18.46875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-row-next",
+        "text": "外部API规则有澄清，待核验",
+        "fg": "rgb(52, 75, 91)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 9.116522689851205,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 830.5625,
+          "y": 414.359375,
+          "w": 192.4375,
+          "h": 17.40625
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-preview h2",
+        "text": "Huawei ICPC Online Challenge 2",
+        "fg": "rgb(23, 46, 62)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 14.030025954888393,
+        "font": "21px",
+        "weight": "700",
+        "rect": {
+          "x": 1065,
+          "y": 349.171875,
+          "w": 333,
+          "h": 26.25
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-preview .a-primary",
+        "text": "进入候选列表　→",
+        "fg": "rgb(255, 255, 255)",
+        "bg": "rgb(40, 101, 138)",
+        "ratio": 6.327796073913538,
+        "font": "14px",
+        "weight": "600",
+        "rect": {
+          "x": 1065,
+          "y": 670.125,
+          "w": 333,
+          "h": 36.296875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-foot",
+        "text": "日期冲突与未知时区需核验，不计算精确倒计时。",
+        "fg": "rgb(82, 101, 117)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.039497126178129,
+        "font": "12px",
+        "weight": "400",
+        "rect": {
+          "x": 216,
+          "y": 819.234375,
+          "w": 817,
+          "h": 33.1875
+        },
+        "visible": true
+      }
+    ],
+    "detail": [
+      {
+        "selector": "#a-title",
+        "text": "Huawei ICPC Online Challenge 2",
+        "fg": "rgb(23, 46, 62)",
+        "bg": "rgb(243, 245, 247)",
+        "ratio": 12.837460711016982,
+        "font": "29px",
+        "weight": "720",
+        "rect": {
+          "x": 216,
+          "y": 186.234375,
+          "w": 442.78125,
+          "h": 35.953125
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-status",
+        "text": "资格待确认",
+        "fg": "rgb(117, 75, 21)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.571275566689424,
+        "font": "13px",
+        "weight": "700",
+        "rect": {
+          "x": 234,
+          "y": 404.3125,
+          "w": 76.015625,
+          "h": 17.546875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-date",
+        "text": "2026-12-22",
+        "fg": "rgb(37, 55, 70)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 12.25506237511562,
+        "font": "22px",
+        "weight": "700",
+        "rect": {
+          "x": 586.03125,
+          "y": 401.078125,
+          "w": 336.046875,
+          "h": 28.59375
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content a",
+        "text": "https://codeforces.com/blog/entry/159049 ↗",
+        "fg": "rgb(40, 101, 138)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.327796073913538,
+        "font": "14px",
+        "weight": "400",
+        "rect": {
+          "x": 234,
+          "y": 587.8125,
+          "w": 295.28125,
+          "h": 20
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-callout b",
+        "text": "当前阻断",
+        "fg": "rgb(112, 71, 16)",
+        "bg": "rgb(251, 246, 237)",
+        "ratio": 7.5092736619773035,
+        "font": "15px",
+        "weight": "750",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-callout p",
+        "text": "公告还存在不同阶段时间；资格、自动提交规则待核验",
+        "fg": "rgb(112, 71, 16)",
+        "bg": "rgb(251, 246, 237)",
+        "ratio": 7.5092736619773035,
+        "font": "14px",
+        "weight": "400",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content dd",
+        "text": "资格待确认\n未取得指定主体的资格裁决",
+        "fg": "rgb(37, 55, 70)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 12.25506237511562,
+        "font": "14px",
+        "weight": "400",
+        "rect": {
+          "x": 234,
+          "y": 401.078125,
+          "w": 336.03125,
+          "h": 42.171875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-sub",
+        "text": "未取得指定主体的资格裁决",
+        "fg": "rgb(82, 101, 117)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.039497126178129,
+        "font": "12px",
+        "weight": "400",
+        "rect": {
+          "x": 234,
+          "y": 425.859375,
+          "w": 336.03125,
+          "h": 17.390625
+        },
+        "visible": true
+      }
+    ],
+    "mobile": [
+      {
+        "selector": "nav",
+        "text": "◈",
+        "fg": "rgb(211, 224, 233)",
+        "bg": "rgb(19, 45, 59)",
+        "ratio": 10.645687163699106,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 50
+        },
+        "visible": true
+      },
+      {
+        "selector": ".top",
+        "text": "候选台账\n演示沙盒\n✦ Agent",
+        "fg": "rgb(37, 55, 70)",
+        "bg": "rgb(253, 254, 254)",
+        "ratio": 12.129246749105878,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 0,
+          "y": 50,
+          "w": 390,
+          "h": 49.59375
+        },
+        "visible": true
+      },
+      {
+        "selector": ".tabs",
+        "text": "机会列表\nHuawei ICPC Online Challeng\n×",
+        "fg": "rgb(37, 55, 70)",
+        "bg": "rgb(231, 237, 242)",
+        "ratio": 10.38390140223955,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 0,
+          "y": 99.59375,
+          "w": 390,
+          "h": 31
+        },
+        "visible": true
+      },
+      {
+        "selector": "#a-title",
+        "text": "Huawei ICPC Online Challenge 2",
+        "fg": "rgb(23, 46, 62)",
+        "bg": "rgb(243, 245, 247)",
+        "ratio": 12.837460711016982,
+        "font": "22px",
+        "weight": "720",
+        "rect": {
+          "x": 12,
+          "y": 200.53125,
+          "w": 333.015625,
+          "h": 26.390625
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-hold",
+        "text": "Track B · HOLD　仅查看候选与历史证据；尚无执行授权，不代表可参赛。正式实施交接 HOLD。",
+        "fg": "rgb(105, 69, 15)",
+        "bg": "rgb(252, 246, 234)",
+        "ratio": 7.9345669733519175,
+        "font": "12px",
+        "weight": "400",
+        "rect": {
+          "x": 12,
+          "y": 303.609375,
+          "w": 366,
+          "h": 52
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-mobile-detail",
+        "text": "当前阻断\n\n公告还存在不同阶段时间；资格、自动提交规则待核验",
+        "fg": "rgb(112, 71, 16)",
+        "bg": "rgb(251, 246, 237)",
+        "ratio": 7.5092736619773035,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 24,
+          "y": 419.609375,
+          "w": 342,
+          "h": 58.78125
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-status",
+        "text": "资格待确认",
+        "fg": "rgb(117, 75, 21)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.571275566689424,
+        "font": "13px",
+        "weight": "700",
+        "rect": {
+          "x": 24,
+          "y": 514.171875,
+          "w": 76.015625,
+          "h": 17.546875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-date",
+        "text": "2026-12-22",
+        "fg": "rgb(37, 55, 70)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 12.25506237511562,
+        "font": "19px",
+        "weight": "700",
+        "rect": {
+          "x": 201,
+          "y": 510.9375,
+          "w": 165,
+          "h": 24.6875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content a",
+        "text": "https://codeforces.com/blog/entry/159049 ↗",
+        "fg": "rgb(40, 101, 138)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.327796073913538,
+        "font": "14px",
+        "weight": "400",
+        "rect": {
+          "x": 24,
+          "y": 679.078125,
+          "w": 295.28125,
+          "h": 20
+        },
+        "visible": true
+      }
+    ],
+    "home_row_heights": [
+      69.96875,
+      69.96875,
+      67.65625,
+      69.96875,
+      67.65625,
+      67.15625
+    ],
+    "all_row_heights": [
+      89.796875,
+      71.609375,
+      71.609375,
+      71.609375,
+      71.609375,
+      71.609375,
+      71.609375,
+      71.609375,
+      71.609375,
+      71.609375,
+      71.609375,
+      71.609375,
+      89.796875,
+      71.609375,
+      71.609375,
+      71.609375,
+      71.609375,
+      71.609375,
+      71.609375,
+      89.796875,
+      89.796875,
+      71.609375,
+      89.796875,
+      71.109375
+    ],
+    "focus": {
+      "id": "a-row-O002",
+      "outline": "rgb(33, 90, 125) solid 2px",
+      "focusVisible": true
+    },
+    "agent_default_closed": true,
+    "errors": [],
+    "time": "2026-12-05T04:06:45.342267+00:00"
+  },
+  {
+    "variant": "A6",
+    "entry": "set_content",
+    "file_attempt_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/roi_a4_review/A6.html\nCall log:\n  - navigating to \"file:///mnt/data/roi_a4_review/A6.html\", waiting until \"load\"\n",
+    "home": [
+      {
+        "selector": "#a-title",
+        "text": "今日经营",
+        "fg": "rgb(21, 46, 62)",
+        "bg": "rgb(245, 247, 248)",
+        "ratio": 13.095889782591001,
+        "font": "29px",
+        "weight": "700",
+        "rect": {
+          "x": 216,
+          "y": 141.265625,
+          "w": 405.9375,
+          "h": 36.25
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-hold",
+        "text": "Track B · HOLD　仅查看候选与历史证据；尚无执行授权，不代表可参赛。正式实施交接 HOLD。",
+        "fg": "rgb(102, 64, 15)",
+        "bg": "rgb(250, 244, 232)",
+        "ratio": 8.316071680440054,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 216,
+          "y": 248.59375,
+          "w": 1198,
+          "h": 36.84375
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-hold b",
+        "text": "Track B · HOLD",
+        "fg": "rgb(102, 64, 15)",
+        "bg": "rgb(250, 244, 232)",
+        "ratio": 8.316071680440054,
+        "font": "13px",
+        "weight": "750",
+        "rect": {
+          "x": 256,
+          "y": 256.59375,
+          "w": 106,
+          "h": 19
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-table .a-name",
+        "text": "Dis-Chem Product Data Enrichment Challenge",
+        "fg": "rgb(24, 76, 105)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 9.224286839196605,
+        "font": "14px",
+        "weight": "700",
+        "rect": {
+          "x": 234,
+          "y": 403.71875,
+          "w": 260.296875,
+          "h": 37.78125
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-table .a-status",
+        "text": "资格待确认",
+        "fg": "rgb(117, 73, 19)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.72398897636831,
+        "font": "13px",
+        "weight": "700",
+        "rect": {
+          "x": 686.0625,
+          "y": 406.625,
+          "w": 76.015625,
+          "h": 18.1875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-table .a-sub",
+        "text": "O008 · Zindi · 快速筛查",
+        "fg": "rgb(75, 96, 111)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.558689802232266,
+        "font": "12px",
+        "weight": "400",
+        "rect": {
+          "x": 234,
+          "y": 444.5,
+          "w": 260.296875,
+          "h": 15
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-table .a-date",
+        "text": "2026-12-13",
+        "fg": "rgb(32, 55, 70)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 12.379667738872202,
+        "font": "15px",
+        "weight": "700",
+        "rect": {
+          "x": 514.296875,
+          "y": 403.71875,
+          "w": 151.765625,
+          "h": 18
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-row-next",
+        "text": "外部API规则有澄清，待核验",
+        "fg": "rgb(48, 72, 88)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 9.573575984619989,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 841.46875,
+          "y": 403.71875,
+          "w": 176.53125,
+          "h": 17.796875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-preview h2",
+        "text": "Huawei ICPC Online Challenge 2",
+        "fg": "rgb(32, 52, 66)",
+        "bg": "rgb(248, 250, 251)",
+        "ratio": 12.296187682545149,
+        "font": "21px",
+        "weight": "700",
+        "rect": {
+          "x": 1068,
+          "y": 334.234375,
+          "w": 328,
+          "h": 26.875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-preview .a-primary",
+        "text": "进入候选列表　→",
+        "fg": "rgb(255, 255, 255)",
+        "bg": "rgb(35, 95, 128)",
+        "ratio": 6.953524701256811,
+        "font": "13px",
+        "weight": "650",
+        "rect": {
+          "x": 1068,
+          "y": 673.359375,
+          "w": 328,
+          "h": 38
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-foot",
+        "text": "日期冲突与未知时区需核验，不计算精确倒计时。",
+        "fg": "rgb(76, 96, 110)",
+        "bg": "rgb(247, 249, 250)",
+        "ratio": 6.203360187146049,
+        "font": "12px",
+        "weight": "400",
+        "rect": {
+          "x": 216,
+          "y": 810.875,
+          "w": 833,
+          "h": 35.796875
+        },
+        "visible": true
+      }
+    ],
+    "detail": [
+      {
+        "selector": "#a-title",
+        "text": "Huawei ICPC Online Challenge 2",
+        "fg": "rgb(21, 46, 62)",
+        "bg": "rgb(245, 247, 248)",
+        "ratio": 13.095889782591001,
+        "font": "29px",
+        "weight": "700",
+        "rect": {
+          "x": 216,
+          "y": 183.015625,
+          "w": 441.28125,
+          "h": 36.25
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-status",
+        "text": "资格待确认",
+        "fg": "rgb(117, 73, 19)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.72398897636831,
+        "font": "15px",
+        "weight": "700",
+        "rect": {
+          "x": 234,
+          "y": 399.640625,
+          "w": 86.015625,
+          "h": 21
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-date",
+        "text": "2026-12-22",
+        "fg": "rgb(32, 52, 66)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 12.87331590279687,
+        "font": "24px",
+        "weight": "700",
+        "rect": {
+          "x": 594.5625,
+          "y": 397.140625,
+          "w": 338.5625,
+          "h": 28.796875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content a",
+        "text": "https://codeforces.com/blog/entry/159049 ↗",
+        "fg": "rgb(40, 101, 138)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.327796073913538,
+        "font": "14px",
+        "weight": "400",
+        "rect": {
+          "x": 234,
+          "y": 588,
+          "w": 295.28125,
+          "h": 20
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-callout b",
+        "text": "当前阻断",
+        "fg": "rgb(112, 72, 16)",
+        "bg": "rgb(250, 244, 232)",
+        "ratio": 7.307493974219062,
+        "font": "14px",
+        "weight": "750",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-callout p",
+        "text": "公告还存在不同阶段时间；资格、自动提交规则待核验",
+        "fg": "rgb(112, 72, 16)",
+        "bg": "rgb(250, 244, 232)",
+        "ratio": 7.307493974219062,
+        "font": "14px",
+        "weight": "400",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content dd",
+        "text": "资格待确认\n未取得指定主体的资格裁决",
+        "fg": "rgb(32, 52, 66)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 12.87331590279687,
+        "font": "14px",
+        "weight": "400",
+        "rect": {
+          "x": 234,
+          "y": 397.140625,
+          "w": 338.5625,
+          "h": 44.296875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-sub",
+        "text": "未取得指定主体的资格裁决",
+        "fg": "rgb(75, 96, 111)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.558689802232266,
+        "font": "12px",
+        "weight": "400",
+        "rect": {
+          "x": 234,
+          "y": 424.640625,
+          "w": 338.5625,
+          "h": 16.796875
+        },
+        "visible": true
+      }
+    ],
+    "mobile": [
+      {
+        "selector": "nav",
+        "text": "◈",
+        "fg": "rgb(211, 224, 233)",
+        "bg": "rgb(19, 45, 59)",
+        "ratio": 10.645687163699106,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 40
+        },
+        "visible": true
+      },
+      {
+        "selector": ".top",
+        "text": "候选台账\n演示沙盒\n✦ Agent",
+        "fg": "rgb(37, 55, 70)",
+        "bg": "rgb(253, 254, 254)",
+        "ratio": 12.129246749105878,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 0,
+          "y": 40,
+          "w": 390,
+          "h": 39.59375
+        },
+        "visible": true
+      },
+      {
+        "selector": ".tabs",
+        "text": "机会列表\nHuawei ICPC Online Challeng\n×",
+        "fg": "rgb(37, 55, 70)",
+        "bg": "rgb(231, 237, 242)",
+        "ratio": 10.38390140223955,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 0,
+          "y": 79.59375,
+          "w": 390,
+          "h": 28
+        },
+        "visible": true
+      },
+      {
+        "selector": "#a-title",
+        "text": "Huawei ICPC Online Challenge 2",
+        "fg": "rgb(21, 46, 62)",
+        "bg": "rgb(245, 247, 248)",
+        "ratio": 13.095889782591001,
+        "font": "22px",
+        "weight": "700",
+        "rect": {
+          "x": 12,
+          "y": 171.390625,
+          "w": 331.515625,
+          "h": 26.828125
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-hold",
+        "text": "Track B · HOLD　仅查看候选与历史证据；尚无执行授权，不代表可参赛。正式实施交接 HOLD。",
+        "fg": "rgb(102, 64, 15)",
+        "bg": "rgb(250, 244, 232)",
+        "ratio": 8.316071680440054,
+        "font": "12px",
+        "weight": "400",
+        "rect": {
+          "x": 12,
+          "y": 265.015625,
+          "w": 366,
+          "h": 47.59375
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-mobile-detail",
+        "text": "当前阻断\n\n公告还存在不同阶段时间；资格、自动提交规则待核验",
+        "fg": "rgb(112, 72, 16)",
+        "bg": "rgb(250, 244, 232)",
+        "ratio": 7.307493974219062,
+        "font": "13px",
+        "weight": "400",
+        "rect": {
+          "x": 24,
+          "y": 374.609375,
+          "w": 342,
+          "h": 59.6875
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-status",
+        "text": "资格待确认",
+        "fg": "rgb(117, 73, 19)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 7.72398897636831,
+        "font": "14px",
+        "weight": "700",
+        "rect": {
+          "x": 24,
+          "y": 468.6875,
+          "w": 81,
+          "h": 19.59375
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content .a-date",
+        "text": "2026-12-22",
+        "fg": "rgb(32, 52, 66)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 12.87331590279687,
+        "font": "20px",
+        "weight": "700",
+        "rect": {
+          "x": 199.5,
+          "y": 465.484375,
+          "w": 166.5,
+          "h": 24
+        },
+        "visible": true
+      },
+      {
+        "selector": ".a-detail-content a",
+        "text": "https://codeforces.com/blog/entry/159049 ↗",
+        "fg": "rgb(40, 101, 138)",
+        "bg": "rgb(255, 255, 255)",
+        "ratio": 6.327796073913538,
+        "font": "14px",
+        "weight": "400",
+        "rect": {
+          "x": 24,
+          "y": 639.71875,
+          "w": 295.28125,
+          "h": 20
+        },
+        "visible": true
+      }
+    ],
+    "home_row_heights": [
+      70.78125,
+      68,
+      70.78125,
+      69.09375,
+      68,
+      68
+    ],
+    "all_row_heights": [
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74,
+      74
+    ],
+    "focus": {
+      "id": "a-row-O002",
+      "outline": "rgb(23, 101, 144) solid 2px",
+      "focusVisible": true
+    },
+    "agent_default_closed": true,
+    "errors": [],
+    "time": "2026-12-05T04:06:47.054112+00:00"
+  }
+]

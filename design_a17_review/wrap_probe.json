@@ -1,0 +1,116 @@
+{
+  "A7_1440": {
+    "url": {
+      "text": "https://codeforces.com/blog/entry/159049 ↗",
+      "tag": "A",
+      "cls": "",
+      "w": 288,
+      "lines": [
+        "https://codeforces.com/blog/entry/159049 ↗"
+      ],
+      "ws": "normal",
+      "ow": "anywhere",
+      "wordBreak": "normal",
+      "parentTag": "DD",
+      "parentCls": ""
+    },
+    "orphans": []
+  },
+  "A7_1024": {
+    "url": {
+      "text": "https://codeforces.com/blog/entry/159049 ↗",
+      "tag": "A",
+      "cls": "",
+      "w": 288,
+      "lines": [
+        "https://codeforces.com/blog/entry/159049 ↗"
+      ],
+      "ws": "normal",
+      "ow": "anywhere",
+      "wordBreak": "normal",
+      "parentTag": "DD",
+      "parentCls": ""
+    },
+    "orphans": []
+  },
+  "A16_1440": {
+    "url": {
+      "text": "https://codeforces.com/blog/entry/159049 ↗",
+      "tag": "A",
+      "cls": "",
+      "w": 288,
+      "lines": [
+        "https://codeforces.com/blog/entry/159049 ↗"
+      ],
+      "ws": "normal",
+      "ow": "anywhere",
+      "wordBreak": "normal",
+      "parentTag": "DD",
+      "parentCls": ""
+    },
+    "orphans": []
+  },
+  "A16_1024": {
+    "url": {
+      "text": "https://codeforces.com/blog/entry/159049 ↗",
+      "tag": "A",
+      "cls": "",
+      "w": 247,
+      "lines": [
+        "https://codeforces.com/blog/entry/159",
+        "049 ↗"
+      ],
+      "ws": "normal",
+      "ow": "anywhere",
+      "wordBreak": "normal",
+      "parentTag": "DD",
+      "parentCls": ""
+    },
+    "orphans": []
+  },
+  "A17_1440": {
+    "url": {
+      "text": "https://codeforces.com/blog/entry/159049 ↗",
+      "tag": "A",
+      "cls": "",
+      "w": 220,
+      "lines": [
+        "https://codeforces.com/blog/entry",
+        "/159049 ↗"
+      ],
+      "ws": "normal",
+      "ow": "anywhere",
+      "wordBreak": "normal",
+      "parentTag": "DD",
+      "parentCls": ""
+    },
+    "orphans": [
+      {
+        "txt": "官方索引摘要 · 台账核验日期 2026-12-04",
+        "lines": [
+          "官方索引摘要 · 台账核验日期 2026-12-",
+          "04"
+        ],
+        "w": 223
+      }
+    ]
+  },
+  "A17_1024": {
+    "url": {
+      "text": "https://codeforces.com/blog/entry/159049 ↗",
+      "tag": "A",
+      "cls": "",
+      "w": 162,
+      "lines": [
+        "https://codeforces.com/b",
+        "log/entry/159049 ↗"
+      ],
+      "ws": "normal",
+      "ow": "anywhere",
+      "wordBreak": "normal",
+      "parentTag": "DD",
+      "parentCls": ""
+    },
+    "orphans": []
+  }
+}

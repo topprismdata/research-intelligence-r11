@@ -1,0 +1,72 @@
+{
+  "scope": "本轮本地自测，非独立复核，非 D12 P010/P016；不执行外部动作",
+  "evidence_status": "PASS_REPORTED",
+  "results": [
+    [
+      10,
+      "proposal HOLD and fields",
+      true,
+      "True"
+    ],
+    [
+      10,
+      "proposal UI contract gap",
+      true,
+      "True"
+    ],
+    [
+      10,
+      "direct approval/apply blocked",
+      true,
+      "True"
+    ],
+    [
+      12,
+      "proposal HOLD and fields",
+      true,
+      "True"
+    ],
+    [
+      12,
+      "proposal UI contract gap",
+      true,
+      "True"
+    ],
+    [
+      12,
+      "direct approval/apply blocked",
+      true,
+      "True"
+    ],
+    [
+      12,
+      "cash retracted",
+      true,
+      "True"
+    ],
+    [
+      12,
+      "all lifecycle branches and terminal rejection",
+      true,
+      "True"
+    ],
+    [
+      12,
+      "positive and negative lifecycle paths",
+      true,
+      "True"
+    ],
+    [
+      12,
+      "lifecycle disclaimer",
+      true,
+      "True"
+    ],
+    [
+      "all",
+      "pageerrors",
+      true,
+      "[]"
+    ]
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": "0.1",
+  "data_classification": "SYNTHETIC_DEMO_ONLY",
+  "namespace": "DEMO",
+  "scope": "虚构资源与分派，不代表实际硬件、资格、预算或项目；不得混入真实经营指标",
+  "timezone": "Asia/Shanghai",
+  "resource_pool": {
+    "id": "DEMO-POOL-1",
+    "unit": "concurrent_slots",
+    "capacity": 2
+  },
+  "reservations": [
+    {
+      "id": "DEMO-R1",
+      "project": "DEMO-P1",
+      "start": "2026-12-10T09:00:00+08:00",
+      "end": "2026-12-10T11:00:00+08:00",
+      "quantity": 1,
+      "kind": "HARD"
+    },
+    {
+      "id": "DEMO-R2",
+      "project": "DEMO-P2",
+      "start": "2026-12-10T10:00:00+08:00",
+      "end": "2026-12-10T12:00:00+08:00",
+      "quantity": 1,
+      "kind": "HARD"
+    }
+  ],
+  "proposal": {
+    "id": "DEMO-R3",
+    "project": "DEMO-P3",
+    "start": "2026-12-10T10:00:00+08:00",
+    "end": "2026-12-10T11:00:00+08:00",
+    "quantity": 1,
+    "kind": "SOFT"
+  },
+  "candidate_refs": [
+    {
+      "id": "O001",
+      "name": "FrontierOR Challenge",
+      "project_id": null,
+      "team_id": null,
+      "eligibility": "UNKNOWN"
+    },
+    {
+      "id": "O002",
+      "name": "Huawei ICPC Online Challenge 2",
+      "project_id": null,
+      "team_id": null,
+      "eligibility": "UNKNOWN"
+    },
+    {
+      "id": "O003",
+      "name": "Vesuvius Progress Prizes",
+      "project_id": null,
+      "team_id": null,
+      "eligibility": "UNKNOWN"
+    }
+  ],
+  "derived_demo": {
+    "peak_hard_reserved_during_proposal": 2,
+    "peak_requested_including_proposal": 3,
+    "capacity_gate": "DENY",
+    "hard_reserved_at_11": 1,
+    "capacity_only_available_at_11": 1,
+    "actual_execution_authorized": false
+  }
+}
