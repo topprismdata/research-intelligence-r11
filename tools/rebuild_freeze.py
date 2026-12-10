@@ -103,18 +103,42 @@ def read_registry() -> dict[str, str]:
 
 
 def write_registry() -> dict[str, str]:
-    reg = {
+    """写根 registry：**只更新 A15 链自己那几条，绝不抹掉其它链的登记项**。
+
+    2026-12-10 之前这里是**覆盖式**写入（只写 A15 的 6 条）
+    ⇒ 跑一次本脚本就把根 registry 从 23 条**静默砍回 6 条**
+    （A16 / A17 / A18 / A19 链的登记项全部消失），而退出码仍是 0。
+    该覆盖行为此前被记为「已知顺序约束」（见 `design_a18_review/Review.md` §11.5）；
+    A19 晋级时改为**不再抹除**。
+
+    现在：算出的 A15 条目覆盖写入，**盘上已有的其它链条目原样保留**，
+    并保持 registry 文件原有的行序（只有本链摘要真的变了才会动字节）。
+    根 registry 的**唯一写入方**是 `tools/rebuild_freeze_a19.py`；
+    本脚本是 **A15 链**的重建入口。
+    """
+    own = {
         f"{PKG_NAME}/MANIFEST.sha256": sha256(MANIFEST),
         ZIP.name: sha256(ZIP),
     }
     for m in FIXED_MEMBERS:
-        reg[f"{PKG_NAME}/{m}"] = sha256(PKG_DIR / m)
+        own[f"{PKG_NAME}/{m}"] = sha256(PKG_DIR / m)
     if (ROOT / BUILDER).exists():
-        reg[BUILDER] = sha256(ROOT / BUILDER)
+        own[BUILDER] = sha256(ROOT / BUILDER)
+
+    existing = read_registry()
+    merged: dict[str, str] = {}
+    for name, digest in existing.items():      # 保持 registry 文件原有的行序
+        merged[name] = own.get(name, digest)
+    for name, digest in own.items():           # 本链新增的条目追加到末尾
+        merged.setdefault(name, digest)
+    preserved = [n for n in merged if n not in own]
+    if preserved:
+        print(f"preserved {len(preserved)} entries owned by other chains: "
+              + "、".join(preserved))
     REGISTRY.write_text(
-        "".join(f"{d}  {n}\n" for n, d in reg.items()), encoding="utf-8"
+        "".join(f"{d}  {n}\n" for n, d in merged.items()), encoding="utf-8"
     )
-    return reg
+    return merged
 
 
 def main() -> int:
@@ -130,6 +154,27 @@ def main() -> int:
         return 1
 
     reg = read_registry()
+
+    if check_only:
+        # 只读：**不重写 manifest、不写 registry**。
+        # （2026-12-10 之前 `--check` 会先重写 A15 manifest 再打印，且不校验任何摘要。）
+        print(f"registry entries: {len(reg)}")
+        bad = 0
+        for name, digest in reg.items():
+            target = ROOT / name
+            if not target.is_file():
+                bad += 1
+                print(f"  FAILED  {name}: 盘上缺失")
+            elif sha256(target) != digest:
+                bad += 1
+                print(f"  FAILED  {name}: 摘要不符")
+        if ZIP.exists():
+            print(f"zip sha256: {sha256(ZIP)}")
+        print(f"registry:\n{REGISTRY.read_text(encoding='utf-8')}")
+        print("verify (from repo root): "
+              + ("全部一致" if not bad else f"{bad} 条不符"))
+        return 1 if bad else 0
+
     n_entries, n_ok = write_manifest()
     print(f"A15 manifest: {n_entries} entries, verified {n_ok}")
     if n_ok != n_entries:
@@ -139,12 +184,6 @@ def main() -> int:
     manifest_digest = sha256(MANIFEST)
     old_manifest_digest = reg.get(f"{PKG_NAME}/MANIFEST.sha256")
     manifest_changed = manifest_digest != old_manifest_digest
-
-    if check_only:
-        if ZIP.exists():
-            print(f"zip sha256: {sha256(ZIP)}")
-        print(f"registry:\n{REGISTRY.read_text(encoding='utf-8')}")
-        return 0
 
     if not force and not manifest_changed and ZIP.exists() \
             and reg.get(ZIP.name) == sha256(ZIP):

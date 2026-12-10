@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""确定性重建 ROI R12 Design A 冻结链（A18 晋级后的根 registry 唯一写入方）。
+"""确定性重建 ROI R12 Design A 冻结链（**A18 链**的重建入口）。
 
 背景
 ----
@@ -9,25 +9,26 @@ A16 / A17 / A18 三个目录**一并登记**进根 registry。
 本脚本做三件事
 --------------
 1. **A18 链重建**：A18 manifest → `ROI_R12_Design_A18_Frozen.zip`（确定性打包）。
-2. **根 registry 写入（四链并集）**：A15 / A16 / A17 / A18 的登记项**全部从磁盘重算**，
-   registry 因此是自愈的——任何一项漂移都被重算覆盖，而不是被沿用。
-3. **跨链完整性闸**：写入前逐一复算四份 package manifest 的每一条登记项，
+2. **根 registry 写入（只更新本链 6 条）**：本链登记项从磁盘重算；
+   **其它链的登记项原样保留**（此前本脚本写的是四链并集 17 条）。
+3. **跨链完整性闸**：写入前逐一复算各份 package manifest 的每一条登记项，
    任一不一致即**拒绝写入并退出 1**（fail-closed）。
 
-为什么 registry 由本脚本写，而不是 `tools/rebuild_freeze.py`
-----------------------------------------------------------
-`tools/rebuild_freeze.py`（A15 的唯一重建入口，**已冻结、字节不改**）的
-`write_registry()` 是**覆盖式**的：只写 A15 的 6 条。
-⇒ 晋级之后再跑它，会把 A16 / A17 / A18 的登记项**抹掉**。
-本脚本改为「从磁盘重算全量并集」，并在此登记该顺序约束。
+根 registry 的写入权（2026-12-10 起：已降级）
+-------------------------------------------
+A19 晋级后，根 registry 由 `tools/rebuild_freeze_a19.py`（A19 链）**独占写入权**，
+它断言**完整**成员集（A15 6 / A16 2 / A17 3 / A18 6 / A19 6 = 23 条）。
+本脚本随之**降级为 A18 链的重建入口**：它仍重建 A18 manifest 与
+`ROI_R12_Design_A18_Frozen.zip`，但写 registry 时**只更新 A18 自己那 6 条**。
 
-**顺序约束**：若改了 `design_a15_review/` 里的任何文件（哪怕只是一份记录的追记），
-必须按 `tools/rebuild_freeze.py` → 本脚本 的顺序执行；
-否则 registry 会暂时只剩 A15 的 6 条。
+**同时修掉一个真实隐患**：A15 的 `tools/rebuild_freeze.py` 与本脚本此前都是
+**覆盖式**写入根 registry（各写各的链）⇒ 跑一次 A15 的 builder，registry 会从
+23 条**静默砍回 6 条**（A16 / A17 / A18 / A19 链的登记项全部消失），而退出码仍是 0。
+两者的 `write_registry()` 现已改为**合并式**（只更新自己那几条，绝不抹掉别链）。
 
 重建顺序（固定）
 ----------------
-    A15 manifest → A15 zip → A18 manifest → A18 zip → 根 registry
+    A18 manifest → A18 zip → 根 registry（只合并写入本链条目）
 
 用法
 ----
@@ -57,38 +58,38 @@ MANIFEST = PKG_DIR / "MANIFEST.sha256"
 FIXED_MEMBERS = ["A18.html", "A16_parent.html", "A7_baseline.html"]
 
 # ---- 只登记、不重建的链：A15 链由 tools/rebuild_freeze.py 负责 ----
-A15_MEMBERS = [
-    "design_a15_review/MANIFEST.sha256",
-    "ROI_R12_Design_A15_Frozen.zip",
-    "design_a15_review/A15.html",
-    "design_a15_review/A14.html",
-    "design_a15_review/A7_baseline.html",
-    "tools/rebuild_freeze.py",
-]
+# （其登记项名字见下方 FOREIGN_MEMBERS）
 
-# ---- 溯源轮：只登记「目录锚点 + 候选 + 裁决记录」----
-# 其余文件由各目录自己的 manifest 覆盖（父件/参考件副本与仓内原件逐字节相同，
-# 不重复登记）。
-PROVENANCE = [
-    "design_a16_review/MANIFEST.sha256",
-    "design_a16_review/A16.html",
-    "design_a17_review/MANIFEST.sha256",
-    "design_a17_review/A17.html",
-    "design_a17_review/REJECTED_A17.md",
-]
-
-# 期望的 registry 成员集（四链并集，共 17 条）
+# 期望的 **本链** 成员集（A18 链 6 条）
 #
-# 与上面那些「决定写什么」的清单（A15_MEMBERS / PROVENANCE / FIXED_MEMBERS）**相互独立**：
+# 与上面那些「决定写什么」的清单（FIXED_MEMBERS）**相互独立**：
 # 写入前断言「算出来的集合 == 这份期望集」——任一份被改动或漏填而与另一份脱节时
 # ⇒ **写不出半份 registry**（拒写并退出 1）。
 #
+# **降级后的语义**（2026-12-10）：本脚本不再是根 registry 的唯一写入方，
+# 因此这里的期望集**只覆盖本链**；根 registry 的**完整成员集**（23 条）由
+# `tools/rebuild_freeze_a19.py`（根 registry 唯一写入方）断言。
+#
 # `sha256sum -c` **只校验「已列出的行」** ⇒ 对**被截断的 registry 仍然是绿的**
 # （只剩 A15 的 6 条时 `-c` 全过）。**截断的检测在 `--check` 路径**：它比对 registry
-# **文件**的成员集与期望集，不符即报 PROBLEM 并退出 1。
-# 重建路径对被截断的 registry 是**自愈**的（重新写回 17 条）——这是既定属性，
-# 故**校验必须走 `--check`，不能只看 `-c`、也不能只看重建的退出码**。
+# **文件**里本链条目是否齐全且摘要一致，不符即报 PROBLEM 并退出 1。
+# 重建路径对被截断的 registry 是**自愈**的——但只补回本链，
+# 其它链的条目由它们的 builder 负责补回。
 EXPECTED_REGISTRY = {
+    # A18 链（上一冻结态）：6
+    "design_a18_review/MANIFEST.sha256",
+    "ROI_R12_Design_A18_Frozen.zip",
+    "design_a18_review/A18.html",
+    "design_a18_review/A16_parent.html",
+    "design_a18_review/A7_baseline.html",
+    "tools/rebuild_freeze_a18.py",
+}
+# 本链应登记的条数（A18 链 = 6）
+EXPECTED_PER_CHAIN = {"A18": 6}
+
+# 其它链的登记项（**只校验、不写入**）：根 registry 由 A19 的 builder 独占写入。
+# 列出它们是为了让本脚本的 `--check` 能顺带指出「别链的条目在盘上是否仍与摘要相符」。
+FOREIGN_MEMBERS = [
     # A15（历史冻结态）：6
     "design_a15_review/MANIFEST.sha256",
     "ROI_R12_Design_A15_Frozen.zip",
@@ -103,16 +104,7 @@ EXPECTED_REGISTRY = {
     "design_a17_review/MANIFEST.sha256",
     "design_a17_review/A17.html",
     "design_a17_review/REJECTED_A17.md",
-    # A18（当前冻结态）：6
-    "design_a18_review/MANIFEST.sha256",
-    "ROI_R12_Design_A18_Frozen.zip",
-    "design_a18_review/A18.html",
-    "design_a18_review/A16_parent.html",
-    "design_a18_review/A7_baseline.html",
-    "tools/rebuild_freeze_a18.py",
-}
-# 每链应登记的条数（A15 6 / A16 2 / A17 3 / A18 6 = 17）
-EXPECTED_PER_CHAIN = {"A15": 6, "A16": 2, "A17": 3, "A18": 6}
+]
 
 # 四份 package manifest —— 跨链完整性闸要逐条复算的目标
 PACKAGES = [
@@ -201,12 +193,8 @@ def verify_manifest(pkg_dir: pathlib.Path) -> tuple[int, int, list[str]]:
 
 
 def registry_entries() -> dict[str, str]:
-    """四链并集；每一项都从磁盘重算（registry 自愈，不沿用旧值）。"""
+    """**本链**（A18）的登记项；每一项都从磁盘重算。"""
     reg: dict[str, str] = {}
-    for name in A15_MEMBERS:
-        reg[name] = sha256(ROOT / name)
-    for name in PROVENANCE:
-        reg[name] = sha256(ROOT / name)
     reg[f"{PKG_NAME}/MANIFEST.sha256"] = sha256(MANIFEST)
     reg[ZIP.name] = sha256(ZIP)
     for m in FIXED_MEMBERS:
@@ -216,11 +204,11 @@ def registry_entries() -> dict[str, str]:
 
 
 def registry_set_problems(reg: dict[str, str]) -> list[str]:
-    """断言 registry 的成员集与期望集完全一致。
+    """断言**本链**算出来的成员集与期望集完全一致（6 条）。
 
     `sha256sum -c` 只校验「已列出的行」⇒ 对**被截断的 registry 仍然是绿的**
-    （例如只剩 A15 的 6 条时 `-c` 全过）。这里显式比对成员集与每链条数，
-    使「A16 / A17 / A18 条目整体丢失」无法静默通过。
+    （例如只剩 A15 的 6 条时 `-c` 全过）。这里显式比对**本链**成员集，
+    使「A18 条目整体丢失」无法静默通过。
     """
     problems: list[str] = []
     have, want = set(reg), EXPECTED_REGISTRY
@@ -230,20 +218,25 @@ def registry_set_problems(reg: dict[str, str]) -> list[str]:
         problems.append(f"多余登记项 {name}")
     if len(reg) != len(want):
         problems.append(f"条数不符：实际 {len(reg)}，期望 {len(want)}")
-    per_chain = {
-        "A15": sum(1 for n in have if n.startswith("design_a15_review/")
-                   or n in {"ROI_R12_Design_A15_Frozen.zip",
-                            "tools/rebuild_freeze.py"}),
-        "A16": sum(1 for n in have if n.startswith("design_a16_review/")),
-        "A17": sum(1 for n in have if n.startswith("design_a17_review/")),
-        "A18": sum(1 for n in have if n.startswith("design_a18_review/")
-                   or n in {"ROI_R12_Design_A18_Frozen.zip",
-                            "tools/rebuild_freeze_a18.py"}),
-    }
-    for chain, want_n in EXPECTED_PER_CHAIN.items():
-        if per_chain[chain] != want_n:
-            problems.append(
-                f"{chain} 链条数不符：实际 {per_chain[chain]}，期望 {want_n}")
+    return problems
+
+
+def foreign_registry_problems(reg: dict[str, str]) -> list[str]:
+    """只读核对 registry 文件里**别的链**的条目是否仍与盘上摘要相符。
+
+    这些条目不在本脚本的写入与断言职责内（根 registry 由 A19 的 builder 独占
+    写入），但缺项/摘要漂移会让「registry 看起来是绿的」这件事失效 ⇒ 报出来。
+    """
+    problems: list[str] = []
+    for name in FOREIGN_MEMBERS:
+        if name not in reg:
+            problems.append(f"registry 文件里缺其它链的登记项 {name}")
+            continue
+        target = ROOT / name
+        if not target.is_file():
+            problems.append(f"其它链登记项在盘上缺失 {name}")
+        elif sha256(target) != reg[name]:
+            problems.append(f"其它链登记项摘要不符 {name}")
     return problems
 
 
@@ -258,19 +251,41 @@ def read_registry() -> dict[str, str]:
 
 
 def write_registry() -> dict[str, str]:
-    reg = registry_entries()
-    problems = registry_set_problems(reg)
+    """写根 registry：**只更新本链 6 条，绝不抹掉其它链的登记项**。
+
+    2026-12-10 之前这里是**覆盖式**写入（四链并集 17 条）。A19 晋级后根 registry
+    由 `tools/rebuild_freeze_a19.py` 独占写入权，本脚本降级为链级入口。
+    合并式写入同时修掉了「跑一次覆盖式 builder 会把 registry 砍回少数几条」的隐患。
+    """
+    own = registry_entries()
+    problems = registry_set_problems(own)
     if problems:
         raise SystemExit(
             "registry 成员集与期望集不符，未写入：\n  " + "\n  ".join(problems))
+    existing = read_registry()
+    merged: dict[str, str] = {}
+    for name, digest in existing.items():      # 保持 registry 文件原有的行序
+        merged[name] = own.get(name, digest)
+    for name, digest in own.items():           # 本链新增的条目追加到末尾
+        merged.setdefault(name, digest)
+    preserved = [n for n in merged if n not in own]
+    if preserved:
+        print(f"preserved {len(preserved)} entries owned by other chains: "
+              + "、".join(preserved))
     REGISTRY.write_text(
-        "".join(f"{d}  {n}\n" for n, d in reg.items()), encoding="utf-8"
+        "".join(f"{d}  {n}\n" for n, d in merged.items()), encoding="utf-8"
     )
-    return reg
+    return merged
 
 
 def check_only(reg: dict[str, str]) -> int:
-    """只读校验：不写任何文件。"""
+    """只读校验：不写任何文件。
+
+    **本链口径**（降级后）：本脚本断言 **A18 链那 6 条**在 registry 文件里齐全且
+    摘要一致；**别的链的条目不在本脚本的断言范围内**（根 registry 的完整成员集由
+    `tools/rebuild_freeze_a19.py --check` 断言），但本脚本仍会**只读地**核对它们
+    是否仍与盘上相符——缺项照样报出来并退出 1。
+    """
     print("verify package manifests:")
     bad_total = 0
     for d in PACKAGES:
@@ -280,7 +295,7 @@ def check_only(reg: dict[str, str]) -> int:
             print(f"    FAILED {f}")
         bad_total += bad
 
-    print("registry entries (recomputed from disk):")
+    print("registry entries (recomputed from disk, 本链):")
     bad = 0
     computed = registry_entries()
     problems = registry_set_problems(computed)
@@ -289,18 +304,19 @@ def check_only(reg: dict[str, str]) -> int:
             print(f"  PROBLEM  {p}")
         bad += len(problems)
     else:
-        print("  重算集合与期望集完全一致：" + "、".join(
-            f"{k} {v}" for k, v in EXPECTED_PER_CHAIN.items())
-            + f"（共 {len(computed)} 条）")
-    # registry **文件**的成员集 —— 这才是「绿但被截断」的真正闸门
-    print("registry FILE member set:")
-    file_problems = registry_set_problems(reg)
+        print("  本链重算集合与期望集完全一致："
+              + "、".join(f"{k} {v}" for k, v in EXPECTED_PER_CHAIN.items())
+              + f"（共 {len(computed)} 条）")
+    # registry **文件**里本链条目是否齐全 —— 这才是「绿但被截断」的真正闸门
+    print("registry FILE member set (本链):")
+    file_problems = registry_set_problems(
+        {n: d for n, d in reg.items() if n in EXPECTED_REGISTRY})
     if file_problems:
         for p in file_problems:
             print(f"  PROBLEM  {p}")
         bad += len(file_problems)
     else:
-        print(f"  registry 文件成员集与期望集完全一致（{len(reg)} 条）")
+        print(f"  registry 文件里本链 {len(EXPECTED_REGISTRY)} 条齐全")
     for name, digest in computed.items():
         actual = sha256(ROOT / name)
         ok = actual == digest
@@ -308,17 +324,22 @@ def check_only(reg: dict[str, str]) -> int:
             bad += 1
         print(f"  {'OK' if ok else 'FAILED'}  {name}")
 
-    print("registry file vs recomputed:")
+    print("registry file vs recomputed (本链):")
     for name, digest in computed.items():
         if reg.get(name) != digest:
             bad += 1
             print(f"  DIFFERS  {name}: file={reg.get(name)} recomputed={digest}")
-    for name in reg:
-        if name not in computed:
-            bad += 1
-            print(f"  EXTRA    {name}: 只在 registry 文件里，未被本脚本管理")
     if not bad:
-        print("  registry 文件与重算值逐条一致")
+        print("  本链在 registry 文件里的登记值与重算值逐条一致")
+
+    print("其它链条目（只读核对；不在本脚本断言范围内）:")
+    foreign = foreign_registry_problems(reg)
+    for p in foreign:
+        print(f"  PROBLEM  {p}")
+    bad += len(foreign)
+    others = [n for n in reg if n not in EXPECTED_REGISTRY]
+    print(f"  registry 文件共 {len(reg)} 条，其中 {len(others)} 条属于其它链")
+    print("  根 registry 的完整成员集由 tools/rebuild_freeze_a19.py --check 断言")
 
     return 1 if (bad_total or bad) else 0
 
@@ -375,7 +396,7 @@ def main() -> int:
             "manifest 摘要已变" if manifest_changed else "zip 与登记不一致")
         print(f"rebuilt zip ({why}): {sha256(ZIP)}")
 
-    # 4) 写入四链并集 registry
+    # 4) 写入根 registry（**只合并更新本链 6 条**，别链条目原样保留）
     reg = write_registry()
     print("registry:")
     for name, digest in reg.items():

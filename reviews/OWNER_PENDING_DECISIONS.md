@@ -42,6 +42,29 @@
 >   （改前 sha256 `880f6661f40625ec27bcdfd249ae4393cc21bbc9e5644ae6fce1da80440ef070`；
 >   **删除这两块即还原该摘要，可复算**）。
 
+> **2026-12-10 追记（§A 首行「已冻结于 A15」与上一块追记均已被取代）**：所有者 2026-12-10 裁决
+> **A19 替换 A18，成为 Design A 线的冻结态**，并把 A19 目录一并登记进根 registry。
+> ⇒ 上一块追记（2026-12-09：「当前冻结态 A18」「四链并集 **17 条**」）是 **2026-12-09 当时**的状态记录，
+> **已不是当前冻结态**（该块原文保留，不删改历史）。
+>
+> - **当前冻结态**：**A19**（`design_a19_review/A19.html`，sha256 `faa33f91…`）；
+>   冻结包 `ROI_R12_Design_A19_Frozen.zip`；登记与重建入口见根
+>   `ROI_R12_Design_A_Freeze_Registry.sha256`（**五链并集 23 条**：A15 6 / A16 2 / A17 3 / A18 6 / A19 6）
+>   与 `tools/rebuild_freeze_a19.py`（根 registry 的**唯一写入方**）；
+>   冻结说明见 `design_a19_review/Review.md` §14；被取代轮的结案追记见 `design_a18_review/Review.md` §13。
+> - **A18 与 A15 仍是冻结历史态，候选三件字节未变**：两者的清单与冻结包仍完整登记在根 registry 中，
+>   A18 链 6 条 / A15 链 6 条**一条不少**。
+> - **A19 的结案记录已加日期追记**（`design_a19_review/Review.md` §14，注明冻结态晋级与还原证明）；
+>   该追记改变了 A19 目录的字节，故 A19 的 manifest 与冻结包按 `tools/rebuild_freeze_a19.py` 重建，
+>   **新摘要见根 registry**——候选三件本身未进入改动。
+> - **一并被取代的旧口径（逐处指名，不就地改写）**：`reviews/ROUND5_VERDICT_LEDGER.md` **L384**
+>   那一行「`tools/rebuild_freeze.py` | 冻结链唯一重建入口」指的是 **A15 链**的入口；
+>   **当前**冻结链的重建入口是 `tools/rebuild_freeze_a19.py`（该行原文保留，不删改）。
+> - **本块为纯追加**：本块之外，本文件其余字节与本次改动前完全一致
+>   （本次改动前 `reviews/OWNER_PENDING_DECISIONS.md` 的 sha256 =
+>   `95f8ee3fcc5c573f50c2fd2618c8cc3dc28d3a6e5fc9c266d4e8a1a206a6b3f7`；
+>   **删除本块即还原该摘要，可复算**）。
+
 ## B. 需你签署的授权缺口（D13 明确要求所有者给出）
 
 > **2026-12-06 追记**：**B1 / B2 / B3 / B4 已获所有者授权**（原话「我授权」，2026-12-06 会话内）；
