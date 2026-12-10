@@ -250,17 +250,24 @@ def _tab_capability(ctx):
     """
     pg = ctx.new_page()
     try:
-        pg.set_content('<button id="__t_a">AAA</button><button id="__t_b">BBB</button>')
+        pg.set_content('<button id="__t_a">AAA</button><button id="__t_b">BBB</button>'
+                        '<button id="__t_c">CCC</button>')
         pg.wait_for_timeout(150)
         pg.evaluate("() => document.getElementById('__t_a').focus()")
-        pg.keyboard.press('Tab')
-        pg.wait_for_timeout(100)
-        got = pg.evaluate("() => document.activeElement ? document.activeElement.id : ''")
+        seq = []
+        for _ in range(4):
+            pg.keyboard.press('Tab')
+            pg.wait_for_timeout(60)
+            seq.append(pg.evaluate("() => { const e=document.activeElement; "
+                                   "return (e && e.id) ? e.id : 'BODY'; }"))
     finally:
         pg.close()
-    return (got == '__t_b'), {'tab_capability_probe_activeElement': got,
-                               'tab_capability_probe_expected': '__t_b',
-                               'tab_capability_probe_page': 'minimal (no candidate content)'}
+    ok = (len(seq) == 4 and seq[0] == '__t_b')
+    return ok, {'tab_capability_probe_page': 'minimal (3 focusable buttons, no candidate content)',
+                'tab_capability_probe_presses': 4,
+                'tab_capability_probe_sequence': seq,
+                'tab_capability_probe_expected_first': '__t_b',
+                'tab_capability_probe_first': seq[0] if seq else None}
 
 
 def _safe(fn, default=None):
@@ -415,7 +422,9 @@ def dim_axe(p, engines):
             res['axe_loaded'] = page.evaluate(AXE_READY_PROBE)
             routes = page.evaluate("Object.keys(typeof titleMap !== 'undefined' ? titleMap : {})")
             viol = []
+            axe_errors = []
             n_states = 0
+            n_runs = 0
             for mode in ('demo', 'real'):
                 page.evaluate("() => { if (typeof setMode === 'function') setMode('%s'); }" % mode)
                 page.wait_for_timeout(120)
@@ -423,9 +432,19 @@ def dim_axe(p, engines):
                     page.evaluate("(r) => { go(r); render(); }", r)
                     page.wait_for_timeout(60)
                     n_states += 1
-                    for v in _safe(lambda: run_axe(page), []):
+                    try:
+                        vs = run_axe(page)
+                    except Exception as e:                        # noqa: BLE001
+                        # **不得**把「axe 抛错」记成 0 违规 —— 否则这一态会被当成 clean 计入 PASS
+                        # （正是本仓最忌的空洞通过）
+                        axe_errors.append({'route': r, 'mode': mode, 'error': str(e)[:300]})
+                        continue
+                    n_runs += 1
+                    for v in vs:
                         viol.append({**v, 'route': r, 'mode': mode})
             res['state_count'] = n_states
+            res['axe_run_count'] = n_runs
+            res['axe_error_states'] = axe_errors
             res['violation_count'] = len(viol)
             res['violations_by_id'] = {}
             for v in viol:
@@ -434,7 +453,8 @@ def dim_axe(p, engines):
                 res['violations_by_id'][k]['count'] += 1
                 res['violations_by_id'][k].setdefault('sample', v.get('targets'))
             res['violations'] = viol[:60]
-            res['verdict'] = 'PASS' if (res['axe_loaded'] and not viol) else 'FAIL'
+            res['verdict'] = 'PASS' if (res['axe_loaded'] and not viol and not axe_errors
+                                        and n_runs == n_states) else 'FAIL'
             ctx.close()
             out[ename] = res
         finally:
@@ -584,6 +604,17 @@ def dim_reduced_motion(p, engines):
             out[ename] = {'available': False, 'launch_error': lerr, 'verdict': 'NOT_COVERED'}
             continue
         try:
+            # **基线**：no-preference 下页面本身有没有 CSS 动效？
+            # 若基线也是 0，则「reduce 下 0」是**空洞满足**（没有可归零者），
+            # 不能据此说「页面尊重 prefers-reduced-motion」——只按事实记录。
+            bctx = browser.new_context(viewport={'width': 1440, 'height': 900})
+            bctx.route('http**', lambda r: r.abort())
+            bpage = bctx.new_page()
+            bpage.goto(TARGET.as_uri(), wait_until='load')
+            bpage.wait_for_timeout(800)
+            baseline = bpage.evaluate(MOTION_PROBE)
+            bctx.close()
+
             ctx = browser.new_context(viewport={'width': 1440, 'height': 900}, reduced_motion='reduce')
             ctx.route('http**', lambda r: r.abort())
             page = ctx.new_page()
@@ -602,6 +633,13 @@ def dim_reduced_motion(p, engines):
             rm['control_detected'] = rm_control.get('animatedCount', 0) > rm.get('animatedCount', 0)
             rm['after_uninject_animatedCount'] = rm_after.get('animatedCount')
             rm['control_reverted'] = rm_after.get('animatedCount') == rm.get('animatedCount')
+            rm['animated_count_no_preference'] = baseline.get('animatedCount')
+            rm['animated_count_reduce'] = rm.get('animatedCount')
+            rm['fact'] = ('页面在 no-preference 下也没有 CSS 动效 ⇒ reduce 项**无可归零者**'
+                           '（不是「已适配 / 尊重 prefers-reduced-motion」）'
+                           if baseline.get('animatedCount', 0) == 0 else
+                           '页面在 no-preference 下有 %d 个动效元素，reduce 下为 %d ⇒ 确实响应 reduce'
+                           % (baseline.get('animatedCount', 0), rm.get('animatedCount', 0)))
             rm['verdict'] = 'PASS' if (rm.get('animatedCount', 0) == 0 and rm['control_detected']
                                        and rm['control_reverted']) else 'FAIL'
             ctx.close()

@@ -227,6 +227,8 @@
    "chromium": {
     "axe_loaded": true,
     "state_count": 62,
+    "axe_run_count": 62,
+    "axe_error_states": [],
     "violation_count": 0,
     "violations_by_id": {},
     "violations": [],
@@ -240,6 +242,8 @@
    "webkit": {
     "axe_loaded": true,
     "state_count": 62,
+    "axe_run_count": 62,
+    "axe_error_states": [],
     "violation_count": 0,
     "violations_by_id": {},
     "violations": [],
@@ -753,9 +757,16 @@
     "available": false,
     "verdict": "NOT_COVERED",
     "reason": "keyboard Tab unusable in this engine build (minimal-page control failed) — environment gap, not a candidate defect",
-    "tab_capability_probe_activeElement": "",
-    "tab_capability_probe_expected": "__t_b",
-    "tab_capability_probe_page": "minimal (no candidate content)"
+    "tab_capability_probe_page": "minimal (3 focusable buttons, no candidate content)",
+    "tab_capability_probe_presses": 4,
+    "tab_capability_probe_sequence": [
+     "BODY",
+     "BODY",
+     "BODY",
+     "BODY"
+    ],
+    "tab_capability_probe_expected_first": "__t_b",
+    "tab_capability_probe_first": "BODY"
    },
    "not_covered": [
     "firefox",
@@ -803,6 +814,9 @@
     "control_detected": true,
     "after_uninject_animatedCount": 0,
     "control_reverted": true,
+    "animated_count_no_preference": 0,
+    "animated_count_reduce": 0,
+    "fact": "页面在 no-preference 下也没有 CSS 动效 ⇒ reduce 项**无可归零者**（不是「已适配 / 尊重 prefers-reduced-motion」）",
     "verdict": "PASS"
    },
    "firefox": {
@@ -818,6 +832,9 @@
     "control_detected": true,
     "after_uninject_animatedCount": 0,
     "control_reverted": true,
+    "animated_count_no_preference": 0,
+    "animated_count_reduce": 0,
+    "fact": "页面在 no-preference 下也没有 CSS 动效 ⇒ reduce 项**无可归零者**（不是「已适配 / 尊重 prefers-reduced-motion」）",
     "verdict": "PASS"
    },
    "not_covered": [

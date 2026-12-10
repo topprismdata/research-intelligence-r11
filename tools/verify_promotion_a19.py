@@ -89,8 +89,8 @@ A19_REVIEW_PRE_S15 = "df4b31b9262945db534c0d3ac8343e5f3d40a41725c57b92b60c347fd6
 A19_MANIFEST_S14 = "438c3673704ae736658eebb81541bfc094a0a12ea5f6d7d8123da3a2f6122bdf"
 A19_ZIP_S14 = "b50cfe0ccc905fb313b335ef28de38e812cdcba29935e00f87489fbc4d63eb67"
 # 冻结锚点：当前 131 条清单里把 Review.md 那一行换回旧摘要后的清单摘要
-A19_MANIFEST_X = "35bf5b17bd5740acd91171c8bc37744c2b898a3c9515f94aaf123a2cb8560660"  # Review.md = §14 前
-A19_MANIFEST_Y = "3760bf701eb1f3a98adcbe568206f694a6c0866819a9815d4a75e95a8adcd046"  # Review.md = §15 前
+A19_MANIFEST_X = "cfdc32d7050a65eeabf58162286601286658dbef651ee132650eba9ceed5fdd1"  # Review.md = §14 前
+A19_MANIFEST_Y = "9ebb5d1828d90ff86e0d8bff492e1e9904df4d22b9f891dc78439b2168e042e6"  # Review.md = §15 前
 # §15 新增的 7 个证据文件（相对包目录；与清单里的名字一致）
 A19_S15_NEW_FILES = [
     "gate_a19_extended.py",
@@ -289,6 +289,9 @@ def check_d_restore_proofs() -> list[str]:
         return sha256_bytes("".join(_swap_line(lines, "Review.md", old_digest)).encode("utf-8"))
 
     a19_man_cases = [
+        ("A19 清单：去掉 §15 新增的 7 行 + Review.md 摘要换回 §14 前的值 ⇒ 清单还原到 §14 晋级前"
+         "（**独立已知的历史值**，不是自算锚点）",
+         _man_digest(dropped, A19_REVIEW_PRE), A19_MANIFEST_PRE),
         ("A19 清单：去掉 §15 新增的 7 行 + Review.md 摘要换回 §15 前的值 ⇒ 清单还原到 §14 态",
          _man_digest(dropped, A19_REVIEW_PRE_S15), A19_MANIFEST_S14),
         ("A19 清单：Review.md 摘要换回 §15 前的值 ⇒ 其余 130 项未动（冻结锚点）",
@@ -356,7 +359,7 @@ def main() -> int:
         ("A. 根 registry 成员集（23 条）逐条复算", check_a_registry),
         ("B. 五份 package manifest 逐条复算", check_b_manifests),
         ("C. 两个冻结包的 zip 自洽", check_c_zips),
-        ("D. 还原证明（6 段删改 + 3 条清单换摘要 + 1 条冻结包内存重打）", check_d_restore_proofs),
+        ("D. 还原证明（6 段删改 + 4 条清单换摘要 + 1 条冻结包内存重打）", check_d_restore_proofs),
     ]
     failed = 0
     for title, fn in groups:
