@@ -118,10 +118,17 @@ print('red_fails_exactly_discriminating :',ok_exact)
 print('green_fully_green                :',ok_green)
 print('red_invariants_pass              :',ok_red_inv)
 print('green_invariants_pass            :',ok_grn_inv)
+# CONTROL(A7 基线) 必须失败全部 DISCRIMINATING 判据 —— 否则这套判据不具判别力。
+# 注意：A7 基线还会额外失败一批更早轮次（A18_/CHROME_/P2_/P3_）的判据，那是预期的
+# （基线早于那些判据），**不能**断言成「恰好只失败 DISCRIMINATING」——只能断言
+# 「DISCRIMINATING 全在其中」。
+ok_ctrl_disc=DISCRIMINATING<=set(ctrl_fail)
+print('control_fails_all_discriminating   :',ok_ctrl_disc)
 assert ok_exact,'RED 必须恰好失败 DISCRIMINATING 的 A19 判据'
 assert ok_green,'GREEN 必须全绿'
 assert ok_red_inv,'RED 必须通过 INVARIANT 判据'
 assert ok_grn_inv,'GREEN 必须通过 INVARIANT 判据'
+assert ok_ctrl_disc,'CONTROL(A7 基线) 必须失败全部 DISCRIMINATING 判据（否则判据不具判别力）'
 """
 
 # ---------------------------------------------------------------- 组装

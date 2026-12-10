@@ -36,10 +36,15 @@ MIN_SEEN = 4
 
 _CJK = re.compile(r'[一-鿿]{2,}')
 _LAT = re.compile(r'[A-Za-z][A-Za-z0-9_./·-]{3,}')
+# 数值证据（数量/日期/编号）也是席位被要求提供的证据类型；纯数字此前全部落空，
+# 会把「以数值证据为主」的合法判决误判为不可采信。取 2 位及以上、首尾非字母数字，
+# 以免把 'K001' 拆成 '001'、也不让 '1'、'2' 这类单字符噪声抬高 seen。
+_NUM = re.compile(r'(?<![A-Za-z0-9_])\d[\d,]*\d(?![A-Za-z0-9_])')
 
 
 def tokens(text):
     out = set()
+    out.update(_NUM.findall(text))
     for t in _CJK.findall(text):
         out.add(t)
     for t in _LAT.findall(text):
