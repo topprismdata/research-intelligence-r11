@@ -103,7 +103,7 @@
 **RED 恰好失败的三条 DISCRIMINATING**：`A19_route_no_crash`、`A19_contrast_aa`、`A19_no_heading_jump`。
 **两条 INVARIANT**（本轮范围守卫，RED 与 GREEN 都必须通过）：`A19_invariant_pipeline_cards`（F3 不得动卡片数与标题）、`A19_invariant_footer_present`（F2 不得动页脚存在与文本）。
 
-⇒ **四件断言全部为 True**：`red_fails_exactly_discriminating` / `green_fully_green` / `red_invariants_pass` / `green_invariants_pass`。
+⇒ **五件断言全部为 True**：`red_fails_exactly_discriminating` / `green_fully_green` / `red_invariants_pass` / `green_invariants_pass` / `control_fails_all_discriminating`（第五件：A7 基线必须失败全部 DISCRIMINATING 判据；A7 还会额外失败更早轮次判据、属预期，故只断言「DISCRIMINATING 全在其中」而非「恰好只失败 DISCRIMINATING」，见 `scope_decision.md` §4）。
 ⇒ 冻结判据的 id 与顺序、以及 38 处 `record()` 调用在生成前后**逐条核对未改动**（`gen_check_a19.py` 自证）。
 ⇒ 失败**记录数**与去重后的**判据 id 数**分别报告（记录数 ≠ 判据数）。
 
@@ -130,7 +130,29 @@
 
 ## 6. 盲评轮
 
-**状态**：见 `design_a19_review/Review.md` §6（与本节同步）。
+**形式**：K = A19（本轮候选）vs M = A7 参考件；16 张包（`packet/K_1..K_8` / `packet/M_1..M_8`），3 席独立读图评审。
+**席位**：3 席均为 `scout` 座、同一 brief（`advisor_brief_local_a19.txt`）、同一模型 `minimax-code-cn/MiniMax-M3.1-Flash`；无缺席席。
+
+**可采信性（机器判定，非相信）**：`check_admissibility_a19.py` 以「页面实际可见文本 token − 简报 token」判席位是否真看了图。三席 seen = **52 / 59 / 58**（阈值 4），全通过；命中样本含 `frontieror` / `hold` / `dis-chem` 等页面特有 token。（上一轮曾出现 `images=no` 席位产出格式合规但未见图的判决 ⇒ 此闸门为强制前置，接入 `check_ledger_a19.py`。）
+
+**分数（同轮 K−M 可比；跨轮不可比）**：
+
+| 席 | K 均值 | K 最低 | M 均值 | M 最低 | K−M |
+|---|---|---|---|---|---|
+| A | 8.88 | 8.8 | 8.32 | 7.8 | +0.56 |
+| B | 8.80 | 8.6 | 7.82 | 7.6 | +0.98 |
+| C | 8.78 | 8.5 | 7.78 | 7.5 | +1.00 |
+
+**三席 K−M 全为正** ⇒ K 稳定优于参考件 M。按冻结规则，**均值只作方向性信号**，判停靠绿套件 + 逐条实测裁定（§4 / 账本）。
+
+**子主张裁决**：`a19_ledger.md` 枚举 **27 条**带缺陷主张（席 A 10 / 席 B 8 / 席 C 9），分六桶穷尽：
+reference-side **21** · advisor-misread **3** · candidate-specific **1** · shared-K-and-M **1** · known-leftover **1** · inherited-from-parent **0**。
+`check_ledger_a19.py` 结构校验 **OK** + 变异测试 **10 / 10 全 caught**。
+
+**结论（不依赖盲评均值）**：K 的优势不是席位偏好，而是 **M（参考件）一侧的真实缺陷被 K 修掉 / 本地化**——
+`UNKNOWN` / `checked_on` 原始 token、footer 出视口、移动丢字段标签、`重置` 独行**全部只在 M 侧**（reference-side 21 条）；
+K 侧仅 **1 条 candidate-specific**（C01「查看证据 →」链接轻度 ragged，cosmetic）。
+K 与父候选 P 在 390 / 1024 视图**逐像素相同** ⇒ 本轮改动未在这些视图引入新缺陷。
 
 ---
 
@@ -218,6 +240,44 @@ A7_CONTROL 通过 54 / 103；RED_A18 通过 94 / 103；GREEN_A19 通过 103 / 10
 | 范围裁剪证据 | `scope_probe.py` → `scope_A18.json`；`plan_f2.py`；`capture_scope.py` |
 | 范围裁决 | `scope_decision.md` |
 | 盲评简报 | `advisor_brief_local_a19.txt`（与 A18 版**仅差包路径一行**） |
+| 盲评裁决账本 | `a19_ledger.md`（27 条子主张分六桶；结构校验 OK + 变异测试 10/10 全 caught） |
+| 席位判决原文 | `adv_a19_a.txt` · `adv_a19_b.txt` · `adv_a19_c.txt`（逐字归档，含 K/M 均值与最低分） |
+| 可采信性闸门 | `check_admissibility_a19.py`（页面特有 token ≥ 4 ⇒ 席位真看了图；三席 seen = 52 / 59 / 58） |
 | 账本校验 / 记录核对 | `check_ledger_a19.py`（含变异测试）· `check_record_a19.py`（含工件级变异测试） |
 | 裁定测量仪 | `measure_adjudication_a19.py` → `adjudication_A19.json` |
 | 包清单 / 复现入口 | `make_manifest_a19.py` · `reproduce.sh` |
+
+---
+
+## 12. 追记（2026-12-10：记录核对器补漏，**裁决与全部数字不变**）
+
+范围裁决（`scope_decision.md` §0：F1 修 / F2 全修 / F3 换标签）**一字未改**；候选、父件、参考件**逐字节未改**。本追记只改**核对器**（`check_record_a19.py`），不改任何被核对物。
+
+### 12.1 发现的两个缺陷
+
+本文件头部所载的核对项「3. 逐记录的规范摘要（与套件写入的 canonical_digest 比对 ⇒ 能发现**状态互换**）」**此前并未真正生效**：
+
+| # | 缺陷 | 后果 |
+|---|---|---|
+| ① | `phase_facts(ph)` 读的是**全局** `RESULTS` 映射，而不是 `check(results=…)` 注入的映射 | 变异测试注入的 `results_*.json` 被读进局部变量却从未参与比对 ⇒ **注入的文件根本没被检查** |
+| ② | `canonical_digest` 取 `results.json` 里的**字段**（`d.get('canonical_digest')`），未由逐记录表**复算** | 抄字段 = 自证；且 Review.md 记的值与被抄的字段同源 ⇒ 三方比对塌成两方 ⇒ **「状态互换」（FAIL→PASS 同时 PASS→FAIL）骗得过失败集合、也骗得过通过计数** |
+
+⇒ 此前 `RECORD CROSS-CHECK: OK` 的强度**弱于本文件自述**：它证明了摘要、源哈希、盲评包清单、散文↔表格一致、账本结构，**没有**证明**逐记录表本身未被改动**。工件级变异测试里 M3（翻转一条记录的状态）**漏网**，即文档头声称的「非空洞」有一处空洞。
+
+### 12.2 修法
+
+1. `phase_facts(ph, res)` 改用**传入的**映射（不回落到全局）。
+2. 由**逐记录表复算** `canonical_digest`，改为**三方**比对：复算值 ↔ `results.json` 内记的值 ↔ 本文件 §10 记的值；复算实现取自唯一实现 `a19_records.py`（自带固定测试向量；**载入失败即失败**，不许静默跳过摘要核对）。
+3. 新增变异 **M3b**：**同一 `test_id` 的两个视口互换状态** ⇒ 总数、通过数、失败 id 集合**三者全部不变** ⇒ 只有逐记录表摘要能抓到；并断言除摘要外**不得**出现任何其它错误，以证明摘要确实是唯一探测器（不是碰巧被别的检查抓到）。
+
+### 12.3 证据
+
+`python3 check_record_a19.py --mutation-self-test` ⇒ M1 / M2 / M3 / M3b / M4 **全 caught，uncaught 0**（修前 5 个里漏网 1 个）。
+
+### 12.4 未变（逐条复核）
+
+候选 `faa33f91…`、父件 `9357eb42…`、参考件 `b73d2de5…` 的字节；三相位各 103 条记录、通过数（A7_CONTROL 54、RED_A18 94、GREEN_A19 103）与失败集；逐记录表摘要三方一致（`3b35d151…` / `cc9116d8…` / `365ecc4d…`）；账本 27 条子主张六桶；三席判决原文与 K/M 均值；盲评包 16 张及其清单。**复算是对既有字节的复核，不是重生成。**
+
+### 12.5 交叉引用澄清
+
+本文件 §8「按 §12 的纪律，registry 跟随所有者关于*何时*登记的决定」指的是 **A18 `Review.md` §12**（冻结后追记），**不是**本文件；本文件 §12 即本追记。

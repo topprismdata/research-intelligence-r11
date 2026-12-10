@@ -76,7 +76,7 @@ A19 的判据集按 §8.1 拆分：
 | `RED_A18`（父候选） | 94 / 103 | **9** | `A19_route_no_crash`、`A19_contrast_aa`、`A19_no_heading_jump` |
 | `GREEN_A19`（本轮候选） | **103 / 103** | **0** | 无 |
 
-⇒ 四件断言**全部为 True**：`red_fails_exactly_discriminating` / `green_fully_green` / `red_invariants_pass` / `green_invariants_pass`（§8.1：只报计数的检查器不算证明非空洞）。
+⇒ 五件断言**全部为 True**：`red_fails_exactly_discriminating` / `green_fully_green` / `red_invariants_pass` / `green_invariants_pass` / `control_fails_all_discriminating`（§8.1：只报计数的检查器不算证明非空洞；第五件的语义与边界见 §4 追记——A7 基线还会额外失败更早轮次判据，属预期，故只断言「DISCRIMINATING 全在其中」）。
 ⇒ RED 的 9 条失败记录 = 3 条判据 × 3 视口（§8.3：记录数 ≠ 判据数，两者分别报告）。
 
 ---

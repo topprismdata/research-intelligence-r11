@@ -36,7 +36,7 @@ cp "$HERE/A7_baseline.html" "$RUN/A7_baseline.html"
 cp "$HERE/A18_parent.html" "$RUN/A18.html"
 cp "$HERE/A19.html" "$RUN/A19.html"
 ( cd "$RUN" && python3 "$HERE/check_a19.py" | tail -12 )
-verdict "check_a19.py（三阶段 + 四件断言）" ${PIPESTATUS[0]:-1}
+verdict "check_a19.py（三阶段 + 五件断言）" ${PIPESTATUS[0]:-1}
 
 step "4. 像素恒等三腿（阈值 0）"
 python3 verify_a19_identity.py

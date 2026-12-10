@@ -18,15 +18,17 @@
 
 变异测试（工件级，§10.1 要求非空洞）
 ------------------------------------
-    删除一张盲评包 PNG / 破坏清单里的一个摘要 / 翻转一条记录的状态 /
-    改动父件 HTML 的一个字节  —— 每个都必须被对应的检查抓到，
-    且错误信息必须指名被破坏的东西。
+    M1  删除一张盲评包 PNG / M2 破坏清单里的一个摘要 /
+    M3  翻转一条记录的状态 / M3b 同一 test_id 的纯状态互换（计数与集合全不变，
+        只有逐记录表摘要能抓到）/ M4 改动父件 HTML 的一个字节
+        —— 每个都必须被对应的检查抓到，且错误信息必须指名被破坏的东西。
 """
 import hashlib
 import json
 import re
 import shutil
 import sys
+from collections import defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -44,6 +46,14 @@ RESULTS = {p: HERE / f'results_{p}.json'
 PHASES = ['A7_CONTROL', 'RED_A18', 'GREEN_A19']
 DISCRIMINATING = {'A19_route_no_crash', 'A19_contrast_aa', 'A19_no_heading_jump'}
 INVARIANT = {'A19_invariant_pipeline_cards', 'A19_invariant_footer_present'}
+
+# 规范化实现只有一份（a19_records.py）；生成器逐字注入判据套件，本核对器也用它复算。
+# 载入失败 ⇒ 直接失败（不许悄悄跳过摘要核对）。
+sys.path.insert(0, str(HERE))
+try:
+    from a19_records import canonical_digest
+except Exception as _e:  # pragma: no cover
+    raise SystemExit(f'无法载入规范化实现 a19_records.py: {_e!r}')
 
 
 def sha(p: Path) -> str:
@@ -66,13 +76,27 @@ def parse_machine_table(text):
     return out
 
 
-def phase_facts(ph):
-    d = json.loads(RESULTS[ph].read_text())
+def phase_facts(ph, res=None):
+    """从**给定**的结果文件复算该相位的全部事实。
+
+    两个要点（都曾是漏网原因）：
+      * 必须用传入的 res，不能回落到全局 RESULTS —— 否则注入的变异文件
+        不会被比较；
+      * canonical_digest 必须由**逐记录表复算**，不能直接抄文件里的字段 ——
+        抄字段等于「记录自己证明自己」，状态互换（FAIL→PASS 同时 PASS→FAIL）
+        会同时骗过失败集合与通过计数。
+    """
+    src = (res or RESULTS)[ph]
+    d = json.loads(src.read_text())
     recs = d['results']
     fails = sorted({r['test_id'] for r in recs if r['status'] != 'PASS_REPORTED'})
     npass = sum(1 for r in recs if r['status'] == 'PASS_REPORTED')
+    stored = d.get('canonical_digest')
+    recomputed = canonical_digest(recs)
     return {'total': len(recs), 'pass': npass, 'failing_ids': fails,
-            'canonical_digest': d.get('canonical_digest'),
+            'canonical_digest': recomputed,
+            'stored_canonical_digest': stored,
+            'digest_matches': stored == recomputed,
             'source_sha256': d['source_sha256']}
 
 
@@ -103,15 +127,19 @@ def check(review_text=None, packet_dir=None, results=None, ident=None, parent=No
     # ---- 2/3. 三相位
     facts = {}
     for ph in PHASES:
-        d = json.loads(res[ph].read_text())
-        facts[ph] = phase_facts(ph)
-        f = facts[ph]
+        f = facts[ph] = phase_facts(ph, res)
+        # 逐记录表摘要：文件里记的值 vs 由逐记录表复算的值
+        if not f['digest_matches']:
+            errors.append(
+                f'phase_{ph}: results 内记录的 canonical_digest '
+                f'{str(f["stored_canonical_digest"])[:16]}… 与逐记录表复算值 '
+                f'{f["canonical_digest"][:16]}… 不符 ⇒ 逐记录表被改动')
         for key, want in ((f'phase_{ph}_total', f['total']),
                           (f'phase_{ph}_pass', f['pass']),
                           (f'phase_{ph}_canonical_digest', f['canonical_digest'])):
             got = need(key)
             if got is not None and got != str(want):
-                errors.append(f'{key}: Review 记 {str(want)[:20]}… 实测 {str(got)[:20]}… 不符')
+                errors.append(f'{key}: Review 记 {str(got)[:20]}… 实测 {str(want)[:20]}… 不符')
         # 失败 id 集合用**摘要**登记（列表可能很长，逐字抄录易错；摘要同样能对账）
         got = need(f'phase_{ph}_failing_ids')
         if got is not None:
@@ -246,6 +274,38 @@ def mutation_self_test():
         e, _ = check(results=res3)
         hit = any('phase_GREEN_A19' in x or 'phase_RED_A18' in x or 'canonical_digest' in x for x in e)
         print(f'  M3 翻转一条记录的状态        : {"caught" if hit else "*** NOT CAUGHT ***"}  {e[:1]}')
+        bad += 0 if hit else 1
+
+        # M3b 纯状态互换：同一 test_id 的两个视口互换状态
+        #      ⇒ 总数 / 通过数 / 失败 id 集合三者**全部不变**
+        #      ⇒ 只有「逐记录表摘要」能抓到（这正是 canonical_digest 存在的理由）
+        res3b = {}
+        swapped_ph = None
+        for ph in PHASES:
+            d = json.loads(RESULTS[ph].read_text())
+            recs = d['results']
+            if swapped_ph is None:
+                by = defaultdict(list)
+                for i, r in enumerate(recs):
+                    by[r['test_id']].append(i)
+                for tid, idxs in by.items():
+                    if len({recs[i]['status'] for i in idxs}) < 2:
+                        continue
+                    ip = next(i for i in idxs if recs[i]['status'] == 'PASS_REPORTED')
+                    iff = next(i for i in idxs if recs[i]['status'] != 'PASS_REPORTED')
+                    recs[ip]['status'], recs[iff]['status'] = \
+                        recs[iff]['status'], recs[ip]['status']
+                    swapped_ph = ph
+                    break
+            res3b[ph] = tmp / f'results_swap_{ph}.json'
+            res3b[ph].write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding='utf-8')
+        assert swapped_ph, '没有可用于互换的同 test_id 混合状态记录'
+        e, _ = check(results=res3b)
+        hit = any('canonical_digest' in x for x in e)
+        # 证明摘要才是唯一的探测器：计数/集合类错误一个都不许出
+        non_digest = [x for x in e if 'canonical_digest' not in x]
+        assert not non_digest, f'M3b 本应只由摘要抓到，却另有错误: {non_digest}'
+        print(f'  M3b 同 test_id 状态互换       : {"caught" if hit else "*** NOT CAUGHT ***"}  {e[:1]}')
         bad += 0 if hit else 1
 
         # M4 改父件 HTML 的一个字节
