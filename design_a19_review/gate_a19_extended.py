@@ -48,6 +48,7 @@ A19 侧的 `file://` 证据实际来自 A18 冻结包的门禁（§9 已如实�
 import hashlib
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -75,6 +76,13 @@ from playwright.sync_api import sync_playwright            # noqa: E402
 
 CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 AXE_PATH = Path(os.environ.get('AXE_PATH', str(HERE / 'vendor' / 'axe.min.js')))
+EDGE_ENV = 'A19_EDGE_PATH'
+# Edge 候选路径（**不写进产物**：产物只留引擎名与判定，避免机器相关路径入档）
+EDGE_CANDIDATES = [
+    os.environ.get(EDGE_ENV, ''),
+    str(Path.home() / 'Applications' / 'Microsoft Edge.app' / 'Contents' / 'MacOS' / 'Microsoft Edge'),
+    '/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge',
+]
 VIEWPORTS = [('1440x900', 1440, 900), ('390x844', 390, 844)]
 WCAG_TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']
 
@@ -204,6 +212,29 @@ def _rel(p):
         return Path(p).name
 
 
+class _EngineMissing(RuntimeError):
+    """引擎**不存在**（而非启动失败）—— 归类必须**逐字节稳定**且**不含机器路径**。
+
+    与「启动失败」分开：前者是**环境缺口**（可换机器/装浏览器补上），
+    后者是构建或平台级不兼容（如本机 macOS 拒绝 Playwright Firefox 包内的
+    `plugin-container.app`）⇒ 两者的含义不同，归类也不同。
+    """
+
+
+def _launch_edge(p):
+    """Edge（真实 Edge 构建，Chromium 家族）—— 走 `executable_path`。
+
+    为什么不用 `channel='msedge'`：Playwright 的 channel 只在**系统标准路径**
+    （`/Applications/Microsoft Edge.app`）下查找；本机 Edge 装在 `~/Applications`
+    ⇒ channel 必然失败。故直接给可执行文件路径。
+    """
+    for c in EDGE_CANDIDATES:
+        if c and Path(c).is_file():
+            return p.chromium.launch(executable_path=c)
+    raise _EngineMissing('browser failed to start: Microsoft Edge executable not found '
+                         '(searched: $A19_EDGE_PATH, ~/Applications, /Applications)')
+
+
 def _launch(launch):
     """启动浏览器；启动不了 ⇒ 返回 (None, **稳定归类**的原因) ⇒ 该引擎记 NOT_COVERED。
 
@@ -212,6 +243,8 @@ def _launch(launch):
     """
     try:
         return launch(), None
+    except _EngineMissing as e:
+        return None, str(e)
     except Exception as e:                                        # noqa: BLE001
         raw = str(e)
         first = raw.split('\n')[0][:300]
@@ -820,6 +853,7 @@ def build_results():
     with sync_playwright() as p:
         engines = {
             'chromium': lambda: p.chromium.launch(executable_path=CHROME),
+            'edge': lambda: _launch_edge(p),
             'firefox': lambda: p.firefox.launch(),
             'webkit': lambda: p.webkit.launch(),
         }
@@ -828,6 +862,7 @@ def build_results():
             keep = {s.strip() for s in only.split(',') if s.strip()}
             engines = {k: v for k, v in engines.items() if k in keep}
             print('ENGINES (restricted):', ','.join(engines))
+        results['engines_attempted'] = sorted(engines.keys())
         print('D1 cross-browser ...'); results['dimensions']['D1_cross_browser'] = dim_cross_browser(p, engines)
         print('D2 axe-core ...');      results['dimensions']['D2_axe_core'] = dim_axe(p, engines)
         print('D3 tab order ...');     results['dimensions']['D3_tab_order'] = dim_tab_order(p, engines)
@@ -910,8 +945,15 @@ def build_results():
                                           or (ctl.get(e) or {}).get('launch_error'))
                                       for e in sorted(launch_failed)}
     results['dimension_gaps'] = gaps
+    # **覆盖口径**：只对**本次真的尝试过**的引擎表态。
+    # （早先版本用固定四引擎列表反推 ⇒ 受限运行里**没跑过**的引擎会被写成 `covered` —— 空洞的"已覆盖"。
+    #  ⇒ 改为按 `engines_attempted` 统计，并单列受限掉的引擎。）
+    attempted = sorted(results.get('engines_attempted') or [])
+    results['engines_attempted'] = attempted
+    results['engines_skipped_by_filter'] = sorted(
+        set(('chromium', 'edge', 'firefox', 'webkit')) - set(attempted))
     results['engine_coverage'] = {e: ('NOT_COVERED' if e in launch_failed else 'covered')
-                                   for e in ('chromium', 'firefox', 'webkit')}
+                                   for e in attempted}
     results['overall'] = 'PASS' if (all(v in ('PASS', 'RECORDED') for v in verdicts.values())
                                     and results['controls_verdict'] == 'PASS') else 'FAIL'
 

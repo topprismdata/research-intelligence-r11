@@ -540,3 +540,98 @@ D8 另**记录**：2 个触点尺寸 < 24×24 CSS px。**WCAG 2.1 AA 无最小�
 - **未把 A18 的 `gate/` 门禁迁入 A19 包**：采集口径不同，混装会破坏跨轮可比性（同 §14.4）。
 - **未做真机 `file://` 下的「发起只读会话」**：`fetch('/api/session')` 需要服务端（**非阻断**）。
 - **未做独立第三方复核**：本文件仍是**开发者一侧**的实测与机器校验，不是独立验收。
+
+## 16. 追记（2026-12-11：**补测 Edge 腿** —— §15.4「Edge 未覆盖」一条就此覆盖）
+
+### 16.0 本节与 §15 的关系（先说清楚，避免误读）
+
+- §15.4 写「**Edge —— 未覆盖**：本机未安装 Edge」—— 那是 **2026-12-11 §15 当时的事实**，**本节据此覆盖该条**：
+  本机随后装上了 Edge，Edge 腿**已实测**（见 16.2）。§15.4 的其余三条**不受影响**。
+- **候选字节未动**：`A19.html` sha256 `faa33f9166905c844d75cc800aa1aaf7362b3fe19852cb6937efed9a757f5f2a`
+  （与 §14.2 / §15.2 登记值一致）；`A18_parent.html` `9357eb42…`、`A7_baseline.html` `b73d2de5…` 同样未动。
+  本节只改**门禁脚本与门禁产物**（新增一条腿），**不动候选**。
+- 本节**未改动 §15 的任何既有字节**（`Review.md` 是**追加**本节；门禁脚本与产物按 §15.8 口径登记）。
+
+### 16.1 为什么加这一腿（问题来自哪里）
+
+§15.4 把「Edge」与「Firefox」并列为未覆盖。但两者性质不同：**Firefox 是本机环境与该构建不兼容（已定位到具体机制）**，
+**Edge 只是「没装」** ⇒ 后者是**可补的**，前者不是。补 Edge 腿的目的是把 §14.3 的「未测 Safari / Firefox / Edge」
+从「部分闭合」推到「**Edge 已闭合**」，并让跨浏览器结论多一个**真实 Edge 构建**而不只是 Blink 同源的 Chrome。
+
+### 16.2 Edge 腿的实测结果（**全部 PASS / RECORDED**，与 Chromium 同尺）
+
+Edge 走 `executable_path`（本机 Edge 装在 `~/Applications`，而 Playwright 的 `channel='msedge'` 只查
+`/Applications` ⇒ channel 必然失败；见脚本注释）。浏览器版本：**Microsoft Edge 158.0.4370.61**（Chromium 家族）。
+
+| 维度 | Edge 实测 | 与 Chromium 一致？ |
+|---|---|---|
+| **D1** 跨浏览器 × 全路由 × 两模式 | 31 路由 × demo/real × 2 视口 = **62 态/视口**；0 调用错 / 0 measure 错 / 0 console 错 / 0 page 错 / **0 对比度违规** / 0 标题跳级 / 0 可访问性问题 / 0 空态 | **逐项相同** |
+| **D2** axe-core | **62 态 / 62 次运行 / 0 错误态 / 0 违规**（`axe_run_count == state_count`） | **相同** |
+| **D3** Tab 序 | DOM 可聚焦 **22** 个；录到序列长 **21**；**全部可达**；序列与 DOM 序**一致**；焦点指示不可见 **0** 处；正 `tabindex` **0** 个 | **相同** |
+| **D4** 打印 | PASS（无横向溢出、内容不裁切） | **相同** |
+| **D5** reduced-motion | reduce 命中；reduce 下动效元素 **0** 个，**基线（no-preference）同为 0 个** ⇒ 同 §15.3 事实口径：**页面本身无 CSS 动效，此项无可归零者** | **相同** |
+| **D6** 暗色 | **RECORDED**：页面**不实现**暗色主题（body 背景 rgb(243,245,247)、亮度 0.911、`supportsDark=false`）；暗色下对比度违规 **0** | **相同** |
+| **D7** 回流（320 px） | PASS（scrollWidth == clientWidth == 320） | **相同** |
+| **D8** 触控 | PASS（tap 导航按预期落到目标路由） | **相同** |
+
+**D3 的一个易误读点**：Edge 的 `unreached` 里出现「总览」按钮。**这不是缺陷** ——
+录制的**起点**是 DOM 序第一个可聚焦元素（脚本显式 `focus()` 设定起点，否则各引擎初始焦点不同、序列不可比），
+起点本身不在「按 Tab 录到的序列」里，但判据 `all_dom_tabbables_reached` 把**起点**计入（`| {start_key}`）⇒ 判定为全部可达。
+**Chromium 腿的同一字段完全相同** ⇒ 这是**口径**，不是 Edge 独有差异。
+
+**负控制（非空洞性）**：Edge 腿的注入对照**全部被抓到** ——
+对比度注入 0 → **8** 处违规；axe 注入空 `<button>` ⇒ 报出 **`button-name`** + `color-contrast`。
+⇒ Edge 腿**不是**「没跑所以没报错」，是**探针确实在 Edge 上生效**。
+
+### 16.3 Firefox 腿：**仍未覆盖**，但本轮把原因定位到了机制层（不是「没试」）
+
+§15.4 记的是「已实测四种 profile 形态均失败」。本轮**在此基础上再定位一步**，把「失败」落到**具体机制**：
+
+- 本机 macOS **27.2.0** 拒绝 Playwright Firefox 构建**包内**的辅助应用
+  `Nightly.app/Contents/MacOS/plugin-container.app` ⇒
+  `sandbox_extension_issue_file_to_process failed for …/plugin-container.app: 1 (Operation not permitted)`
+  ⇒ Firefox 主进程起得来但**建不出 profile**（`Could not find profile folder`）。
+- **已排除「下载损坏」**：用同一解释器（`/opt/homebrew/Caskroom/miniconda/base/bin/python3`，playwright **1.65.2**，
+  其 `browsers.json` 期望 firefox rev **1572**）`playwright install --force firefox` **重下 107.6 MiB**，
+  **失败现象逐字相同** ⇒ 不是半个包。
+- **已排除「环境变量可绕过」**：`MOZ_DISABLE_CONTENT_SANDBOX` / `+MOZ_DISABLE_GPU_SANDBOX +MOZ_DISABLE_RDD_SANDBOX`
+  / `+MOZ_HEADLESS` 三组组合**全部失败**。
+- **已排除「解释器用错」**：门禁用的是 miniconda 的 python3 + playwright 1.65.2（其期望 revision 与缓存中的
+  `firefox-1572` / `webkit-2388` 一致；缓存里另有 node 侧 playwright 1.62.1 的 `chromium-1234`，
+  **与门禁无关**，未被误装）。
+⇒ 结论：**这是本机 macOS 27 与 Playwright Firefox 构建的平台级不兼容，与候选无关**；
+   该腿**在本机不可得**，记 `NOT_COVERED`，**不构成对候选的缺陷判定**。
+
+### 16.4 顺带修掉的一处**覆盖口径空洞**（本轮自审发现）
+
+门禁原用**固定四引擎列表**反推 `engine_coverage` ⇒ 在**受限运行**（`A19_ENGINES`）里，
+**根本没跑过**的引擎会被写成 `covered` —— 典型的**空洞的"已覆盖"**。
+现已改为：覆盖表**只对本次真的尝试过的引擎表态**，并单列 `engines_attempted` 与 `engines_skipped_by_filter`。
+本次完整运行的产物里 `engines_attempted = [chromium, edge, firefox, webkit]`、`engines_skipped_by_filter = []`。
+
+### 16.5 字节变化（**条目数变了**：131 → 133）
+
+本轮**改动 2 个既有文件**（`gate_a19_extended.py` 加 Edge 腿 + 覆盖口径修正；
+`gate_A19_extended.json` 因多一条腿而重算）并**新增 2 个证据文件**
+（`shots/A19/print_edge.png`、`shots/A19/reflow320_edge.png`）
+⇒ **A19 包清单条目数 131 → 133**（§15.8 写的「131 条」是 §15 当时的事实，**就此覆盖**）。
+**候选 / 判据套件 / 三相位结果 / 盲评包 / 账本 / 复桶产物逐个未动。**
+
+### 16.6 复现证明
+
+- `python3 gate_a19_extended.py --verify` ⇒ 全维度**重跑进临时目录**（不覆盖归档件），与归档产物比对：
+  实测 **JSON 逐字节相同 + 6 张 PNG 逐字节相同**（`VERIFY PASS`）。
+- 产物中**不含绝对路径**、**不含浏览器版本号**（`target`/`axe_path`/`harness_dir` 一律相对本包）⇒ 可跨机复算；
+  启动失败的引擎只记**稳定归类**（原始 Playwright 报错含临时 profile 路径与 pid，每次不同）。
+- **仍然未把该门禁加进 `reproduce.sh`**：其逐字节同一性依赖**同一套浏览器构建**
+  （系统 Chrome + 本机 Edge + Playwright 的 WebKit），而 `reproduce.sh` 其余步骤是纯 Python 确定性链；
+  加一条带浏览器构建依赖的步骤会降低该链的可移植性（同 §15.7 口径）。
+
+### 16.7 本轮未做（诚实披露）
+
+- **屏幕阅读器实测仍未做**（不可自动化）；**Firefox 腿仍未覆盖**（原因已定位到平台级，见 16.3）；
+  **WebKit 的 Tab 序腿仍未覆盖**（Playwright-WebKit 构建在本环境键盘 Tab 不可用）。
+- **未测 Safari 应用本身**（只测了 Playwright-WebKit 构建；两者不等同）。
+- **未把 A18 的 `gate/` 门禁迁入 A19 包**（采集口径不同，同 §14.4 / §15.10）。
+- **未做真机 `file://` 下的「发起只读会话」**（需服务端，非阻断）。
+- **未做独立第三方复核**（所有者 2026-12-07 裁决「不再追」，路径乙终态）。

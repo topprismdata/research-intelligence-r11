@@ -115,6 +115,104 @@
     },
     "verdict": "PASS"
    },
+   "edge": {
+    "routes": {},
+    "viewports": {
+     "1440x900": {
+      "routes_listed": [
+       "overview",
+       "map",
+       "sources",
+       "trends",
+       "changes",
+       "opportunities",
+       "pipeline",
+       "calendar",
+       "projects",
+       "project",
+       "schedule",
+       "exceptions",
+       "workforce",
+       "profiles",
+       "assignments",
+       "resources",
+       "runs",
+       "perfpipe",
+       "perfresearch",
+       "perfwork",
+       "economics",
+       "history",
+       "assets",
+       "capabilities",
+       "decisions",
+       "compare",
+       "decisionhistory",
+       "search",
+       "knowledge-record",
+       "metric-dictionary",
+       "lifecycle"
+      ],
+      "state_count": 62,
+      "call_errors": [],
+      "measure_errors": [],
+      "console_errors": [],
+      "page_errors": [],
+      "request_failures": [],
+      "contrast_violation_total": 0,
+      "contrast_violation_states": [],
+      "heading_jump_states": [],
+      "a11y_issue_states": [],
+      "empty_states": []
+     },
+     "390x844": {
+      "routes_listed": [
+       "overview",
+       "map",
+       "sources",
+       "trends",
+       "changes",
+       "opportunities",
+       "pipeline",
+       "calendar",
+       "projects",
+       "project",
+       "schedule",
+       "exceptions",
+       "workforce",
+       "profiles",
+       "assignments",
+       "resources",
+       "runs",
+       "perfpipe",
+       "perfresearch",
+       "perfwork",
+       "economics",
+       "history",
+       "assets",
+       "capabilities",
+       "decisions",
+       "compare",
+       "decisionhistory",
+       "search",
+       "knowledge-record",
+       "metric-dictionary",
+       "lifecycle"
+      ],
+      "state_count": 62,
+      "call_errors": [],
+      "measure_errors": [],
+      "console_errors": [],
+      "page_errors": [],
+      "request_failures": [],
+      "contrast_violation_total": 0,
+      "contrast_violation_states": [],
+      "heading_jump_states": [],
+      "a11y_issue_states": [],
+      "empty_states": []
+     }
+    },
+    "verdict": "PASS"
+   },
    "firefox": {
     "available": false,
     "launch_error": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process.",
@@ -234,6 +332,16 @@
     "violations": [],
     "verdict": "PASS"
    },
+   "edge": {
+    "axe_loaded": true,
+    "state_count": 62,
+    "axe_run_count": 62,
+    "axe_error_states": [],
+    "violation_count": 0,
+    "violations_by_id": {},
+    "violations": [],
+    "verdict": "PASS"
+   },
    "firefox": {
     "available": false,
     "launch_error": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process.",
@@ -256,6 +364,499 @@
   },
   "D3_tab_order": {
    "chromium": {
+    "dom_tabbable_count": 22,
+    "positive_tabindex_elements": [],
+    "tab_sequence_length": 21,
+    "sequence_equals_dom_order": true,
+    "cycle_closed_by_wrapping": false,
+    "cycle_exited_document_at_end": true,
+    "left_document_before_cycle_complete": false,
+    "all_dom_tabbables_reached": true,
+    "unreached": [
+     [
+      "button",
+      "",
+      "navbtn.active",
+      "总览"
+     ]
+    ],
+    "focus_indicator_invisible_stops": [],
+    "focus_out_of_viewport_stops": [],
+    "sequence": [
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "navbtn",
+      "text": "市场洞察",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 166,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "navbtn",
+      "text": "机会管理",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 166,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "navbtn",
+      "text": "科研项目",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 166,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "navbtn",
+      "text": "科研团队",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 166,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "navbtn",
+      "text": "经营分析",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 166,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "navbtn",
+      "text": "知识中心",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 166,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "navbtn",
+      "text": "决策中心",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 166,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "input",
+      "id": "search",
+      "cls": "",
+      "text": "",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 260,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "real",
+      "cls": "on",
+      "text": "候选台账",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "rgba(21, 45, 60, 0.082) 0px 1px 3px 0px",
+      "focusIndicatorVisible": true,
+      "w": 60,
+      "h": 28,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "demo",
+      "cls": "",
+      "text": "演示沙盒",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 66,
+      "h": 28,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "btn",
+      "text": "✦ Agent",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 70,
+      "h": 35,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "worktab.active",
+      "text": "今日经营",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(87, 154, 192)",
+      "boxShadow": "rgb(36, 103, 141) 0px -2px 0px 0px inset",
+      "focusIndicatorVisible": true,
+      "w": 66,
+      "h": 33,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "a-button",
+      "text": "全部候选 →",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 103,
+      "h": 36,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "a-row-O008",
+      "cls": "a-name",
+      "text": "Dis-Chem Product Data Enrichme",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "rgba(23, 101, 144, 0.14) 0px 0px 0px 3px inset",
+      "focusIndicatorVisible": true,
+      "w": 225,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "a-row-O010",
+      "cls": "a-name",
+      "text": "Starlight Arena",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "rgba(23, 101, 144, 0.14) 0px 0px 0px 3px inset",
+      "focusIndicatorVisible": true,
+      "w": 114,
+      "h": 21,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "a-row-O020",
+      "cls": "a-name",
+      "text": "GenAI for Good · Cities Editio",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "rgba(23, 101, 144, 0.14) 0px 0px 0px 3px inset",
+      "focusIndicatorVisible": true,
+      "w": 225,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "a-row-O021",
+      "cls": "a-name",
+      "text": "Underwater Vessel Noise Challe",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "rgba(23, 101, 144, 0.14) 0px 0px 0px 3px inset",
+      "focusIndicatorVisible": true,
+      "w": 225,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "a-row-O002",
+      "cls": "a-name",
+      "text": "Huawei ICPC Online Challenge 2",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "rgba(23, 101, 144, 0.14) 0px 0px 0px 3px inset",
+      "focusIndicatorVisible": true,
+      "w": 225,
+      "h": 40,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "a-row-O001",
+      "cls": "a-name",
+      "text": "FrontierOR Challenge",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "rgba(23, 101, 144, 0.14) 0px 0px 0px 3px inset",
+      "focusIndicatorVisible": true,
+      "w": 158,
+      "h": 21,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "a",
+      "id": "",
+      "cls": "a-source-link",
+      "text": "Codeforces · 来源入口 ↗",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 160,
+      "h": 17,
+      "inViewport": true
+     },
+     {
+      "body": false,
+      "tag": "button",
+      "id": "",
+      "cls": "a-button.a-primary",
+      "text": "进入候选列表 →",
+      "tabindex": null,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(23, 101, 144)",
+      "boxShadow": "none",
+      "focusIndicatorVisible": true,
+      "w": 328,
+      "h": 38,
+      "inViewport": true
+     }
+    ],
+    "dom_order": [
+     [
+      "button",
+      "",
+      "navbtn.active",
+      "总览"
+     ],
+     [
+      "button",
+      "",
+      "navbtn",
+      "市场洞察"
+     ],
+     [
+      "button",
+      "",
+      "navbtn",
+      "机会管理"
+     ],
+     [
+      "button",
+      "",
+      "navbtn",
+      "科研项目"
+     ],
+     [
+      "button",
+      "",
+      "navbtn",
+      "科研团队"
+     ],
+     [
+      "button",
+      "",
+      "navbtn",
+      "经营分析"
+     ],
+     [
+      "button",
+      "",
+      "navbtn",
+      "知识中心"
+     ],
+     [
+      "button",
+      "",
+      "navbtn",
+      "决策中心"
+     ],
+     [
+      "input",
+      "search",
+      "",
+      ""
+     ],
+     [
+      "button",
+      "real",
+      "on",
+      "候选台账"
+     ],
+     [
+      "button",
+      "demo",
+      "",
+      "演示沙盒"
+     ],
+     [
+      "button",
+      "",
+      "btn",
+      "✦ Agent"
+     ],
+     [
+      "button",
+      "",
+      "worktab.active",
+      "今日经营"
+     ],
+     [
+      "button",
+      "",
+      "a-button",
+      "全部候选 →"
+     ],
+     [
+      "button",
+      "a-row-O008",
+      "a-name",
+      "Dis-Chem Product Data Enrichme"
+     ],
+     [
+      "button",
+      "a-row-O010",
+      "a-name",
+      "Starlight Arena"
+     ],
+     [
+      "button",
+      "a-row-O020",
+      "a-name",
+      "GenAI for Good · Cities Editio"
+     ],
+     [
+      "button",
+      "a-row-O021",
+      "a-name",
+      "Underwater Vessel Noise Challe"
+     ],
+     [
+      "button",
+      "a-row-O002",
+      "a-name",
+      "Huawei ICPC Online Challenge 2"
+     ],
+     [
+      "button",
+      "a-row-O001",
+      "a-name",
+      "FrontierOR Challenge"
+     ],
+     [
+      "a",
+      "",
+      "a-source-link",
+      "Codeforces · 来源入口 ↗"
+     ],
+     [
+      "button",
+      "",
+      "a-button.a-primary",
+      "进入候选列表 →"
+     ]
+    ],
+    "verdict": "PASS"
+   },
+   "edge": {
     "dom_tabbable_count": 22,
     "positive_tabindex_elements": [],
     "tab_sequence_length": 21,
@@ -785,6 +1386,16 @@
     "screenshot": "shots/A19/print_chromium.png",
     "verdict": "PASS"
    },
+   "edge": {
+    "clientWidth": 1440,
+    "scrollWidth": 1440,
+    "horizontalScroll": false,
+    "overflowOffenders": [],
+    "overflowOffenderCount": 0,
+    "textLen": 1351,
+    "screenshot": "shots/A19/print_edge.png",
+    "verdict": "PASS"
+   },
    "firefox": {
     "available": false,
     "launch_error": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process.",
@@ -807,6 +1418,19 @@
   },
   "D5_reduced_motion": {
    "chromium": {
+    "reduceMatches": true,
+    "animatedElements": [],
+    "animatedCount": 0,
+    "control_injected_animatedCount": 246,
+    "control_detected": true,
+    "after_uninject_animatedCount": 0,
+    "control_reverted": true,
+    "animated_count_no_preference": 0,
+    "animated_count_reduce": 0,
+    "fact": "页面在 no-preference 下也没有 CSS 动效 ⇒ reduce 项**无可归零者**（不是「已适配 / 尊重 prefers-reduced-motion」）",
+    "verdict": "PASS"
+   },
+   "edge": {
     "reduceMatches": true,
     "animatedElements": [],
     "animatedCount": 0,
@@ -844,6 +1468,22 @@
   },
   "D6_dark": {
    "chromium": {
+    "darkMatches": true,
+    "bodyBg": [
+     243,
+     245,
+     247
+    ],
+    "bodyBgLuminance": 0.911,
+    "htmlColorScheme": "normal",
+    "supportsDark": false,
+    "textLen": 1351,
+    "contrast_violations_dark": 0,
+    "control_bodyBgLuminance": 0.005,
+    "control_detected": true,
+    "verdict": "RECORDED"
+   },
+   "edge": {
     "darkMatches": true,
     "bodyBg": [
      243,
@@ -932,6 +1572,52 @@
     "control_detected": true,
     "verdict": "PASS"
    },
+   "edge": {
+    "clientWidth": 320,
+    "scrollWidth": 320,
+    "horizontalScroll": false,
+    "overflowOffenders": [
+     {
+      "tag": "div",
+      "id": "nav",
+      "cls": "",
+      "left": 33,
+      "right": 336,
+      "w": 303
+     },
+     {
+      "tag": "button",
+      "id": "",
+      "cls": "navbtn",
+      "left": 299,
+      "right": 336,
+      "w": 37
+     },
+     {
+      "tag": "svg",
+      "id": "",
+      "cls": "",
+      "left": 309,
+      "right": 326,
+      "w": 17
+     },
+     {
+      "tag": "path",
+      "id": "",
+      "cls": "",
+      "left": 310,
+      "right": 325,
+      "w": 14
+     }
+    ],
+    "overflowOffenderCount": 4,
+    "textLen": 1252,
+    "screenshot": "shots/A19/reflow320_edge.png",
+    "control_horizontalScroll": true,
+    "control_offenderCount": 5,
+    "control_detected": true,
+    "verdict": "PASS"
+   },
    "firefox": {
     "available": false,
     "launch_error": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process.",
@@ -990,6 +1676,37 @@
   },
   "D8_touch": {
    "chromium": {
+    "route_before": "overview",
+    "tapped_button": {
+     "i": 1,
+     "route": "map",
+     "t": ""
+    },
+    "route_after": "map",
+    "tap_ok": true,
+    "tap_error": null,
+    "route_changed": true,
+    "route_reached_expected": true,
+    "tap_target_count": 17,
+    "tap_targets_under_24px": [
+     {
+      "tag": "button",
+      "cls": "link",
+      "w": 162,
+      "h": 19
+     },
+     {
+      "tag": "button",
+      "cls": "link",
+      "w": 152,
+      "h": 19
+     }
+    ],
+    "tap_targets_under_24px_count": 2,
+    "target_size_standard_note": "WCAG 2.1 AA 无最小点尺寸要求（2.5.5 Target Size (Enhanced) 属 AAA）；WCAG 2.2 AA 的 2.5.8（24x24 CSS px）不属本项目判据口径 ⇒ 尺寸只作**记录**，不作闸门",
+    "verdict": "PASS"
+   },
+   "edge": {
     "route_before": "overview",
     "tapped_button": {
      "i": 1,
@@ -1095,6 +1812,38 @@
     "color-contrast"
    ]
   },
+  "edge": {
+   "contrast_before": 0,
+   "contrast_after_injected": 8,
+   "contrast_control_detected": true,
+   "axe_violations_under_injection": [
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 1,
+     "targets": [
+      "#__ctl_empty"
+     ]
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 8,
+     "targets": [
+      "button[title=\"总览\"] > span",
+      "button[onclick=\"go('map')\"] > span",
+      "button[onclick=\"go('opportunities')\"] > span"
+     ]
+    }
+   ],
+   "axe_control_detected": true,
+   "axe_ids": [
+    "button-name",
+    "color-contrast"
+   ]
+  },
   "firefox": {
    "available": false,
    "launch_error": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process.",
@@ -1133,6 +1882,12 @@
    ]
   }
  },
+ "engines_attempted": [
+  "chromium",
+  "edge",
+  "firefox",
+  "webkit"
+ ],
  "controls_not_covered": [
   "firefox"
  ],
@@ -1203,8 +1958,10 @@
    "reason": "browser failed to start: headless profile creation failed (\"Could not find profile folder\") | BrowserType.launch: Failed to launch the browser process."
   }
  ],
+ "engines_skipped_by_filter": [],
  "engine_coverage": {
   "chromium": "covered",
+  "edge": "covered",
   "firefox": "NOT_COVERED",
   "webkit": "covered"
  },
